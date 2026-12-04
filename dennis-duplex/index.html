@@ -36,9 +36,9 @@ h1{font-family:IS;font-weight:400;font-size:40px;line-height:1.0;padding:10px 20
 .lb .x{position:absolute;top:14px;right:16px;color:#fff;font-size:28px;cursor:pointer}
 </style></head><body>
 <div class="top"><div class="logo">ACRE REAL ESTATE</div><div class="av">J</div></div>
-<h1>Dennis, your<br>Bangkok duplexes</h1>
+<h1>Dennis, your<br>Bangkok shortlist</h1>
 <div class="sub" id="sub"></div>
-<div class="chips"><span class="chip">39K to 140K a month</span><span class="chip">Duplex, high ceilings</span><span class="chip">Moving in 31 Dec</span></div>
+<div class="chips"><span class="chip">70K to 140K a month</span><span class="chip">Bright, styled, city views</span><span class="chip">Moving in 31 Dec</span></div>
 <div class="proof">72 FOREIGNERS MOVED WITH ACRE IN 2 YEARS</div>
 <div id="cards"></div>
 <div class="foot" id="foot"></div>
@@ -48,7 +48,7 @@ h1{font-family:IS;font-weight:400;font-size:40px;line-height:1.0;padding:10px 20
 <a class="other" id="oth">None of these times work</a></div></div>
 <div class="lb" id="lb"><div class="x" onclick="lb.classList.remove('on')">×</div><div class="sc" id="lbs"></div></div>
 <script>
-const D={"name": "Dennis", "units": [{"name": "SOHO Bangkok Ratchada", "area": "Huai Khwang, near Rama 9", "price": "39K", "unit": "/ month", "facts": "2 bed, 58 sqm, 4.2 m ceiling, 150 m to MRT Huai Khwang", "photos": ["u1_1.jpg", "u1_2.jpg"], "pick": false}, {"name": "Culture Chula", "area": "Samyan", "price": "65K", "unit": "/ month", "facts": "2 bed plus multipurpose room, 59 sqm duplex", "photos": ["u2_1.jpg", "u2_2.jpg"], "pick": false}, {"name": "Urbano Absolute", "area": "Sathorn Taksin", "price": "99K", "unit": "/ month", "facts": "3 bed duplex penthouse, 165 sqm, double height windows, river view", "photos": ["u3_1.jpg", "u3_2.jpg"], "pick": true}, {"name": "Laviq", "area": "Thonglor", "price": "140K", "unit": "/ month", "facts": "2 bed duplex, 97.5 sqm, high floor city panorama", "photos": ["u4_1.jpg", "u4_2.jpg"], "pick": false}], "wa": "66829826987", "line": "https://line.me/R/ti/p/@194ecehr", "slots": {"days": [2, 3], "times": ["10am", "3pm"]}, "checked": "4 Dec"};const $=i=>document.getElementById(i);
+const D={"name": "Dennis", "units": [{"name": "MUNIQ Sukhumvit 23", "area": "Asoke", "price": "70K", "unit": "/ month", "facts": "2 bed, 65.5 sqm, 300 m to BTS Asok", "photos": ["u1_1.jpg", "u1_2.jpg", "u1_3.jpg"], "pick": false}, {"name": "Wyndham Residence", "area": "Queen Sirikit Centre", "price": "70K", "unit": "/ month", "facts": "2 bed, 75 sqm, 80 m to the MRT", "photos": ["u2_1.jpg", "u2_2.jpg", "u2_3.jpg"], "pick": false}, {"name": "Supalai ICON Sathorn", "area": "Sathorn", "price": "100K", "unit": "/ month", "facts": "2 bed, 92 sqm, high floor city view", "photos": ["u3_1.jpg", "u3_2.jpg", "u3_3.jpg"], "pick": true}, {"name": "Khun by Yoo", "area": "Thonglor", "price": "130K", "unit": "/ month", "facts": "2 bed, 82 sqm, designer interiors", "photos": ["u4_1.jpg", "u4_2.jpg", "u4_3.jpg"], "pick": false}, {"name": "Laviq", "area": "Thonglor", "price": "140K", "unit": "/ month", "facts": "2 bed duplex, 97.5 sqm, city panorama", "photos": ["u5_1.jpg", "u5_2.jpg", "u5_3.jpg"], "pick": false}], "wa": "66829826987", "line": "https://line.me/R/ti/p/@194ecehr", "slots": {"days": [2, 3], "times": ["10am", "3pm"]}, "checked": "4 Dec"};const $=i=>document.getElementById(i);
 $('sub').textContent=`${D.units.length} homes I picked for you, checked on ${D.checked} and ready to view.`;
 $('foot').textContent='I confirm each unit with the owner before your viewing. Not your style? Message me and I send 5 more, free.';
 $('cards').innerHTML=D.units.map((u,i)=>`<div class="card"><div class="ph" style="background-image:url(${u.photos[0]})" onclick="gal(${i})"><span class="no">${i+1}</span>${u.pick?'<span class="pick">MY PICK</span>':''}<span class="cnt">${u.photos.length} photos</span></div>
