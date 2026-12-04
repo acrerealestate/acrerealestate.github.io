@@ -1,0 +1,70 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Your Bangkok shortlist · Acre Real Estate</title><meta name="robots" content="noindex">
+<meta property="og:title" content="Your Bangkok shortlist"><meta property="og:description" content="Homes Jason from Acre picked for you">
+<style>
+@font-face{font-family:NS;src:url(../fonts/NotoSans-Light.ttf)}@font-face{font-family:NSB;src:url(../fonts/NotoSans-Bold.ttf)}@font-face{font-family:IS;src:url(../fonts/InstrumentSerif-Regular.ttf)}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}html{background:#F3EEE7}
+body{max-width:480px;margin:0 auto;background:#F3EEE7;font-family:NS,system-ui,sans-serif;color:#2B2B2B;padding-bottom:110px}
+a{color:inherit;text-decoration:none}
+.top{padding:22px 20px 10px;display:flex;justify-content:space-between;align-items:center}.logo{font-family:NSB;letter-spacing:4px;font-size:11px}
+.av{width:32px;height:32px;border-radius:50%;background:#A3AE9A;color:#fff;font-family:NSB;font-size:12px;display:flex;align-items:center;justify-content:center}
+h1{font-family:IS;font-weight:400;font-size:40px;line-height:1.0;padding:10px 20px 0}
+.sub{padding:10px 20px 0;font-size:14px;color:#6b6b6b;line-height:1.45}
+.chips{display:flex;flex-wrap:wrap;gap:6px;padding:14px 20px 6px}.chip{font-size:12px;padding:6px 12px;border-radius:20px;background:#fff;border:1px solid #e2dbd1}
+.proof{margin:10px 20px 16px;font-family:NSB;font-size:10.5px;letter-spacing:1.6px;color:#8c9883}
+.card{margin:0 14px 16px;background:#fff;border-radius:20px;overflow:hidden;box-shadow:0 6px 22px rgba(0,0,0,.06)}
+.ph{height:230px;background-size:cover;background-position:center;position:relative;cursor:pointer}
+.no{position:absolute;left:12px;top:12px;background:rgba(255,255,255,.94);font-family:NSB;font-size:12px;border-radius:12px;padding:3px 10px}
+.pick{position:absolute;right:12px;top:12px;background:#A3AE9A;color:#fff;font-family:NSB;font-size:10px;letter-spacing:1.5px;border-radius:12px;padding:5px 10px}
+.cnt{position:absolute;right:12px;bottom:12px;background:rgba(0,0,0,.45);color:#fff;font-size:11px;border-radius:10px;padding:3px 9px}
+.row{display:flex;justify-content:space-between;align-items:flex-end;padding:14px 16px 2px;gap:10px}.nm{font-family:NSB;font-size:16px}.ar{font-size:12.5px;color:#7a7a7a;margin-top:3px}
+.pr{font-family:NSB;font-size:19px;white-space:nowrap}.pr span{font-family:NS;font-size:11.5px;color:#7a7a7a;margin-left:3px}
+.facts{padding:6px 16px 0;font-size:12.5px;color:#555}
+.btns{display:flex;gap:8px;padding:12px 16px 16px}.btn{flex:1;text-align:center;font-size:13px;padding:11px 0;border-radius:13px;border:1px solid #2B2B2B;cursor:pointer;background:#fff}.btn.dark{background:#2B2B2B;color:#fff}
+.bar{position:fixed;left:0;right:0;bottom:0;padding:12px 14px calc(12px + env(safe-area-inset-bottom));background:linear-gradient(rgba(243,238,231,0),#F3EEE7 30%)}
+.bar .btn{display:block;max-width:452px;margin:0 auto;font-family:NSB;font-size:14px;padding:15px 0;border-radius:16px}
+.foot{padding:6px 22px 20px;font-size:11.5px;color:#8a8a8a;line-height:1.5}
+.sheet{position:fixed;inset:0;background:rgba(0,0,0,.35);display:none;align-items:flex-end;justify-content:center;z-index:9}
+.sheet.on{display:flex}.pane{width:100%;max-width:480px;background:#F3EEE7;border-radius:22px 22px 0 0;padding:20px 18px calc(22px + env(safe-area-inset-bottom))}
+.pane h2{font-family:IS;font-weight:400;font-size:28px}.pane p{font-size:13px;color:#6b6b6b;margin:6px 0 14px}
+.slots{display:grid;grid-template-columns:1fr 1fr;gap:8px}.slot{background:#fff;border:1px solid #e2dbd1;border-radius:14px;padding:13px 10px;text-align:center;font-size:13.5px;cursor:pointer}
+.slot b{display:block;font-family:NSB;font-size:14px}.slot.sel{border-color:#2B2B2B;background:#2B2B2B;color:#fff}
+.via{display:flex;gap:8px;margin-top:14px}.via .btn{font-family:NSB}
+.other{display:block;text-align:center;font-size:12.5px;color:#6b6b6b;margin-top:12px;text-decoration:underline;cursor:pointer}
+.lb{position:fixed;inset:0;background:#111;display:none;z-index:10;flex-direction:column}.lb.on{display:flex}
+.lb .sc{flex:1;display:flex;overflow-x:auto;scroll-snap-type:x mandatory}.lb img{min-width:100%;height:100%;object-fit:contain;scroll-snap-align:center}
+.lb .x{position:absolute;top:14px;right:16px;color:#fff;font-size:28px;cursor:pointer}
+</style></head><body>
+<div class="top"><div class="logo">ACRE REAL ESTATE</div><div class="av">J</div></div>
+<h1>Your Bangkok<br>shortlist</h1>
+<div class="sub" id="sub"></div>
+<div class="chips"><span class="chip">Rent or buy</span><span class="chip">Asoke to Sathorn</span><span class="chip">Move in Feb</span></div>
+<div class="proof">72 FOREIGNERS MOVED WITH MY HELP IN 2 YEARS</div>
+<div id="cards"></div>
+<div class="foot" id="foot"></div>
+<div class="bar"><a class="btn dark" id="top3">View my top 3 in one afternoon</a></div>
+<div class="sheet" id="sheet"><div class="pane"><h2 id="sh-t">Book a viewing</h2><p id="sh-p">Pick a time that suits you. I confirm with the owner and send you the address.</p>
+<div class="slots" id="slots"></div><div class="via"><a class="btn dark" id="wa">Book on WhatsApp</a><a class="btn" id="ln">LINE</a></div>
+<a class="other" id="oth">None of these times work</a></div></div>
+<div class="lb" id="lb"><div class="x" onclick="lb.classList.remove('on')">×</div><div class="sc" id="lbs"></div></div>
+<script>
+const D={"name": "", "units": [{"name": "Celes Asoke", "area": "Asoke", "price": "220K", "unit": "/ month", "photos": ["u1_1.jpg", "u1_2.jpg"], "pick": false}, {"name": "Laviq Thonglor", "area": "Thonglor", "price": "140K", "unit": "/ month", "photos": ["u2_1.jpg", "u2_2.jpg"], "pick": false}, {"name": "Supalai Icon Sathorn", "area": "Sathorn", "price": "150K", "unit": "/ month", "photos": ["u3_1.jpg", "u3_2.jpg"], "pick": false}, {"name": "The Monument Thong Lo", "area": "Thonglor", "price": "39.5M", "unit": "baht", "photos": ["u4_1.jpg", "u4_2.jpg"], "pick": false}, {"name": "The Esse Sukhumvit 36", "area": "Thonglor", "price": "25.2M", "unit": "baht", "photos": ["u5_1.jpg"], "pick": true}], "wa": "66949937880", "line": "https://line.me/R/ti/p/@194ecehr", "slots": {"days": [2, 3], "times": ["10am", "3pm"]}, "checked": "4 Dec"};const $=i=>document.getElementById(i);
+$('sub').textContent=`${D.units.length} homes I picked for you, checked on ${D.checked} and ready to view.`;
+$('foot').textContent='I confirm each unit with the owner before your viewing. Not your style? Message me and I send 5 more, free.';
+$('cards').innerHTML=D.units.map((u,i)=>`<div class="card"><div class="ph" style="background-image:url(${u.photos[0]})" onclick="gal(${i})"><span class="no">${i+1}</span>${u.pick?'<span class="pick">MY PICK</span>':''}<span class="cnt">${u.photos.length} photos</span></div>
+<div class="row"><div><div class="nm">${u.name}</div><div class="ar">${u.area}</div></div><div class="pr">${u.price}<span>${u.unit}</span></div></div>
+${u.facts?`<div class="facts">${u.facts}</div>`:''}<div class="btns"><a class="btn" onclick="gal(${i})">Photos</a><a class="btn dark" onclick="book([${i}])">Book a viewing</a></div></div>`).join('');
+function nextDays(){const out=[],d=new Date();for(let k=1;out.length<4&&k<15;k++){const x=new Date(d);x.setDate(d.getDate()+k);if(D.slots.days.includes(x.getDay()))out.push(x)}return out}
+let pick=null,units=[];
+function book(ix){units=ix;pick=null;$('sh-t').textContent=ix.length>1?'Your top 3, one afternoon':'Book a viewing';
+ $('sh-p').textContent=ix.length>1?'I line up '+ix.map(i=>D.units[i].name).join(', ')+' back to back so you see them in one trip.':'Pick a time for '+D.units[ix[0]].name+'. I confirm with the owner and send you the address.';
+ const ds=nextDays(),sl=[];ds.slice(0,2).forEach(d=>D.slots.times.forEach(t=>sl.push([d,t])));
+ $('slots').innerHTML=sl.map((s,k)=>`<div class="slot" onclick="sel(${k},this)" data-t="${s[0].toDateString()}|${s[1]}"><b>${s[0].toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'})}</b>${s[1]}</div>`).join('');
+ upd();$('sheet').classList.add('on')}
+function sel(k,el){document.querySelectorAll('.slot').forEach(e=>e.classList.remove('sel'));el.classList.add('sel');pick=el.dataset.t.split('|');pick[0]=new Date(pick[0]).toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'});upd()}
+function msg(alt){const n=units.map(i=>D.units[i].name).join(', ');return alt?`Hi Jason, I would like to view ${n}. Which other times do you have?`:`Hi Jason, I would like to view ${n}${pick?` on ${pick[0]} at ${pick[1]}`:''}.`}
+function upd(){$('wa').href='https://wa.me/'+D.wa+'?text='+encodeURIComponent(msg());$('ln').href=D.line;$('oth').href='https://wa.me/'+D.wa+'?text='+encodeURIComponent(msg(1))}
+$('sheet').onclick=e=>{if(e.target.id=='sheet')$('sheet').classList.remove('on')};
+$('top3').onclick=()=>{const t=D.units.map((u,i)=>i).sort((a,b)=>(D.units[b].pick?1:0)-(D.units[a].pick?1:0)).slice(0,3).sort();book(t)};
+function gal(i){$('lbs').innerHTML=D.units[i].photos.map(p=>`<img src="${p}" loading="lazy">`).join('');$('lb').classList.add('on')}
+</script></body></html>
