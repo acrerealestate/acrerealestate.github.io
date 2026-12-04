@@ -1,0 +1,118 @@
+{
+ "name": "",
+ "units": [
+  {
+   "name": "Celes Asoke",
+   "area": "Asoke",
+   "price": "220K",
+   "unit": "/ month",
+   "photos": [
+    {
+     "f": "u1_1.jpg",
+     "w": 1200,
+     "h": 1389
+    },
+    {
+     "f": "u1_2.jpg",
+     "w": 1200,
+     "h": 1389
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "Laviq Thonglor",
+   "area": "Thonglor",
+   "price": "140K",
+   "unit": "/ month",
+   "photos": [
+    {
+     "f": "u2_1.jpg",
+     "w": 1050,
+     "h": 1400
+    },
+    {
+     "f": "u2_2.jpg",
+     "w": 1050,
+     "h": 1400
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "Supalai Icon Sathorn",
+   "area": "Sathorn",
+   "price": "150K",
+   "unit": "/ month",
+   "photos": [
+    {
+     "f": "u3_1.jpg",
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "f": "u3_2.jpg",
+     "w": 1400,
+     "h": 1050
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "The Monument Thong Lo",
+   "area": "Thonglor",
+   "price": "39.5M",
+   "unit": "baht",
+   "photos": [
+    {
+     "f": "u4_1.jpg",
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "f": "u4_2.jpg",
+     "w": 1400,
+     "h": 1050
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "The Esse Sukhumvit 36",
+   "area": "Thonglor",
+   "price": "25.2M",
+   "unit": "baht",
+   "photos": [
+    {
+     "f": "u5_1.jpg",
+     "w": 1052,
+     "h": 1400
+    }
+   ],
+   "pick": true
+  }
+ ],
+ "wa": "66949937880",
+ "line": "https://line.me/R/ti/p/@194ecehr",
+ "slots": {
+  "days": [
+   2,
+   3
+  ],
+  "times": [
+   "10am",
+   "3pm"
+  ]
+ },
+ "checked": "4 Dec",
+ "brief": [
+  [
+   "Looking to",
+   "Rent or buy"
+  ],
+  [
+   "area",
+   "Asoke to Sathorn"
+  ]
+ ]
+}

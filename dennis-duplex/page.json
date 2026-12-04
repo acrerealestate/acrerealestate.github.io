@@ -1,0 +1,153 @@
+{
+ "name": "Dennis",
+ "units": [
+  {
+   "name": "MUNIQ Sukhumvit 23",
+   "area": "Asoke",
+   "price": "70K",
+   "unit": "/ month",
+   "facts": "2 bed, 65.5 sqm, 300 m to BTS Asok",
+   "photos": [
+    {
+     "f": "u1_1.jpg",
+     "w": 1442,
+     "h": 960
+    },
+    {
+     "f": "u1_2.jpg",
+     "w": 960,
+     "h": 1236
+    },
+    {
+     "f": "u1_3.jpg",
+     "w": 1172,
+     "h": 480
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "Wyndham Residence",
+   "area": "Queen Sirikit Centre",
+   "price": "70K",
+   "unit": "/ month",
+   "facts": "2 bed, 75 sqm, 80 m to the MRT",
+   "photos": [
+    {
+     "f": "u2_1.jpg",
+     "w": 590,
+     "h": 394
+    },
+    {
+     "f": "u2_2.jpg",
+     "w": 590,
+     "h": 394
+    },
+    {
+     "f": "u2_3.jpg",
+     "w": 590,
+     "h": 394
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "Supalai Icon Sathorn",
+   "area": "Sathorn",
+   "price": "100K",
+   "unit": "/ month",
+   "facts": "2 bed, 92 sqm, high floor city view",
+   "photos": [
+    {
+     "f": "u3_1.jpg",
+     "w": 590,
+     "h": 393
+    },
+    {
+     "f": "u3_2.jpg",
+     "w": 393,
+     "h": 590
+    },
+    {
+     "f": "u3_3.jpg",
+     "w": 393,
+     "h": 590
+    }
+   ],
+   "pick": true
+  },
+  {
+   "name": "Khun by Yoo",
+   "area": "Thonglor",
+   "price": "130K",
+   "unit": "/ month",
+   "facts": "2 bed, 82 sqm, designer interiors",
+   "photos": [
+    {
+     "f": "u4_1.jpg",
+     "w": 590,
+     "h": 384
+    },
+    {
+     "f": "u4_2.jpg",
+     "w": 585,
+     "h": 296
+    },
+    {
+     "f": "u4_3.jpg",
+     "w": 590,
+     "h": 384
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "Laviq",
+   "area": "Thonglor",
+   "price": "140K",
+   "unit": "/ month",
+   "facts": "2 bed duplex, 97.5 sqm, city panorama",
+   "photos": [
+    {
+     "f": "u5_1.jpg",
+     "w": 1479,
+     "h": 1109
+    },
+    {
+     "f": "u5_2.jpg",
+     "w": 1479,
+     "h": 1109
+    },
+    {
+     "f": "u5_3.jpg",
+     "w": 1479,
+     "h": 1109
+    }
+   ],
+   "pick": false
+  }
+ ],
+ "wa": "66829826987",
+ "line": "https://line.me/R/ti/p/@194ecehr",
+ "slots": {
+  "days": [
+   2,
+   3
+  ],
+  "times": [
+   "10am",
+   "3pm"
+  ]
+ },
+ "checked": "4 Dec",
+ "brief": [
+  [
+   "budget",
+   "70K to 140K a month"
+  ],
+  [
+   "Style",
+   "Bright, styled, city views"
+  ]
+ ]
+}

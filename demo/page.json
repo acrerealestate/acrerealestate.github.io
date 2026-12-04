@@ -1,0 +1,138 @@
+{
+ "name": "",
+ "lang": "en",
+ "units": [
+  {
+   "name": "Noble Form Thonglor",
+   "area": "Thonglor",
+   "price": "38K",
+   "unit": "/ month",
+   "photos": [
+    {
+     "f": "u1_1.jpg",
+     "w": 1050,
+     "h": 1400
+    },
+    {
+     "f": "u1_2.jpg",
+     "w": 1050,
+     "h": 1400
+    },
+    {
+     "f": "u1_3.jpg",
+     "w": 1050,
+     "h": 1400
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "Rhythm Sukhumvit 44/1",
+   "area": "Sukhumvit 44",
+   "price": "30K",
+   "unit": "/ month",
+   "photos": [
+    {
+     "f": "u2_1.jpg",
+     "w": 1050,
+     "h": 1400
+    },
+    {
+     "f": "u2_2.jpg",
+     "w": 1050,
+     "h": 1400
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "Chapter Thonglor 25",
+   "area": "Thonglor",
+   "price": "27K",
+   "unit": "/ month",
+   "photos": [
+    {
+     "f": "u3_1.jpg",
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "f": "u3_2.jpg",
+     "w": 1400,
+     "h": 1050
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "The Lumpini 24",
+   "area": "Sukhumvit 24",
+   "price": "33K",
+   "unit": "/ month",
+   "photos": [
+    {
+     "f": "u4_1.jpg",
+     "w": 1050,
+     "h": 1400
+    },
+    {
+     "f": "u4_2.jpg",
+     "w": 1050,
+     "h": 1400
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "The Niche Pride",
+   "area": "Thonglor",
+   "price": "21K",
+   "unit": "/ month",
+   "photos": [
+    {
+     "f": "u5_1.jpg",
+     "w": 1050,
+     "h": 1400
+    },
+    {
+     "f": "u5_2.jpg",
+     "w": 853,
+     "h": 1280
+    }
+   ],
+   "pick": true
+  }
+ ],
+ "wa": "66949937880",
+ "line": "https://line.me/R/ti/p/@194ecehr",
+ "slots": [
+  {
+   "days": [
+    2,
+    3
+   ],
+   "times": [
+    "10",
+    "15"
+   ]
+  },
+  {
+   "days": [
+    6
+   ],
+   "times": [
+    "11"
+   ]
+  }
+ ],
+ "brief": [
+  [
+   "budget",
+   "Under 40K a month"
+  ],
+  [
+   "area",
+   "Thonglor"
+  ]
+ ]
+}

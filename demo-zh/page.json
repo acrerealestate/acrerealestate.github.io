@@ -1,0 +1,138 @@
+{
+ "name": "",
+ "lang": "zh",
+ "units": [
+  {
+   "name": "Noble Form Thonglor",
+   "area": "通罗",
+   "price": "38,000",
+   "unit": "泰铢/月",
+   "photos": [
+    {
+     "f": "u1_1.jpg",
+     "w": 1050,
+     "h": 1400
+    },
+    {
+     "f": "u1_2.jpg",
+     "w": 1050,
+     "h": 1400
+    },
+    {
+     "f": "u1_3.jpg",
+     "w": 1050,
+     "h": 1400
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "Rhythm Sukhumvit 44/1",
+   "area": "素坤逸 44 巷",
+   "price": "30,000",
+   "unit": "泰铢/月",
+   "photos": [
+    {
+     "f": "u2_1.jpg",
+     "w": 1050,
+     "h": 1400
+    },
+    {
+     "f": "u2_2.jpg",
+     "w": 1050,
+     "h": 1400
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "Chapter Thonglor 25",
+   "area": "通罗",
+   "price": "27,000",
+   "unit": "泰铢/月",
+   "photos": [
+    {
+     "f": "u3_1.jpg",
+     "w": 1400,
+     "h": 1050
+    },
+    {
+     "f": "u3_2.jpg",
+     "w": 1400,
+     "h": 1050
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "The Lumpini 24",
+   "area": "素坤逸 24 巷",
+   "price": "33,000",
+   "unit": "泰铢/月",
+   "photos": [
+    {
+     "f": "u4_1.jpg",
+     "w": 1050,
+     "h": 1400
+    },
+    {
+     "f": "u4_2.jpg",
+     "w": 1050,
+     "h": 1400
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "The Niche Pride",
+   "area": "通罗",
+   "price": "21,000",
+   "unit": "泰铢/月",
+   "photos": [
+    {
+     "f": "u5_1.jpg",
+     "w": 1050,
+     "h": 1400
+    },
+    {
+     "f": "u5_2.jpg",
+     "w": 853,
+     "h": 1280
+    }
+   ],
+   "pick": true
+  }
+ ],
+ "wa": "66949937880",
+ "line": "https://line.me/R/ti/p/@194ecehr",
+ "slots": [
+  {
+   "days": [
+    2,
+    3
+   ],
+   "times": [
+    "10",
+    "15"
+   ]
+  },
+  {
+   "days": [
+    6
+   ],
+   "times": [
+    "11"
+   ]
+  }
+ ],
+ "brief": [
+  [
+   "budget",
+   "月租 4 万以下"
+  ],
+  [
+   "area",
+   "通罗"
+  ]
+ ]
+}

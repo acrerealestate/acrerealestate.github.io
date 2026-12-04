@@ -1,0 +1,123 @@
+{
+ "name": "",
+ "units": [
+  {
+   "name": "The Ashton Asoke",
+   "area": "Asoke",
+   "price": "45K",
+   "unit": "/ month",
+   "photos": [
+    {
+     "f": "u1_1.jpg",
+     "w": 1070,
+     "h": 1400
+    },
+    {
+     "f": "u1_2.jpg",
+     "w": 934,
+     "h": 1400
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "Wyndham Residence",
+   "area": "Siam",
+   "price": "70K",
+   "unit": "/ month",
+   "photos": [
+    {
+     "f": "u2_1.jpg",
+     "w": 1400,
+     "h": 934
+    },
+    {
+     "f": "u2_2.jpg",
+     "w": 1400,
+     "h": 934
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "The Esse Asoke",
+   "area": "Asoke",
+   "price": "45K",
+   "unit": "/ month",
+   "photos": [
+    {
+     "f": "u3_1.jpg",
+     "w": 1400,
+     "h": 934
+    },
+    {
+     "f": "u3_2.jpg",
+     "w": 1400,
+     "h": 934
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "BEATNIQ Sukhumvit 32",
+   "area": "Thonglor",
+   "price": "67K",
+   "unit": "/ month",
+   "photos": [
+    {
+     "f": "u4_1.jpg",
+     "w": 1400,
+     "h": 933
+    },
+    {
+     "f": "u4_2.jpg",
+     "w": 1400,
+     "h": 933
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "28 Chidlom",
+   "area": "Chidlom",
+   "price": "50K",
+   "unit": "/ month",
+   "photos": [
+    {
+     "f": "u5_1.jpg",
+     "w": 1400,
+     "h": 933
+    },
+    {
+     "f": "u5_2.jpg",
+     "w": 1400,
+     "h": 933
+    }
+   ],
+   "pick": true
+  }
+ ],
+ "wa": "66949937880",
+ "line": "https://line.me/R/ti/p/@194ecehr",
+ "slots": {
+  "days": [
+   2,
+   3
+  ],
+  "times": [
+   "10am",
+   "3pm"
+  ]
+ },
+ "checked": "4 Dec",
+ "brief": [
+  [
+   "budget",
+   "40K to 80K a month"
+  ],
+  [
+   "area",
+   "Asoke to Chidlom"
+  ]
+ ]
+}
