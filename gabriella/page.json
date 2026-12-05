@@ -1,0 +1,158 @@
+{
+ "name": "Gabriella",
+ "lang": "en",
+ "units": [
+  {
+   "name": "Ashton Residence 41",
+   "area": "Phrom Phong",
+   "price": "125K",
+   "unit": "/ month",
+   "facts": "Duplex, 3 bedrooms, 131 sqm, pool access, pet friendly",
+   "photos": [
+    {
+     "f": "u1_1.jpg",
+     "w": 1440,
+     "h": 960
+    },
+    {
+     "f": "u1_2.jpg",
+     "w": 843,
+     "h": 1265
+    },
+    {
+     "f": "u1_3.jpg",
+     "w": 843,
+     "h": 1265
+    },
+    {
+     "f": "u1_4.jpg",
+     "w": 1440,
+     "h": 960
+    }
+   ],
+   "pick": true
+  },
+  {
+   "name": "Supalai Icon Sathorn",
+   "area": "Sathorn",
+   "price": "150K",
+   "unit": "/ month",
+   "facts": "Brand new corner unit, 3 bedrooms, 115 sqm",
+   "photos": [
+    {
+     "f": "u2_1.jpg",
+     "w": 1280,
+     "h": 960
+    },
+    {
+     "f": "u2_2.jpg",
+     "w": 1280,
+     "h": 960
+    },
+    {
+     "f": "u2_3.jpg",
+     "w": 1280,
+     "h": 960
+    },
+    {
+     "f": "u2_4.jpg",
+     "w": 1280,
+     "h": 960
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "Domus 18",
+   "area": "Sukhumvit 18",
+   "price": "150K",
+   "unit": "/ month",
+   "facts": "3 bedrooms, 4 bathrooms, 212 sqm, BTS Asoke",
+   "photos": [
+    {
+     "f": "u3_1.jpg",
+     "w": 590,
+     "h": 442
+    },
+    {
+     "f": "u3_2.jpg",
+     "w": 590,
+     "h": 442
+    },
+    {
+     "f": "u3_3.jpg",
+     "w": 590,
+     "h": 443
+    },
+    {
+     "f": "u3_4.jpg",
+     "w": 590,
+     "h": 442
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "Whizdom Essence",
+   "area": "Punnawithi",
+   "price": "155K",
+   "unit": "/ month",
+   "facts": "Penthouse, 4 bedrooms, 202 sqm, pool and gym",
+   "photos": [
+    {
+     "f": "u4_1.jpg",
+     "w": 960,
+     "h": 1280
+    },
+    {
+     "f": "u4_2.jpg",
+     "w": 960,
+     "h": 1280
+    },
+    {
+     "f": "u4_3.jpg",
+     "w": 960,
+     "h": 1280
+    },
+    {
+     "f": "u4_4.jpg",
+     "w": 960,
+     "h": 1280
+    }
+   ],
+   "pick": false
+  }
+ ],
+ "wa": "66949937880",
+ "line": "https://line.me/R/ti/p/@194ecehr",
+ "slots": [
+  {
+   "days": [
+    2,
+    3
+   ],
+   "times": [
+    "10",
+    "15"
+   ]
+  },
+  {
+   "days": [
+    6
+   ],
+   "times": [
+    "11"
+   ]
+  }
+ ],
+ "brief": [
+  [
+   "budget",
+   "130K to 160K a month"
+  ],
+  [
+   "area",
+   "Close to BTS"
+  ]
+ ]
+}
