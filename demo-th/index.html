@@ -43,7 +43,32 @@ h1{font:400 46px/1.0 IS,LF,serif;letter-spacing:-.01em;max-width:11ch;white-spac
 .lb{position:fixed;inset:0;background:#111;display:none;z-index:10;flex-direction:column}.lb.on{display:flex}
 .lb .sc{flex:1;display:flex;overflow-x:auto;scroll-snap-type:x mandatory}.lb .sc div{min-width:100%;height:100%;display:flex;align-items:center;justify-content:center;scroll-snap-align:center}.lb img{max-width:100%;max-height:100%;object-fit:contain}
 .lb .ar2{position:absolute;top:50%;transform:translateY(-50%);color:#fff;font-size:34px;padding:16px;cursor:pointer;user-select:none}.lb .pv{left:6px}.lb .nx{right:6px}@media(hover:none){.lb .ar2{display:none}}
-@media(min-width:900px){body,.nav,.bar a,.pane{max-width:760px}.hero{max-height:720px}h1{font-size:60px}.main{aspect-ratio:16/10}}
+@media(min-width:760px){
+body,.nav{max-width:900px}.bar a{max-width:900px}
+.hero{max-height:560px;padding:0 32px 40px}h1{font-size:56px;max-width:14ch}.nav{padding:20px 32px}
+.brief{margin:0 32px}.intro{padding:26px 32px 4px;max-width:62ch}
+#units{display:grid;grid-template-columns:1fr 1fr;column-gap:28px;row-gap:8px;padding:0 32px;align-items:start;grid-auto-flow:dense}
+.u{border-bottom:0;padding:28px 0 0}.uh,.ub,.acts{padding-left:0;padding-right:0}.main{margin:0}.strip{display:none}
+.main,.strip span{transition:transform .25s ease,box-shadow .25s ease}
+.main:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(43,43,43,.14)}.strip span:hover{transform:translateY(-2px)}
+.btn{transition:background .2s ease}.btn:hover{background:#000}.txt:hover{opacity:.7}
+.main.fit{overflow:hidden;background-color:#2B2B2B}
+.main.fit:before{content:"";position:absolute;inset:-30px;background:inherit;background-size:cover;filter:blur(22px) brightness(.75)}
+.main.fit:after{content:"";position:absolute;inset:0;background:inherit;background-size:contain;background-repeat:no-repeat;background-position:center}
+.ft{padding:44px 32px 48px}.ft p{max-width:52ch}
+.sheet{align-items:center}.pane{max-width:520px;border-radius:6px;padding:30px 28px}
+.slot{transition:border-color .2s ease}.slot:hover{border-color:#2B2B2B}.via a:hover{opacity:.85}
+.lb{background:rgba(17,17,17,.94)}.lb .sc div{padding:4vh 7vw}.lb img{max-height:85vh}
+}
+@media(min-width:1100px){
+body,.nav{max-width:1200px}.bar{display:none}body{padding-bottom:0}.toast{bottom:32px}
+.hero{max-height:600px;padding:0 48px 48px}h1{font-size:64px;max-width:16ch}.nav{padding:24px 48px}
+.nav .lk{border:1px solid rgba(255,255,255,.75);padding:10px 18px;font-size:13px;transition:background .2s ease,color .2s ease}.nav .lk:hover{background:#fff;color:#2B2B2B}
+.brief{margin:0 48px;grid-template-columns:repeat(auto-fit,minmax(160px,220px))}.intro{padding:28px 48px 6px}
+#units{grid-template-columns:repeat(3,1fr);column-gap:32px;padding:0 48px}
+.u.pk2{grid-column:span 2}.u.pk2 .main{aspect-ratio:16/10}.u.pk2 .nm{font-size:36px}
+.ft{padding:52px 48px 56px}
+}
 .lb .n{position:absolute;bottom:22px;left:0;right:0;text-align:center;color:#fff;font-size:13px}.lb .x{position:absolute;top:12px;right:18px;color:#fff;font-size:30px;cursor:pointer}
 body{letter-spacing:0}h1{font:600 36px/1.25 LF,IN,sans-serif;max-width:none}.nm{font:600 23px/1.25 LF,IN,sans-serif}.pane h2{font:600 24px/1.25 LF,IN,sans-serif}</style></head><body><header class="nav"><a class="brand" href="#"><img src="../assets/mark-white.png" alt="Acre Real Estate">ACRE REAL ESTATE</a><a class="lk" id="navb"></a></header>
 <div class="hero" id="hero"><div class="for" id="for"></div><h1 id="h1"></h1></div>
@@ -54,7 +79,7 @@ body{letter-spacing:0}h1{font:600 36px/1.25 LF,IN,sans-serif;max-width:none}.nm{
 <div class="ct"><a href="https://wa.me/66949937880">WhatsApp 094 993 7880</a><a href="https://line.me/R/ti/p/@194ecehr">LINE @194ecehr</a><span>WeChat jasonbkk8</span><span style="color:#8a857d;font-weight:400;margin-top:8px">Acre Real Estate, Bangkok</span></div></footer>
 <div class="bar"><a id="top3"></a></div><div class="toast" id="toast"></div>
 <div class="sheet" id="sheet"><div class="pane"><h2 id="sh-t"></h2><p id="sh-p"></p><div class="slots" id="slots"></div><div class="via"><a id="b1"></a><a id="b2"></a></div><a class="other" id="oth"></a></div></div>
-<div class="lb" id="lb"><div class="x" onclick="lb.classList.remove('on')">&times;</div><div class="sc" id="lbs"></div><div class="ar2 pv" onclick="step(-1)">&#8249;</div><div class="ar2 nx" onclick="step(1)">&#8250;</div><div class="n" id="lbn"></div></div><script>const D={"name": "", "lang": "th", "units": [{"name": "Noble Form Thonglor", "area": "ทองหล่อ", "price": "38,000", "unit": "บาท/เดือน", "photos": [{"f": "u1_1.jpg", "w": 1050, "h": 1400}, {"f": "u1_2.jpg", "w": 1050, "h": 1400}, {"f": "u1_3.jpg", "w": 1050, "h": 1400}], "pick": false}, {"name": "Rhythm Sukhumvit 44/1", "area": "สุขุมวิท 44", "price": "30,000", "unit": "บาท/เดือน", "photos": [{"f": "u2_1.jpg", "w": 1050, "h": 1400}, {"f": "u2_2.jpg", "w": 1050, "h": 1400}], "pick": false}, {"name": "Chapter Thonglor 25", "area": "ทองหล่อ", "price": "27,000", "unit": "บาท/เดือน", "photos": [{"f": "u3_1.jpg", "w": 1400, "h": 1050}, {"f": "u3_2.jpg", "w": 1400, "h": 1050}], "pick": false}, {"name": "The Lumpini 24", "area": "สุขุมวิท 24", "price": "33,000", "unit": "บาท/เดือน", "photos": [{"f": "u4_1.jpg", "w": 1050, "h": 1400}, {"f": "u4_2.jpg", "w": 1050, "h": 1400}], "pick": false}, {"name": "The Niche Pride", "area": "ทองหล่อ", "price": "21,000", "unit": "บาท/เดือน", "photos": [{"f": "u5_1.jpg", "w": 1050, "h": 1400}, {"f": "u5_2.jpg", "w": 853, "h": 1280}], "pick": true}], "wa": "66949937880", "line": "https://line.me/R/ti/p/@194ecehr", "slots": [{"days": [2, 3], "times": ["10", "15"]}, {"days": [6], "times": ["11"]}], "brief": [["budget", "ไม่เกิน 40,000 บาทต่อเดือน"], ["area", "ทองหล่อ"]]};
+<div class="lb" id="lb"><div class="x" onclick="lb.classList.remove('on')">&times;</div><div class="sc" id="lbs"></div><div class="ar2 pv" onclick="step(-1)">&#8249;</div><div class="ar2 nx" onclick="step(1)">&#8250;</div><div class="n" id="lbn"></div></div><script>const D={"name": "", "lang": "th", "units": [{"name": "Noble Form Thonglor", "area": "ทองหล่อ", "price": "38,000", "unit": "บาท/เดือน", "photos": [{"f": "u1_1.jpg", "w": 1050, "h": 1400}, {"f": "u1_2.jpg", "w": 1050, "h": 1400}, {"f": "u1_3.jpg", "w": 1050, "h": 1400}], "pick": false}, {"name": "Rhythm Sukhumvit 44/1", "area": "สุขุมวิท 44", "price": "30,000", "unit": "บาท/เดือน", "photos": [{"f": "u2_1.jpg", "w": 1050, "h": 1400}, {"f": "u2_2.jpg", "w": 1050, "h": 1400}], "pick": false}, {"name": "Chapter Thonglor 25", "area": "ทองหล่อ", "price": "27,000", "unit": "บาท/เดือน", "photos": [{"f": "u3_1.jpg", "w": 1400, "h": 1050}, {"f": "u3_2.jpg", "w": 1400, "h": 1050}], "pick": false}, {"name": "The Lumpini 24", "area": "สุขุมวิท 24", "price": "33,000", "unit": "บาท/เดือน", "photos": [{"f": "u4_1.jpg", "w": 1050, "h": 1400}, {"f": "u4_2.jpg", "w": 1050, "h": 1400}], "pick": false}, {"name": "The Niche Pride", "area": "ทองหล่อ", "price": "21,000", "unit": "บาท/เดือน", "photos": [{"f": "u5_1.jpg", "w": 1050, "h": 1400}, {"f": "u5_2.jpg", "w": 853, "h": 1280}], "pick": true}], "wa": "66949937880", "line": "https://line.me/R/ti/p/@194ecehr", "slots": [{"days": [2, 3], "times": ["10", "15"]}, {"days": [6], "times": ["11"]}], "brief": [["budget", "ไม่เกิน 40,000 บาทต่อเดือน"], ["area", "ทองหล่อ"]], "an": "Jason"};
 const $=i=>document.getElementById(i);
 const T={
 en:{h1:(n,c)=>`${c} homes picked for you`,for:n=>n?`Prepared for ${n}`:'Prepared for you',intro:(c,d)=>`I went through what is available right now and kept the ${c} that fit your brief. Tap a photo to see the rest.`,
@@ -62,19 +87,19 @@ en:{h1:(n,c)=>`${c} homes picked for you`,for:n=>n?`Prepared for ${n}`:'Prepared
  st1:'Book a viewing',sp1:n=>`Pick a time for ${n}. I confirm with the owner and send you the address.`,st3:'Your top 3, one afternoon',sp3:n=>`I line up ${n} back to back so you see them in one trip.`,
  oth:'None of these times work',foot:'I confirm every unit with the owner before you view it. If none of these feel right, message me and I will send 5 more at no cost.',
  b:{budget:'Budget',area:'Area'},t:{'10':'10am','11':'11am','15':'3pm'},loc:'en-GB',copied:'Copied',sep:', ',
- msg:(n,d,t)=>`Hi Jason, I would like to view ${n}${d?` on ${d} at ${t}`:''}.`,alt:n=>`Hi Jason, I would like to view ${n}. Which other times do you have?`},
+ msg:(n,d,t)=>`Hi ${D.an}, I would like to view ${n}${d?` on ${d} at ${t}`:''}.`,alt:n=>`Hi ${D.an}, I would like to view ${n}. Which other times do you have?`},
 zh:{h1:(n,c)=>`为你挑选的\n${c} 套房源`,for:n=>n?`为 ${n} 准备`:'为你准备',intro:(c,d)=>`我看过目前在租在售的房源，留下最符合你要求的 ${c} 套。点照片可以看更多。`,
  proof:'2 年来我帮 72 位外国人在曼谷安了家。',pick:'我的首选',of:(i,n)=>`第 ${i} 套，共 ${n} 套`,ph:'看全部照片',nav:'看前 3 套',book:'预约看房',top3:'一个下午看完我选的前 3 套',
  st1:'预约看房',sp1:n=>`选个方便的时间看 ${n}，我跟房东确认后把地址发给你`,st3:'前 3 套，一个下午看完',sp3:n=>`我把 ${n} 排在一起，一趟就能看完`,
  oth:'这些时间都不方便',foot:'看房前我会逐一跟房东确认。都不喜欢的话，给我发消息，我免费再找 5 套。',
  b:{budget:'预算',area:'区域'},t:{'10':'上午 10 点','11':'上午 11 点','15':'下午 3 点'},loc:'zh-CN',copied:'已复制',sep:'、',
- msg:(n,d,t)=>d?`你好 Jason，我想看 ${n}，时间 ${d} ${t}`:`你好 Jason，我想看 ${n}`,alt:n=>`你好 Jason，我想看 ${n}，还有别的时间吗？`},
+ msg:(n,d,t)=>d?`你好 ${D.an}，我想看 ${n}，时间 ${d} ${t}`:`你好 ${D.an}，我想看 ${n}`,alt:n=>`你好 ${D.an}，我想看 ${n}，还有别的时间吗？`},
 th:{h1:(n,c)=>`${c} ห้อง\nที่ผมคัดมาให้คุณ`,for:n=>n?`จัดเตรียมให้คุณ${n}`:'จัดเตรียมให้คุณ',intro:(c,d)=>`ผมดูห้องที่ว่างตอนนี้ แล้วเลือกไว้ ${c} ห้องที่ตรงกับที่คุณต้องการ แตะรูปเพื่อดูรูปทั้งหมด`,
  proof:'ลูกค้าคนไทยกว่า 90 ราย ได้บ้านใหม่กับผม',pick:'ห้องที่ผมเลือก',of:(i,n)=>`ห้องที่ ${i} จาก ${n}`,ph:'ดูรูปทั้งหมด',nav:'ดู 3 ห้องแนะนำ',book:'นัดดูห้อง',top3:'ดู 3 ห้องที่แนะนำในบ่ายเดียว',
  st1:'นัดดูห้อง',sp1:n=>`เลือกเวลาที่สะดวกสำหรับ ${n} แล้วผมจะเช็กกับเจ้าของห้องและส่งที่อยู่ให้`,st3:'3 ห้องเด่น ดูจบในบ่ายเดียว',sp3:n=>`ผมจะนัด ${n} ต่อกันให้ ดูครบในรอบเดียว`,
  oth:'เวลาเหล่านี้ยังไม่สะดวก',foot:'ทุกห้องผมเช็กกับเจ้าของก่อนนัดดูเสมอ ถ้ายังไม่ถูกใจ ทักมาได้เลย ผมหาให้อีก 5 ห้องฟรี',
  b:{budget:'งบ',area:'ย่าน'},t:{'10':'10.00 น.','11':'11.00 น.','15':'15.00 น.'},loc:'th-TH',copied:'คัดลอกแล้ว',sep:', ',
- msg:(n,d,t)=>d?`สวัสดี คุณ Jason อยากนัดดู ${n} วัน${d} เวลา ${t}`:`สวัสดี คุณ Jason อยากนัดดู ${n}`,alt:n=>`สวัสดี คุณ Jason อยากนัดดู ${n} ขอเวลาอื่นเพิ่มเติม`}
+ msg:(n,d,t)=>d?`สวัสดี คุณ ${D.an} อยากนัดดู ${n} วัน${d} เวลา ${t}`:`สวัสดี คุณ ${D.an} อยากนัดดู ${n}`,alt:n=>`สวัสดี คุณ ${D.an} อยากนัดดู ${n} ขอเวลาอื่นเพิ่มเติม`}
 }[D.lang||'en'];
 const N=D.units.length,tl=x=>T.t[x]||x,bg=p=>`background-image:url('${p.f}')`;
 document.title=T.h1(D.name,N)+' | Acre Real Estate';
@@ -83,7 +108,7 @@ if(D.units[0]&&D.units[0].photos[0])$('hero').style.backgroundImage=`url('${D.un
 $('brief').innerHTML=(D.brief||[]).map(b=>`<div><small>${T.b[b[0]]||b[0]}</small>${b[1]}</div>`).join('');if(!(D.brief||[]).length)$('brief').style.display='none';
 $('top3').textContent=T.top3;$('oth').textContent=T.oth;$('foot').textContent=T.foot;$('proof').textContent=T.proof;$('navb').textContent=T.nav;
 $('units').innerHTML=D.units.map((u,i)=>{const p=u.photos,r=p[0]?p[0].w/p[0].h:1.4,fit=(r<0.5||r>2.6)?' fit':'';
- return `<section class="u"><div class="uh"><span>${T.of(i+1,N)}</span>${u.pick?`<span class="pk">${T.pick}</span>`:''}</div>
+ return `<section class="u${u.pick?' pk2':''}"><div class="uh"><span>${T.of(i+1,N)}</span>${u.pick?`<span class="pk">${T.pick}</span>`:''}</div>
  ${p.length?`<div class="main${fit}" style="${bg(p[0])}" onclick="gal(${i},0)"></div>`:''}
  ${p.length>2?`<div class="strip">${p.slice(1,4).map((q,k)=>`<span style="${bg(q)}" onclick="gal(${i},${k+1})"></span>`).join('')}</div>`:''}
  <div class="ub"><div class="nm">${u.name}</div><div class="ln"><span class="ar">${u.area}</span><span class="pr">${u.price}<small>${u.unit}</small></span></div>${u.facts?`<div class="facts">${u.facts}</div>`:''}</div>
@@ -92,10 +117,10 @@ const SL=Array.isArray(D.slots)?D.slots:[D.slots];
 function nextSlots(){const all=[],d=new Date();for(let k=2;k<16;k++){const x=new Date(d);x.setDate(d.getDate()+k);SL.forEach((g,gi)=>{if(g.days.includes(x.getDay()))g.times.forEach(t=>all.push([x,t,gi]))})}
  const pick=[];SL.forEach((g,gi)=>{const s=all.find(z=>z[2]==gi);if(s)pick.push(s)});all.forEach(z=>{if(pick.length<4&&!pick.includes(z))pick.push(z)});return pick.sort((p,q)=>p[0]-q[0]||(+p[1])-(+q[1])).slice(0,4)}
 const fd=x=>x.toLocaleDateString(T.loc,{weekday:'short',day:'numeric',month:'short'});
-let pick=null,units=[];
-function book(ix){units=ix;pick=null;const names=ix.map(i=>D.units[i].name).join(T.sep);$('sh-t').textContent=ix.length>1?T.st3:T.st1;$('sh-p').textContent=ix.length>1?T.sp3(names):T.sp1(names);
+let pick=null,raw=null,units=[];
+function book(ix){units=ix;pick=null;raw=null;const names=ix.map(i=>D.units[i].name).join(T.sep);$('sh-t').textContent=ix.length>1?T.st3:T.st1;$('sh-p').textContent=ix.length>1?T.sp3(names):T.sp1(names);
  $('slots').innerHTML=nextSlots().map((s,k)=>`<div class="slot" onclick="sel(this)" data-t="${s[0].toDateString()}|${s[1]}"><b>${fd(s[0])}</b>${tl(s[1])}</div>`).join('');upd();$('sheet').classList.add('on')}
-function sel(el){document.querySelectorAll('.slot').forEach(e=>e.classList.remove('sel'));el.classList.add('sel');pick=el.dataset.t.split('|');pick[0]=fd(new Date(pick[0]));pick[1]=tl(pick[1]);upd()}
+function sel(el){document.querySelectorAll('.slot').forEach(e=>e.classList.remove('sel'));el.classList.add('sel');raw=el.dataset.t;pick=raw.split('|');pick[0]=fd(new Date(pick[0]));pick[1]=tl(pick[1]);upd()}
 function msg(alt){const n=units.map(i=>D.units[i].name).join(T.sep);return alt?T.alt(n):T.msg(n,pick&&pick[0],pick&&pick[1])}
 const wa=m=>'https://wa.me/'+D.wa+'?text='+encodeURIComponent(m),lineMsg=m=>'https://line.me/R/oaMessage/@194ecehr/?'+encodeURIComponent(m);
 function toast(){$('toast').textContent=T.copied;$('toast').classList.add('on');setTimeout(()=>$('toast').classList.remove('on'),1500)}
@@ -103,6 +128,10 @@ function upd(){const L=D.lang||'en';
  if(L=='zh'){$('b1').textContent='微信 jasonbkk8 复制';$('b1').removeAttribute('href');$('b1').onclick=()=>{navigator.clipboard&&navigator.clipboard.writeText('jasonbkk8');toast()};$('b2').textContent='WhatsApp 预约';$('b2').href=wa(msg());$('oth').href=wa(msg(1))}
  else if(L=='th'){$('b1').textContent='นัดผ่าน LINE';$('b1').href=lineMsg(msg());$('b1').onclick=null;$('b2').textContent='WhatsApp';$('b2').href=wa(msg());$('oth').href=lineMsg(msg(1))}
  else{$('b1').textContent='Book on WhatsApp';$('b1').href=wa(msg());$('b1').onclick=null;$('b2').textContent='LINE';$('b2').href=D.line;$('oth').href=wa(msg(1))}}
+function ping(alt){if(!D.ep)return;try{let sl='none';if(alt)sl='other times';else if(raw){const r=raw.split('|');sl=new Date(r[0]).toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'})+' '+({'10':'10am','11':'11am','15':'3pm'}[r[1]]||r[1])}
+ const b=JSON.stringify({slug:D.slug,client_id:D.cid||'',units:units.map(i=>D.units[i].name),slot:sl,mode:units.length>1?'top3':'single',agent:D.an,sent_at:new Date().toISOString()});
+ if(!(navigator.sendBeacon&&navigator.sendBeacon(D.ep,new Blob([b],{type:'text/plain'}))))fetch(D.ep,{method:'POST',body:b,keepalive:true,mode:'no-cors'}).catch(()=>{})}catch(e){}}
+['b1','b2','oth'].forEach(k=>$(k).addEventListener('click',()=>ping(k=='oth')));
 $('sheet').onclick=e=>{if(e.target.id=='sheet')$('sheet').classList.remove('on')};
 const top3=()=>{book(D.units.map((u,i)=>i).sort((a,b)=>(D.units[b].pick?1:0)-(D.units[a].pick?1:0)).slice(0,3).sort())};$('top3').onclick=top3;$('navb').onclick=top3;
 let GI=0;function step(k){const w=$('lbs').clientWidth;$('lbs').scrollBy({left:k*w,behavior:'smooth'})}
