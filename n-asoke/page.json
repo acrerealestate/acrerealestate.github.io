@@ -1,0 +1,117 @@
+{
+ "name": "N",
+ "units": [
+  {
+   "name": "Rhythm Asoke",
+   "area": "Asoke, Din Daeng",
+   "price": "20K",
+   "unit": "/ month",
+   "facts": "1 bed, 34 sqm, fully furnished, 300 m to MRT Rama 9",
+   "photos": [
+    {
+     "f": "u1_1.jpg",
+     "w": 1536,
+     "h": 1024
+    },
+    {
+     "f": "u1_2.jpg",
+     "w": 1086,
+     "h": 1448
+    },
+    {
+     "f": "u1_3.jpg",
+     "w": 1086,
+     "h": 1448
+    },
+    {
+     "f": "u1_4.jpg",
+     "w": 1100,
+     "h": 1429
+    }
+   ],
+   "pick": true
+  },
+  {
+   "name": "Life Asoke",
+   "area": "Asoke, Phetchburi",
+   "price": "18K",
+   "unit": "/ month",
+   "facts": "1 bed, fully furnished, next to MRT Phetchburi",
+   "photos": [
+    {
+     "f": "u2_1.jpg",
+     "w": 1600,
+     "h": 1201
+    },
+    {
+     "f": "u2_2.jpg",
+     "w": 1600,
+     "h": 1201
+    },
+    {
+     "f": "u2_3.jpg",
+     "w": 1600,
+     "h": 1122
+    },
+    {
+     "f": "u2_4.jpg",
+     "w": 1600,
+     "h": 1199
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "Rhythm Asoke 1",
+   "area": "Asoke, Rama 9",
+   "price": "20K",
+   "unit": "/ month",
+   "facts": "1 bed, 31 sqm, fully furnished, separate kitchen",
+   "photos": [
+    {
+     "f": "u3_1.jpg",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "f": "u3_2.jpg",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "f": "u3_3.jpg",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "f": "u3_4.jpg",
+     "w": 1200,
+     "h": 1600
+    }
+   ],
+   "pick": false
+  }
+ ],
+ "wa": "66829826987",
+ "line": "https://line.me/R/ti/p/@194ecehr",
+ "slots": [
+  {
+   "days": [
+    5
+   ],
+   "times": [
+    "10am",
+    "3pm"
+   ]
+  },
+  {
+   "days": [
+    6
+   ],
+   "times": [
+    "10am"
+   ]
+  }
+ ],
+ "brief": []
+}
