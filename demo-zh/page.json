@@ -24,7 +24,16 @@
      "h": 1400
     }
    ],
-   "pick": false
+   "pick": false,
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 33
+   },
+   "highlights": [
+    "全家具",
+    "城市景观"
+   ]
   },
   {
    "name": "Rhythm Sukhumvit 44/1",
@@ -43,7 +52,16 @@
      "h": 1400
     }
    ],
-   "pick": false
+   "pick": false,
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 35
+   },
+   "highlights": [
+    "全家具",
+    "高楼层"
+   ]
   },
   {
    "name": "Chapter Thonglor 25",
@@ -62,7 +80,16 @@
      "h": 1050
     }
    ],
-   "pick": false
+   "pick": false,
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 35
+   },
+   "highlights": [
+    "全家具",
+    "泳池景观"
+   ]
   },
   {
    "name": "The Lumpini 24",
@@ -81,7 +108,16 @@
      "h": 1400
     }
    ],
-   "pick": false
+   "pick": false,
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 39
+   },
+   "highlights": [
+    "全家具",
+    "城市景观"
+   ]
   },
   {
    "name": "The Niche Pride",
@@ -100,7 +136,16 @@
      "h": 1280
     }
    ],
-   "pick": true
+   "pick": true,
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 36
+   },
+   "highlights": [
+    "全家具",
+    "高楼层"
+   ]
   }
  ],
  "wa": "66949937880",
