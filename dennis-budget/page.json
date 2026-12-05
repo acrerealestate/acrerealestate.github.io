@@ -6,7 +6,6 @@
    "area": "Rama 9",
    "price": "35K",
    "unit": "/ month",
-   "facts": "2 bed, 46 sqm, 300 m to MRT Rama 9",
    "photos": [
     {
      "f": "u1_1.jpg",
@@ -22,16 +21,32 @@
      "f": "u1_3.jpg",
      "w": 900,
      "h": 1600
+    },
+    {
+     "f": "u1_4.jpg",
+     "w": 900,
+     "h": 1600
+    },
+    {
+     "f": "u1_5.jpg",
+     "w": 900,
+     "h": 1600
     }
    ],
-   "pick": false
+   "pick": false,
+   "spec": {
+    "beds": 2,
+    "sqm": 46
+   },
+   "highlights": [
+    "300 m to MRT Rama 9"
+   ]
   },
   {
    "name": "Petch 9 Tower",
    "area": "Ratchathewi, near Siam",
    "price": "45K",
    "unit": "/ month",
-   "facts": "2 bed, 2 bath, 80 sqm, fully renovated",
    "photos": [
     {
      "f": "u2_1.jpg",
@@ -47,16 +62,33 @@
      "f": "u2_3.jpg",
      "w": 1600,
      "h": 1066
+    },
+    {
+     "f": "u2_4.jpg",
+     "w": 1600,
+     "h": 1066
+    },
+    {
+     "f": "u2_5.jpg",
+     "w": 1600,
+     "h": 1066
     }
    ],
-   "pick": false
+   "pick": false,
+   "spec": {
+    "beds": 2,
+    "baths": 2,
+    "sqm": 80
+   },
+   "highlights": [
+    "Fully renovated"
+   ]
   },
   {
    "name": "Culture Chula",
    "area": "Silom, Samyan",
    "price": "55K",
    "unit": "/ month",
-   "facts": "2 bed duplex, 59 sqm, double height living",
    "photos": [
     {
      "f": "u3_1.jpg",
@@ -72,16 +104,33 @@
      "f": "u3_3.jpg",
      "w": 1079,
      "h": 806
+    },
+    {
+     "f": "u3_4.jpg",
+     "w": 1080,
+     "h": 806
+    },
+    {
+     "f": "u3_5.jpg",
+     "w": 1079,
+     "h": 806
     }
    ],
-   "pick": false
+   "pick": false,
+   "spec": {
+    "beds": 2,
+    "sqm": 59
+   },
+   "highlights": [
+    "Duplex",
+    "Double height living"
+   ]
   },
   {
    "name": "Supalai Oriental Sukhumvit 39",
    "area": "Phrom Phong",
    "price": "58K",
    "unit": "/ month",
-   "facts": "2 bed, 2 bath, 73 sqm, high floor city view",
    "photos": [
     {
      "f": "u4_1.jpg",
@@ -97,16 +146,34 @@
      "f": "u4_3.jpg",
      "w": 941,
      "h": 553
+    },
+    {
+     "f": "u4_4.jpg",
+     "w": 1448,
+     "h": 1086
+    },
+    {
+     "f": "u4_5.jpg",
+     "w": 941,
+     "h": 553
     }
    ],
-   "pick": true
+   "pick": true,
+   "spec": {
+    "beds": 2,
+    "baths": 2,
+    "sqm": 73
+   },
+   "highlights": [
+    "High floor",
+    "City view"
+   ]
   },
   {
    "name": "Noble Form Thonglor",
    "area": "Thonglor",
    "price": "69K",
    "unit": "/ month",
-   "facts": "2 bed, 64 sqm, brand new, fully built in",
    "photos": [
     {
      "f": "u5_1.jpg",
@@ -122,13 +189,29 @@
      "f": "u5_3.jpg",
      "w": 1280,
      "h": 960
+    },
+    {
+     "f": "u5_4.jpg",
+     "w": 960,
+     "h": 1280
+    },
+    {
+     "f": "u5_5.jpg",
+     "w": 960,
+     "h": 1280
     }
    ],
-   "pick": false
+   "pick": false,
+   "spec": {
+    "beds": 2,
+    "sqm": 64
+   },
+   "highlights": [
+    "Brand new",
+    "Fully built in"
+   ]
   }
  ],
- "wa": "66829826987",
- "line": "https://line.me/R/ti/p/@194ecehr",
  "slots": {
   "days": [
    2,

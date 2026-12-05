@@ -1,0 +1,155 @@
+{
+ "name": "Hamdan",
+ "units": [
+  {
+   "name": "VIVE Krungthep Kreetha",
+   "area": "Krungthep Kreetha",
+   "price": "200K",
+   "unit": "/ month",
+   "photos": [
+    {
+     "f": "u1_1.jpg",
+     "w": 1477,
+     "h": 1108
+    },
+    {
+     "f": "u1_2.jpg",
+     "w": 1108,
+     "h": 1477
+    },
+    {
+     "f": "u1_3.jpg",
+     "w": 1477,
+     "h": 1108
+    },
+    {
+     "f": "u1_4.jpg",
+     "w": 1108,
+     "h": 1477
+    },
+    {
+     "f": "u1_5.jpg",
+     "w": 1108,
+     "h": 1477
+    }
+   ],
+   "pick": true,
+   "spec": {
+    "beds": 4,
+    "baths": 5,
+    "sqm": 421
+   },
+   "highlights": [
+    "Private lift",
+    "Also for sale"
+   ]
+  },
+  {
+   "name": "Sathorn Soi 1 townhome",
+   "area": "Sathorn",
+   "price": "200K",
+   "unit": "/ month",
+   "photos": [
+    {
+     "f": "u2_1.jpg",
+     "w": 1549,
+     "h": 1033
+    },
+    {
+     "f": "u2_2.jpg",
+     "w": 1132,
+     "h": 1445
+    },
+    {
+     "f": "u2_3.jpg",
+     "w": 1038,
+     "h": 1515
+    },
+    {
+     "f": "u2_4.jpg",
+     "w": 1567,
+     "h": 1045
+    },
+    {
+     "f": "u2_5.jpg",
+     "w": 1110,
+     "h": 1474
+    }
+   ],
+   "pick": false,
+   "spec": {
+    "beds": 4
+   },
+   "highlights": [
+    "Maid room",
+    "3 storeys",
+    "Also for sale"
+   ]
+  },
+  {
+   "name": "The City Bangna",
+   "area": "Bangna",
+   "price": "210K",
+   "unit": "/ month",
+   "photos": [
+    {
+     "f": "u3_1.jpg",
+     "w": 1108,
+     "h": 1477
+    },
+    {
+     "f": "u3_2.jpg",
+     "w": 1108,
+     "h": 1477
+    },
+    {
+     "f": "u3_3.jpg",
+     "w": 1477,
+     "h": 1108
+    },
+    {
+     "f": "u3_4.jpg",
+     "w": 1477,
+     "h": 1108
+    },
+    {
+     "f": "u3_5.jpg",
+     "w": 1108,
+     "h": 1477
+    }
+   ],
+   "pick": false,
+   "spec": {
+    "beds": 5,
+    "sqm": 416
+   },
+   "highlights": [
+    "Maid room",
+    "Gated village",
+    "Also for sale"
+   ]
+  }
+ ],
+ "slots": {
+  "days": [
+   2,
+   3
+  ],
+  "times": [
+   "10am",
+   "3pm"
+  ]
+ },
+ "brief": [
+  [
+   "budget",
+   "Up to 225K a month"
+  ],
+  [
+   "Home",
+   "4 bed, family friendly"
+  ]
+ ],
+ "agent": "jin",
+ "lang": "en"
+}

@@ -7,7 +7,6 @@
    "area": "Phrom Phong",
    "price": "125K",
    "unit": "/ month",
-   "facts": "Duplex, 3 bedrooms, 3 bathrooms, 131 sqm, near BTS Phrom Phong, pool access, pet friendly",
    "photos": [
     {
      "f": "u1_1.jpg",
@@ -70,14 +69,23 @@
      "h": 1067
     }
    ],
-   "pick": true
+   "pick": true,
+   "spec": {
+    "beds": 3,
+    "baths": 3,
+    "sqm": 131
+   },
+   "highlights": [
+    "Duplex",
+    "Pet friendly",
+    "Near BTS Phrom Phong"
+   ]
   },
   {
    "name": "Supalai Icon Sathorn",
    "area": "Sathorn",
    "price": "150K",
    "unit": "/ month",
-   "facts": "Brand new corner unit, 3 bedrooms, 3 bathrooms, 115 sqm, Sathorn Road",
    "photos": [
     {
      "f": "u2_1.jpg",
@@ -138,46 +146,25 @@
      "f": "u2_12.jpg",
      "w": 1600,
      "h": 1200
-    },
-    {
-     "f": "u2_13.jpg",
-     "w": 1600,
-     "h": 1200
-    },
-    {
-     "f": "u2_14.jpg",
-     "w": 1600,
-     "h": 1200
-    },
-    {
-     "f": "u2_15.jpg",
-     "w": 1600,
-     "h": 1200
-    },
-    {
-     "f": "u2_16.jpg",
-     "w": 1600,
-     "h": 1200
-    },
-    {
-     "f": "u2_17.jpg",
-     "w": 1600,
-     "h": 1200
-    },
-    {
-     "f": "u2_18.jpg",
-     "w": 1600,
-     "h": 1200
     }
    ],
-   "pick": false
+   "pick": false,
+   "spec": {
+    "beds": 3,
+    "baths": 3,
+    "sqm": 115
+   },
+   "highlights": [
+    "Brand new",
+    "Corner unit",
+    "Sathorn Road"
+   ]
   },
   {
    "name": "Domus 18",
    "area": "Sukhumvit 18",
    "price": "150K",
    "unit": "/ month",
-   "facts": "3 bedrooms, 4 bathrooms, 212 sqm, near BTS Asoke",
    "photos": [
     {
      "f": "u3_1.jpg",
@@ -238,31 +225,23 @@
      "f": "u3_12.jpg",
      "w": 960,
      "h": 720
-    },
-    {
-     "f": "u3_13.jpg",
-     "w": 576,
-     "h": 768
-    },
-    {
-     "f": "u3_14.jpg",
-     "w": 960,
-     "h": 719
-    },
-    {
-     "f": "u3_15.jpg",
-     "w": 960,
-     "h": 720
     }
    ],
-   "pick": false
+   "pick": false,
+   "spec": {
+    "beds": 3,
+    "baths": 4,
+    "sqm": 212
+   },
+   "highlights": [
+    "Near BTS Asoke"
+   ]
   },
   {
    "name": "Whizdom Essence",
    "area": "Punnawithi",
    "price": "155K",
    "unit": "/ month",
-   "facts": "Penthouse, 4 bedrooms, 4 bathrooms plus maid room, 202 sqm, near BTS Punnawithi and Udomsuk, pool and gym",
    "photos": [
     {
      "f": "u4_1.jpg",
@@ -323,43 +302,21 @@
      "f": "u4_12.jpg",
      "w": 1108,
      "h": 1477
-    },
-    {
-     "f": "u4_13.jpg",
-     "w": 1108,
-     "h": 1477
-    },
-    {
-     "f": "u4_14.jpg",
-     "w": 1108,
-     "h": 1477
-    },
-    {
-     "f": "u4_15.jpg",
-     "w": 1477,
-     "h": 1108
-    },
-    {
-     "f": "u4_16.jpg",
-     "w": 1108,
-     "h": 1477
-    },
-    {
-     "f": "u4_17.jpg",
-     "w": 1108,
-     "h": 1477
-    },
-    {
-     "f": "u4_18.jpg",
-     "w": 1108,
-     "h": 1477
     }
    ],
-   "pick": false
+   "pick": false,
+   "spec": {
+    "beds": 4,
+    "baths": 4,
+    "sqm": 202
+   },
+   "highlights": [
+    "Penthouse",
+    "Maid room",
+    "Near BTS Punnawithi"
+   ]
   }
  ],
- "wa": "66949937880",
- "line": "https://line.me/R/ti/p/@194ecehr",
  "slots": [
   {
    "days": [
