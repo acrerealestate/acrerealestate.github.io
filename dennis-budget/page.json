@@ -1,0 +1,155 @@
+{
+ "name": "Dennis",
+ "units": [
+  {
+   "name": "Life Asoke Rama 9",
+   "area": "Rama 9",
+   "price": "35K",
+   "unit": "/ month",
+   "facts": "2 bed, 46 sqm, 300 m to MRT Rama 9",
+   "photos": [
+    {
+     "f": "u1_1.jpg",
+     "w": 900,
+     "h": 1600
+    },
+    {
+     "f": "u1_2.jpg",
+     "w": 900,
+     "h": 1600
+    },
+    {
+     "f": "u1_3.jpg",
+     "w": 900,
+     "h": 1600
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "Petch 9 Tower",
+   "area": "Ratchathewi, near Siam",
+   "price": "45K",
+   "unit": "/ month",
+   "facts": "2 bed, 2 bath, 80 sqm, fully renovated",
+   "photos": [
+    {
+     "f": "u2_1.jpg",
+     "w": 1600,
+     "h": 1066
+    },
+    {
+     "f": "u2_2.jpg",
+     "w": 1600,
+     "h": 1066
+    },
+    {
+     "f": "u2_3.jpg",
+     "w": 1600,
+     "h": 1066
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "Culture Chula",
+   "area": "Silom, Samyan",
+   "price": "55K",
+   "unit": "/ month",
+   "facts": "2 bed duplex, 59 sqm, double height living",
+   "photos": [
+    {
+     "f": "u3_1.jpg",
+     "w": 1080,
+     "h": 806
+    },
+    {
+     "f": "u3_2.jpg",
+     "w": 1078,
+     "h": 806
+    },
+    {
+     "f": "u3_3.jpg",
+     "w": 1079,
+     "h": 806
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "Supalai Oriental Sukhumvit 39",
+   "area": "Phrom Phong",
+   "price": "58K",
+   "unit": "/ month",
+   "facts": "2 bed, 2 bath, 73 sqm, high floor city view",
+   "photos": [
+    {
+     "f": "u4_1.jpg",
+     "w": 941,
+     "h": 553
+    },
+    {
+     "f": "u4_2.jpg",
+     "w": 1448,
+     "h": 1086
+    },
+    {
+     "f": "u4_3.jpg",
+     "w": 941,
+     "h": 553
+    }
+   ],
+   "pick": true
+  },
+  {
+   "name": "Noble Form Thonglor",
+   "area": "Thonglor",
+   "price": "69K",
+   "unit": "/ month",
+   "facts": "2 bed, 64 sqm, brand new, fully built in",
+   "photos": [
+    {
+     "f": "u5_1.jpg",
+     "w": 720,
+     "h": 1280
+    },
+    {
+     "f": "u5_2.jpg",
+     "w": 1280,
+     "h": 960
+    },
+    {
+     "f": "u5_3.jpg",
+     "w": 1280,
+     "h": 960
+    }
+   ],
+   "pick": false
+  }
+ ],
+ "wa": "66829826987",
+ "line": "https://line.me/R/ti/p/@194ecehr",
+ "slots": {
+  "days": [
+   2,
+   3
+  ],
+  "times": [
+   "10am",
+   "3pm"
+  ]
+ },
+ "brief": [
+  [
+   "budget",
+   "35K to 69K a month"
+  ],
+  [
+   "Style",
+   "Bright, styled, warm"
+  ]
+ ],
+ "alert": true,
+ "cid": "C061",
+ "slug": "dennis-budget"
+}
