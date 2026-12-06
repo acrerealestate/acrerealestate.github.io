@@ -92,34 +92,41 @@
    "pick": false
   },
   {
-   "name": "Serene Place",
-   "area": "Sukhumvit 24",
-   "price": "11.69M",
+   "name": "BEATNIQ Sukhumvit 32",
+   "area": "Thonglor",
+   "price": "19.5M",
    "unit": "",
    "spec": {
-    "beds": 2,
-    "sqm": 85
+    "beds": 1,
+    "baths": 1,
+    "sqm": 54,
+    "floor": 19
    },
+   "highlights": [
+    "Fully furnished",
+    "250 m to BTS Thong Lo",
+    "Marble pool and sky garden"
+   ],
    "photos": [
     {
      "f": "u3_1.jpg",
-     "w": 1213,
-     "h": 1296
+     "w": 1439,
+     "h": 960
     },
     {
      "f": "u3_2.jpg",
-     "w": 1200,
-     "h": 1600
-    },
-    {
-     "f": "u3_3.jpg",
-     "w": 1200,
-     "h": 1600
+     "w": 1440,
+     "h": 960
     },
     {
      "f": "u3_4.jpg",
-     "w": 1200,
-     "h": 1600
+     "w": 1440,
+     "h": 960
+    },
+    {
+     "f": "u3_5.jpg",
+     "w": 1440,
+     "h": 960
     }
    ],
    "pick": false
