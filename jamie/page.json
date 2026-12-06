@@ -281,6 +281,50 @@
     }
    ],
    "pick": false
+  },
+  {
+   "name": "The Reserve Sathorn",
+   "area": "Sathorn",
+   "price": "130K",
+   "unit": "/ month",
+   "spec": {
+    "beds": 2,
+    "baths": 2,
+    "sqm": 124
+   },
+   "highlights": [
+    "Unobstructed view",
+    "Fully furnished",
+    "2 parking spaces"
+   ],
+   "photos": [
+    {
+     "f": "u5_1.jpg",
+     "w": 1440,
+     "h": 960
+    },
+    {
+     "f": "u5_2.jpg",
+     "w": 1440,
+     "h": 960
+    },
+    {
+     "f": "u5_3.jpg",
+     "w": 1440,
+     "h": 960
+    },
+    {
+     "f": "u5_4.jpg",
+     "w": 1440,
+     "h": 960
+    },
+    {
+     "f": "u5_5.jpg",
+     "w": 1440,
+     "h": 960
+    }
+   ],
+   "pick": false
   }
  ],
  "wa": "66949937880",
