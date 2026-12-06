@@ -1,0 +1,200 @@
+{
+ "name": "Kaniss",
+ "lang": "en",
+ "units": [
+  {
+   "name": "Ashton Asoke Rama 9",
+   "area": "Rama 9",
+   "price": "Price on request",
+   "unit": "",
+   "spec": {
+    "beds": 2,
+    "baths": 2,
+    "sqm": 86,
+    "floor": 36
+   },
+   "highlights": [
+    "Corner unit",
+    "Sky pool",
+    "MRT Rama 9 220 m"
+   ],
+   "photos": [
+    {
+     "f": "u1_1.jpg",
+     "w": 1108,
+     "h": 1477
+    },
+    {
+     "f": "u1_2.jpg",
+     "w": 1108,
+     "h": 1477
+    },
+    {
+     "f": "u1_3.jpg",
+     "w": 1108,
+     "h": 1477
+    },
+    {
+     "f": "u1_4.jpg",
+     "w": 1108,
+     "h": 1477
+    },
+    {
+     "f": "u1_5.jpg",
+     "w": 1108,
+     "h": 1477
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "Sukhumvit City Resort",
+   "area": "Sukhumvit 11",
+   "price": "12.2M",
+   "unit": "",
+   "spec": {
+    "beds": 2,
+    "baths": 2,
+    "sqm": 87
+   },
+   "highlights": [
+    "Newly renovated",
+    "Fully furnished",
+    "Unblocked city view"
+   ],
+   "photos": [
+    {
+     "f": "u2_1.jpg",
+     "w": 1600,
+     "h": 1066
+    },
+    {
+     "f": "u2_2.jpg",
+     "w": 1600,
+     "h": 1066
+    },
+    {
+     "f": "u2_3.jpg",
+     "w": 1600,
+     "h": 1066
+    },
+    {
+     "f": "u2_4.jpg",
+     "w": 1600,
+     "h": 1066
+    },
+    {
+     "f": "u2_5.jpg",
+     "w": 1066,
+     "h": 1600
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "Serene Place",
+   "area": "Sukhumvit 24",
+   "price": "11.69M",
+   "unit": "",
+   "spec": {
+    "beds": 2,
+    "sqm": 85
+   },
+   "photos": [
+    {
+     "f": "u3_1.jpg",
+     "w": 1213,
+     "h": 1296
+    },
+    {
+     "f": "u3_2.jpg",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "f": "u3_3.jpg",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "f": "u3_4.jpg",
+     "w": 1200,
+     "h": 1600
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "Siam Ratchathewi",
+   "area": "Ratchathewi",
+   "price": "13.8M",
+   "unit": "",
+   "spec": {
+    "beds": 2,
+    "baths": 2,
+    "sqm": 71,
+    "floor": 49
+   },
+   "photos": [
+    {
+     "f": "u4_1.jpg",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "f": "u4_2.jpg",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "f": "u4_3.jpg",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "f": "u4_4.jpg",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "f": "u4_5.jpg",
+     "w": 1200,
+     "h": 1600
+    }
+   ],
+   "pick": false
+  }
+ ],
+ "wa": "66949937880",
+ "line": "https://line.me/R/ti/p/@194ecehr",
+ "slots": [
+  {
+   "t": "2026-12-08T18:30",
+   "single": true
+  },
+  {
+   "t": "2026-12-09T10:30",
+   "single": false
+  },
+  {
+   "t": "2026-12-12T10:30",
+   "single": false
+  },
+  {
+   "t": "2026-12-12T14:30",
+   "single": false
+  }
+ ],
+ "brief": [
+  [
+   "budget",
+   "10M to 20M"
+  ],
+  [
+   "area",
+   "Rama 9, Asoke, Thonglor, Sukhumvit"
+  ]
+ ],
+ "client_type": "expat_working",
+ "video_option": false
+}

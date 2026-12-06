@@ -1,0 +1,162 @@
+{
+ "name": "Jerny",
+ "lang": "en",
+ "units": [
+  {
+   "name": "Maestro 39",
+   "area": "Phrom Phong",
+   "price": "42K",
+   "unit": "/ month",
+   "spec": {
+    "beds": 2,
+    "sqm": 60
+   },
+   "highlights": [
+    "Pet friendly building"
+   ],
+   "photos": [
+    {
+     "f": "u1_1.jpg",
+     "w": 1280,
+     "h": 960
+    },
+    {
+     "f": "u1_2.jpg",
+     "w": 1280,
+     "h": 960
+    },
+    {
+     "f": "u1_3.jpg",
+     "w": 960,
+     "h": 1280
+    },
+    {
+     "f": "u1_4.jpg",
+     "w": 1280,
+     "h": 960
+    },
+    {
+     "f": "u1_5.jpg",
+     "w": 1280,
+     "h": 960
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "Chalermnit Art De Maison",
+   "area": "Thonglor",
+   "price": "48K",
+   "unit": "/ month",
+   "spec": {
+    "beds": 1,
+    "sqm": 41
+   },
+   "highlights": [
+    "Pet friendly building"
+   ],
+   "photos": [
+    {
+     "f": "u2_1.jpg",
+     "w": 1280,
+     "h": 960
+    },
+    {
+     "f": "u2_2.jpg",
+     "w": 1280,
+     "h": 960
+    },
+    {
+     "f": "u2_3.jpg",
+     "w": 1280,
+     "h": 960
+    },
+    {
+     "f": "u2_4.jpg",
+     "w": 1280,
+     "h": 960
+    },
+    {
+     "f": "u2_5.jpg",
+     "w": 1280,
+     "h": 960
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "Muniq Sukhumvit 23",
+   "area": "Sukhumvit 23",
+   "price": "43K",
+   "unit": "/ month",
+   "spec": {
+    "beds": 1,
+    "sqm": 43
+   },
+   "highlights": [
+    "Pet friendly building",
+    "Near BTS and MRT"
+   ],
+   "photos": [
+    {
+     "f": "u3_1.jpg",
+     "w": 1280,
+     "h": 960
+    },
+    {
+     "f": "u3_2.jpg",
+     "w": 960,
+     "h": 1280
+    },
+    {
+     "f": "u3_3.jpg",
+     "w": 960,
+     "h": 1280
+    },
+    {
+     "f": "u3_4.jpg",
+     "w": 960,
+     "h": 1280
+    },
+    {
+     "f": "u3_5.jpg",
+     "w": 1280,
+     "h": 960
+    }
+   ],
+   "pick": false
+  }
+ ],
+ "wa": "66949937880",
+ "line": "https://line.me/R/ti/p/@194ecehr",
+ "slots": [
+  {
+   "t": "2026-12-08T18:30",
+   "single": true
+  },
+  {
+   "t": "2026-12-09T10:30",
+   "single": false
+  },
+  {
+   "t": "2026-12-12T10:30",
+   "single": false
+  },
+  {
+   "t": "2026-12-12T14:30",
+   "single": false
+  }
+ ],
+ "brief": [
+  [
+   "budget",
+   "Up to 60K a month"
+  ],
+  [
+   "area",
+   "Sukhumvit, Thonglor, Phrom Phong"
+  ]
+ ],
+ "client_type": "expat_working",
+ "video_option": false
+}
