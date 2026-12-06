@@ -146,7 +146,7 @@ function upd(){const L=D.lang||'en';
  else{$('b1').textContent='Book on WhatsApp';$('b1').href=wa(msg());$('b1').onclick=null;$('b2').textContent='LINE';$('b2').href=D.line;$('oth').href=wa(msg(1))}
  $('more').textContent=T.none;$('more').href=L=='th'?lineMsg(T.noneMsg()):wa(T.noneMsg());['b1','b2','oth'].forEach(k=>$(k).classList.toggle('off',multi&&!units.length))}
 function ping(alt){if(!D.ep)return;try{let sl='none';if(alt)sl='other times';else if(raw=='video')sl='video viewing';else if(raw&&EX){const d=new Date(raw+':00+07:00');sl=d.toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short',timeZone:'Asia/Bangkok'})+' '+raw.slice(11)}else if(raw){const r=raw.split('|');sl=new Date(r[0]).toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'})+' '+({'10':'10am','11':'11am','15':'3pm'}[r[1]]||r[1])}
- const b=JSON.stringify({slug:D.slug,client_id:D.cid||'',units:units.map(i=>D.units[i].name),slot:sl,mode:multi||units.length>1?'top3':'single',agent:D.an,sent_at:new Date().toISOString()});
+ const b=JSON.stringify({slug:D.slug,client_id:D.cid||'',units:units.map(i=>D.units[i].name),slot:sl,slot_at:(!alt&&EX&&raw&&raw!='video')?raw:'',mode:multi||units.length>1?'top3':'single',agent:D.an,sent_at:new Date().toISOString()});
  if(!(navigator.sendBeacon&&navigator.sendBeacon(D.ep,new Blob([b],{type:'text/plain'}))))fetch(D.ep,{method:'POST',body:b,keepalive:true,mode:'no-cors'}).catch(()=>{})}catch(e){}}
 ['b1','b2','oth'].forEach(k=>$(k).addEventListener('click',()=>ping(k=='oth')));
 $('sheet').onclick=e=>{if(e.target.id=='sheet')$('sheet').classList.remove('on')};
