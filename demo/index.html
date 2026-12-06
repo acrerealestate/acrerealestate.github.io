@@ -119,7 +119,7 @@ $('units').innerHTML=D.units.map((u,i)=>{const p=u.photos,r=p[0]?p[0].w/p[0].h:1
  <div class="acts"><a class="btn" onclick="book([${i}])">${T.book}</a>${p.length>1?`<a class="txt" onclick="gal(${i},0)">${T.ph} (${p.length})</a>`:''}</div></section>`}).join('');
 const SL=Array.isArray(D.slots)?D.slots:[D.slots],EX=SL.length&&(typeof SL[0]=='string'||SL[0].t);
 const TZ=(()=>{try{return Intl.DateTimeFormat().resolvedOptions().timeZone}catch(e){return ''}})();
-const LT=((D.lang=='zh')&&(D.client_type=='cn_abroad'||(TZ&&TZ!='Asia/Bangkok')))?'Asia/Shanghai':((TZ&&TZ!='Asia/Bangkok'&&D.video_option)?TZ:'');
+const LT='';  // all slots in Thai time only, for every client (Jason 6 Dec 11:52)
 function hmIn(d,tz){const o=new Intl.DateTimeFormat('en-GB',{timeZone:tz,hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(d);const g=k=>o.find(x=>x.type==k).value;return T.hm(g('hour'),g('minute'))}
 function exSlots(){return SL.map(x=>typeof x=='string'?{t:x}:x).map(x=>({...x,d:new Date(x.t+':00+07:00')})).filter(x=>x.d>new Date()&&!(multi&&x.single))}
 function nextSlots(){const all=[],d=new Date();for(let k=2;k<16;k++){const x=new Date(d);x.setDate(d.getDate()+k);SL.forEach((g,gi)=>{if(g.days.includes(x.getDay()))g.times.forEach(t=>all.push([x,t,gi]))})}
