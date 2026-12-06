@@ -152,22 +152,20 @@
  "line": "https://line.me/R/ti/p/@194ecehr",
  "slots": [
   {
-   "days": [
-    2,
-    3
-   ],
-   "times": [
-    "10",
-    "15"
-   ]
+   "t": "2026-12-08T10:30",
+   "single": false
   },
   {
-   "days": [
-    6
-   ],
-   "times": [
-    "11"
-   ]
+   "t": "2026-12-08T14:30",
+   "single": false
+  },
+  {
+   "t": "2026-12-09T10:30",
+   "single": false
+  },
+  {
+   "t": "2026-12-09T14:30",
+   "single": false
   }
  ],
  "brief": [
@@ -179,5 +177,7 @@
    "area",
    "通罗"
   ]
- ]
+ ],
+ "client_type": "cn_abroad",
+ "video_option": true
 }
