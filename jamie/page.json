@@ -1,0 +1,314 @@
+{
+ "name": "Jamie",
+ "lang": "en",
+ "units": [
+  {
+   "name": "Ashton Residence 41",
+   "area": "Phrom Phong",
+   "price": "125K",
+   "unit": "/ month",
+   "spec": {
+    "beds": 3,
+    "baths": 3,
+    "sqm": 131
+   },
+   "highlights": [
+    "Duplex",
+    "Pet friendly",
+    "Near BTS Phrom Phong"
+   ],
+   "photos": [
+    {
+     "f": "u1_1.jpg",
+     "w": 1600,
+     "h": 1066
+    },
+    {
+     "f": "u1_2.jpg",
+     "w": 1066,
+     "h": 1600
+    },
+    {
+     "f": "u1_3.jpg",
+     "w": 1066,
+     "h": 1600
+    },
+    {
+     "f": "u1_4.jpg",
+     "w": 1600,
+     "h": 1066
+    },
+    {
+     "f": "u1_5.jpg",
+     "w": 1600,
+     "h": 1066
+    },
+    {
+     "f": "u1_6.jpg",
+     "w": 1600,
+     "h": 1067
+    },
+    {
+     "f": "u1_7.jpg",
+     "w": 1600,
+     "h": 1067
+    },
+    {
+     "f": "u1_8.jpg",
+     "w": 1600,
+     "h": 1066
+    },
+    {
+     "f": "u1_9.jpg",
+     "w": 1600,
+     "h": 1066
+    },
+    {
+     "f": "u1_10.jpg",
+     "w": 1600,
+     "h": 1066
+    },
+    {
+     "f": "u1_11.jpg",
+     "w": 1600,
+     "h": 1066
+    },
+    {
+     "f": "u1_12.jpg",
+     "w": 1600,
+     "h": 1067
+    }
+   ],
+   "pick": true
+  },
+  {
+   "name": "The Monument Thong Lo",
+   "area": "Thonglor",
+   "price": "150K",
+   "unit": "/ month",
+   "spec": {
+    "beds": 2,
+    "baths": 3,
+    "sqm": 125
+   },
+   "highlights": [
+    "Private lift",
+    "Butler and concierge",
+    "Near BTS Thong Lo"
+   ],
+   "photos": [
+    {
+     "f": "u2_1.jpg",
+     "w": 1280,
+     "h": 960
+    },
+    {
+     "f": "u2_2.jpg",
+     "w": 1280,
+     "h": 960
+    },
+    {
+     "f": "u2_3.jpg",
+     "w": 1280,
+     "h": 960
+    },
+    {
+     "f": "u2_4.jpg",
+     "w": 1280,
+     "h": 960
+    },
+    {
+     "f": "u2_5.jpg",
+     "w": 1280,
+     "h": 960
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "Domus 18",
+   "area": "Sukhumvit 18",
+   "price": "150K",
+   "unit": "/ month",
+   "spec": {
+    "beds": 3,
+    "baths": 4,
+    "sqm": 212
+   },
+   "highlights": [
+    "Fully furnished",
+    "Near BTS Asoke"
+   ],
+   "photos": [
+    {
+     "f": "u3_1.jpg",
+     "w": 1024,
+     "h": 767
+    },
+    {
+     "f": "u3_2.jpg",
+     "w": 1024,
+     "h": 767
+    },
+    {
+     "f": "u3_3.jpg",
+     "w": 1024,
+     "h": 768
+    },
+    {
+     "f": "u3_4.jpg",
+     "w": 1024,
+     "h": 767
+    },
+    {
+     "f": "u3_5.jpg",
+     "w": 1024,
+     "h": 768
+    },
+    {
+     "f": "u3_6.jpg",
+     "w": 960,
+     "h": 719
+    },
+    {
+     "f": "u3_7.jpg",
+     "w": 960,
+     "h": 719
+    },
+    {
+     "f": "u3_8.jpg",
+     "w": 960,
+     "h": 720
+    },
+    {
+     "f": "u3_9.jpg",
+     "w": 960,
+     "h": 720
+    },
+    {
+     "f": "u3_10.jpg",
+     "w": 960,
+     "h": 720
+    },
+    {
+     "f": "u3_11.jpg",
+     "w": 960,
+     "h": 719
+    },
+    {
+     "f": "u3_12.jpg",
+     "w": 960,
+     "h": 720
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "Whizdom Essence",
+   "area": "Punnawithi",
+   "price": "155K",
+   "unit": "/ month",
+   "spec": {
+    "beds": 4,
+    "baths": 4,
+    "sqm": 202
+   },
+   "highlights": [
+    "Penthouse",
+    "Pool and gym",
+    "Near BTS Punnawithi"
+   ],
+   "photos": [
+    {
+     "f": "u4_1.jpg",
+     "w": 1108,
+     "h": 1477
+    },
+    {
+     "f": "u4_2.jpg",
+     "w": 1108,
+     "h": 1477
+    },
+    {
+     "f": "u4_3.jpg",
+     "w": 1108,
+     "h": 1477
+    },
+    {
+     "f": "u4_4.jpg",
+     "w": 1108,
+     "h": 1477
+    },
+    {
+     "f": "u4_5.jpg",
+     "w": 1108,
+     "h": 1477
+    },
+    {
+     "f": "u4_6.jpg",
+     "w": 1108,
+     "h": 1477
+    },
+    {
+     "f": "u4_7.jpg",
+     "w": 1108,
+     "h": 1477
+    },
+    {
+     "f": "u4_8.jpg",
+     "w": 1108,
+     "h": 1477
+    },
+    {
+     "f": "u4_9.jpg",
+     "w": 1108,
+     "h": 1477
+    },
+    {
+     "f": "u4_10.jpg",
+     "w": 1108,
+     "h": 1477
+    },
+    {
+     "f": "u4_11.jpg",
+     "w": 1108,
+     "h": 1477
+    },
+    {
+     "f": "u4_12.jpg",
+     "w": 1108,
+     "h": 1477
+    }
+   ],
+   "pick": false
+  }
+ ],
+ "wa": "66949937880",
+ "line": "https://line.me/R/ti/p/@194ecehr",
+ "slots": [
+  {
+   "days": [
+    2,
+    3
+   ],
+   "times": [
+    "10",
+    "15"
+   ]
+  },
+  {
+   "days": [
+    6
+   ],
+   "times": [
+    "11"
+   ]
+  }
+ ],
+ "brief": [
+  [
+   "budget",
+   "120K to 160K a month"
+  ]
+ ]
+}
