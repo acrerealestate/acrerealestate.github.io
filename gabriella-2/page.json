@@ -1,0 +1,192 @@
+{
+ "name": "",
+ "lang": "en",
+ "units": [
+  {
+   "name": "The Crest Ruamrudee",
+   "area": "Ruamrudee / Phloen Chit",
+   "price": "150K",
+   "unit": "/ month",
+   "spec": {
+    "beds": 3,
+    "baths": 3,
+    "sqm": 266,
+    "floor": 7
+   },
+   "highlights": [
+    "Next to BTS Phloen Chit",
+    "Maid room",
+    "Fully furnished",
+    "No pets"
+   ],
+   "photos": [
+    {
+     "f": "u1_1.jpg",
+     "w": 1600,
+     "h": 901
+    },
+    {
+     "f": "u1_2.jpg",
+     "w": 1600,
+     "h": 901
+    },
+    {
+     "f": "u1_3.jpg",
+     "w": 1600,
+     "h": 901
+    },
+    {
+     "f": "u1_4.jpg",
+     "w": 1600,
+     "h": 901
+    },
+    {
+     "f": "u1_5.jpg",
+     "w": 1600,
+     "h": 901
+    },
+    {
+     "f": "u1_6.jpg",
+     "w": 1477,
+     "h": 1108
+    },
+    {
+     "f": "u1_7.jpg",
+     "w": 1477,
+     "h": 1108
+    },
+    {
+     "f": "u1_8.jpg",
+     "w": 1600,
+     "h": 901
+    },
+    {
+     "f": "u1_9.jpg",
+     "w": 1477,
+     "h": 1108
+    },
+    {
+     "f": "u1_10.jpg",
+     "w": 1477,
+     "h": 1108
+    },
+    {
+     "f": "u1_11.jpg",
+     "w": 1477,
+     "h": 1108
+    },
+    {
+     "f": "u1_12.jpg",
+     "w": 1477,
+     "h": 1108
+    }
+   ],
+   "pick": true
+  },
+  {
+   "name": "Destiny 55",
+   "area": "Thonglor / Sukhumvit 55",
+   "price": "125K",
+   "unit": "/ month",
+   "spec": {
+    "beds": 3,
+    "baths": 4,
+    "sqm": 235,
+    "floor": 2
+   },
+   "highlights": [
+    "Duplex",
+    "Working room",
+    "Pet friendly",
+    "1 parking space"
+   ],
+   "photos": [
+    {
+     "f": "u2_1.jpg",
+     "w": 960,
+     "h": 640
+    },
+    {
+     "f": "u2_2.jpg",
+     "w": 1600,
+     "h": 1067
+    },
+    {
+     "f": "u2_3.jpg",
+     "w": 1600,
+     "h": 1067
+    },
+    {
+     "f": "u2_4.jpg",
+     "w": 1600,
+     "h": 1067
+    },
+    {
+     "f": "u2_5.jpg",
+     "w": 1600,
+     "h": 1067
+    },
+    {
+     "f": "u2_6.jpg",
+     "w": 1600,
+     "h": 1067
+    },
+    {
+     "f": "u2_7.jpg",
+     "w": 1600,
+     "h": 1067
+    },
+    {
+     "f": "u2_8.jpg",
+     "w": 1600,
+     "h": 1067
+    },
+    {
+     "f": "u2_9.jpg",
+     "w": 1600,
+     "h": 1067
+    },
+    {
+     "f": "u2_10.jpg",
+     "w": 1600,
+     "h": 1067
+    }
+   ],
+   "pick": false
+  }
+ ],
+ "wa": "66949937880",
+ "line": "https://line.me/R/ti/p/@194ecehr",
+ "slots": [
+  {
+   "days": [
+    2,
+    3
+   ],
+   "times": [
+    "10",
+    "15"
+   ]
+  },
+  {
+   "days": [
+    6
+   ],
+   "times": [
+    "11"
+   ]
+  }
+ ],
+ "brief": [
+  [
+   "budget",
+   "130K to 160K a month"
+  ],
+  [
+   "area",
+   "Close to BTS"
+  ]
+ ],
+ "client_type": "expat_working",
+ "video_option": false
+}
