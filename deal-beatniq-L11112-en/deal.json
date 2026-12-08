@@ -1,0 +1,80 @@
+{
+ "unit": {
+  "id": "L11112",
+  "name": "BEATNIQ",
+  "slug_building": "beatniq",
+  "market_project": "BEATNIQ Sukhumvit 32",
+  "month": "2026-12",
+  "price": 19500000,
+  "sqm": 54.39,
+  "beds": 1,
+  "baths": 1,
+  "floor": 19,
+  "rent_median": 65000,
+  "rent_n": 7,
+  "rent_src": "Acre CRM Market tab, owner asks, 1 bed, 2026-12-08",
+  "th_fonts": "deal_in",
+  "price_check": "auto",
+  "area": {
+   "en": "Sukhumvit 32, Thonglor",
+   "zh": "素坤逸32巷，通罗",
+   "th": "สุขุมวิท 32 ทองหล่อ"
+  },
+  "highlights": {
+   "en": [
+    "400 m to BTS Thong Lo",
+    "North view on floor 19",
+    "Marble pool, onsen and sky garden",
+    "Küppersbusch kitchen, fully furnished"
+   ],
+   "zh": [
+    "步行400米到BTS通罗站",
+    "19楼北向景观",
+    "大理石泳池、温泉和空中花园",
+    "Küppersbusch厨房电器，家具全配"
+   ],
+   "th": [
+    "ห่าง BTS ทองหล่อ 400 ม.",
+    "ชั้น 19 วิวทิศเหนือ",
+    "สระว่ายน้ำหินอ่อน ออนเซ็น และสกายการ์เด้น",
+    "เครื่องครัว Küppersbusch ตกแต่งครบ"
+   ]
+  },
+  "facts": {
+   "year": 2018,
+   "floors": 34,
+   "units": 197,
+   "dev": "SC Asset",
+   "tenure": "freehold",
+   "fee": 90,
+   "stn": {
+    "en": "BTS Thong Lo 400 m",
+    "zh": "BTS通罗站 400米",
+    "th": "BTS ทองหล่อ 400 ม."
+   }
+  },
+  "photos": [
+   "/home/claude/deal/ph/bq/02.jpg",
+   "/home/claude/deal/ph/bq/05.jpg",
+   "/home/claude/deal/ph/bq/01.jpg",
+   "/home/claude/deal/ph/bq/04.jpg"
+  ]
+ },
+ "figures": {
+  "pps": 358522,
+  "sold_bed": 270455,
+  "n_sold_bed": 1,
+  "sold_bld": 272000,
+  "n_sold": "avg",
+  "ask": 293560,
+  "n_ask": 10,
+  "rent": 65000,
+  "n_rent": 7,
+  "yield": 4.0,
+  "vs_sold": 31.8,
+  "vs_ask": 22.1,
+  "thin": true,
+  "lux": true,
+  "resale_days": 173
+ }
+}

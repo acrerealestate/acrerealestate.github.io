@@ -1,0 +1,79 @@
+{
+ "unit": {
+  "id": "L11318",
+  "name": "Muniq Langsuan",
+  "slug_building": "muniq-langsuan",
+  "market_project": "Muniq Langsuan",
+  "month": "2026-12",
+  "price": 23000000,
+  "sqm": 54,
+  "beds": 1,
+  "baths": 1,
+  "floor": 16,
+  "rent_median": 70000,
+  "rent_n": 5,
+  "rent_src": "Acre CRM Market tab, owner asks, 1 bed, 2026-12-08",
+  "th_fonts": "deal_in",
+  "price_check": "auto",
+  "area": {
+   "en": "Langsuan, Lumpini",
+   "zh": "朗双，伦披尼",
+   "th": "หลังสวน ลุมพินี"
+  },
+  "highlights": {
+   "en": [
+    "700 m to BTS Ratchadamri",
+    "Close to Lumpini Park",
+    "Freehold, completed 2021",
+    "Fully furnished, ready to move in"
+   ],
+   "zh": [
+    "距BTS Ratchadamri站700米",
+    "靠近伦披尼公园",
+    "永久产权，2021年竣工",
+    "家具全配，拎包入住"
+   ],
+   "th": [
+    "ห่าง BTS ราชดำริ 700 ม.",
+    "ใกล้สวนลุมพินี",
+    "ฟรีโฮลด์ สร้างเสร็จปี 2021",
+    "ตกแต่งครบ พร้อมเข้าอยู่"
+   ]
+  },
+  "facts": {
+   "year": 2021,
+   "floors": 28,
+   "units": 166,
+   "dev": "Major Development",
+   "tenure": "freehold",
+   "fee": 120,
+   "stn": {
+    "en": "BTS Ratchadamri 700 m",
+    "zh": "BTS Ratchadamri站 700米",
+    "th": "BTS ราชดำริ 700 ม."
+   }
+  },
+  "photos": [
+   "/home/claude/deal/ph/mq/c05.jpg",
+   "/home/claude/deal/ph/mq/c02.jpg",
+   "/home/claude/deal/ph/mq/c04.jpg"
+  ]
+ },
+ "figures": {
+  "pps": 425926,
+  "sold_bed": null,
+  "n_sold_bed": 0,
+  "sold_bld": 340000,
+  "n_sold": "avg",
+  "ask": 364002,
+  "n_ask": 7,
+  "rent": 70000,
+  "n_rent": 5,
+  "yield": 3.7,
+  "vs_sold": 25.3,
+  "vs_ask": 17.0,
+  "thin": true,
+  "lux": true,
+  "resale_days": 464
+ }
+}
