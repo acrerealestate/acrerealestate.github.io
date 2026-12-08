@@ -1,0 +1,81 @@
+{
+ "unit": {
+  "id": "L3884",
+  "name": "Q Chidlom",
+  "slug_building": "q-chidlom",
+  "market_project": "Q Chidlom-Phetchaburi",
+  "month": "2026-12",
+  "price": 7900000,
+  "sqm": 45,
+  "beds": 1,
+  "baths": 1,
+  "floor": 18,
+  "rent_median": 30500,
+  "rent_n": 4,
+  "rent_src": "1 bed 1 bath asks, FazWaz 3 plus Acre CRM owner ask, median, 2026-12",
+  "th_fonts": "deal_in",
+  "price_check": "auto",
+  "area": {
+   "en": "Chidlom, Phetchaburi Road",
+   "zh": "奇隆，碧差汶路",
+   "th": "ชิดลม ถนนเพชรบุรี"
+  },
+  "highlights": {
+   "en": [
+    "500 m to CentralWorld",
+    "700 m to BTS Chit Lom",
+    "North view on floor 18",
+    "Bathtub and fully furnished"
+   ],
+   "zh": [
+    "距CentralWorld 500米",
+    "距BTS奇隆站700米",
+    "18楼北向景观",
+    "带浴缸，家具全配"
+   ],
+   "th": [
+    "ห่างเซ็นทรัลเวิลด์ 500 ม.",
+    "ห่าง BTS ชิดลม 700 ม.",
+    "ชั้น 18 วิวทิศเหนือ",
+    "มีอ่างอาบน้ำ ตกแต่งครบ"
+   ]
+  },
+  "facts": {
+   "year": 2018,
+   "floors": 42,
+   "units": 352,
+   "dev": "Ananda Development",
+   "tenure": "freehold",
+   "stn": {
+    "en": "BTS Chit Lom 700 m",
+    "zh": "BTS奇隆站 700米",
+    "th": "BTS ชิดลม 700 ม."
+   }
+  },
+  "photos": [
+   "/home/claude/deal/ph/qc/01.jpg",
+   "/home/claude/deal/ph/qc/03.jpg",
+   "/home/claude/deal/ph/qc/05.jpg",
+   "/home/claude/deal/ph/qc/02.jpg",
+   "/home/claude/deal/ph/qc/04.jpg"
+  ]
+ },
+ "figures": {
+  "pps": 175556,
+  "sold_bed": null,
+  "n_sold_bed": 0,
+  "sold_bld": null,
+  "n_sold": 0,
+  "ask": 182857,
+  "n_ask": 15,
+  "rent": 30500,
+  "n_rent": 4,
+  "yield": 4.6,
+  "vs_sold": null,
+  "vs_ask": -4.0,
+  "yield_raw": 4.632911392405063,
+  "thin": true,
+  "lux": false,
+  "resale_days": null
+ }
+}
