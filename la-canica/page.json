@@ -1,0 +1,254 @@
+{
+ "name": "La Canica",
+ "lang": "en",
+ "units": [
+  {
+   "name": "Chapter Thonglor 25",
+   "area": "Thonglor",
+   "price": "27K",
+   "unit": "/ month",
+   "spec": {
+    "beds": 1,
+    "sqm": 35
+   },
+   "highlights": [
+    "Furnished",
+    "Low rise building",
+    "Thonglor"
+   ],
+   "photos": [
+    {
+     "f": "u1_1.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u1_2.jpg",
+     "w": 1600,
+     "h": 1045
+    },
+    {
+     "f": "u1_3.jpg",
+     "w": 1600,
+     "h": 1045
+    },
+    {
+     "f": "u1_4.jpg",
+     "w": 1379,
+     "h": 1600
+    },
+    {
+     "f": "u1_5.jpg",
+     "w": 1379,
+     "h": 1600
+    }
+   ],
+   "pick": true
+  },
+  {
+   "name": "Via 49",
+   "area": "Sukhumvit 49",
+   "price": "33K",
+   "unit": "/ month",
+   "spec": {
+    "beds": 1,
+    "sqm": 46
+   },
+   "highlights": [
+    "Newly renovated",
+    "Furnished",
+    "Low rise building"
+   ],
+   "photos": [
+    {
+     "f": "u2_1.jpg",
+     "w": 1280,
+     "h": 960
+    },
+    {
+     "f": "u2_2.jpg",
+     "w": 1280,
+     "h": 960
+    },
+    {
+     "f": "u2_3.jpg",
+     "w": 1280,
+     "h": 960
+    },
+    {
+     "f": "u2_4.jpg",
+     "w": 960,
+     "h": 1280
+    },
+    {
+     "f": "u2_5.jpg",
+     "w": 960,
+     "h": 1280
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "Runesu Thonglor 5",
+   "area": "Thonglor",
+   "price": "31K",
+   "unit": "/ month",
+   "spec": {
+    "beds": 1,
+    "sqm": 44
+   },
+   "highlights": [
+    "Fully furnished",
+    "Low rise building",
+    "Short walk to BTS"
+   ],
+   "photos": [
+    {
+     "f": "u3_1.jpg",
+     "w": 1108,
+     "h": 1478
+    },
+    {
+     "f": "u3_2.jpg",
+     "w": 1108,
+     "h": 1478
+    },
+    {
+     "f": "u3_3.jpg",
+     "w": 1108,
+     "h": 1478
+    },
+    {
+     "f": "u3_4.jpg",
+     "w": 1108,
+     "h": 1478
+    },
+    {
+     "f": "u3_5.jpg",
+     "w": 1108,
+     "h": 1478
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "Le Nice Ekamai",
+   "area": "Ekkamai",
+   "price": "29.5K",
+   "unit": "/ month",
+   "spec": {
+    "beds": 1,
+    "sqm": 37
+   },
+   "highlights": [
+    "Furnished",
+    "Low rise building",
+    "Short walk to BTS"
+   ],
+   "photos": [
+    {
+     "f": "u4_1.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u4_2.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u4_3.jpg",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "f": "u4_4.jpg",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "f": "u4_5.jpg",
+     "w": 1600,
+     "h": 1200
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "Quintara Phume Sukhumvit 39",
+   "area": "Sukhumvit 39",
+   "price": "22K",
+   "unit": "/ month",
+   "spec": {
+    "beds": 1,
+    "sqm": 35
+   },
+   "highlights": [
+    "Free WiFi",
+    "1 parking sticker included",
+    "Low rise building"
+   ],
+   "photos": [
+    {
+     "f": "u5_1.jpg",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "f": "u5_2.jpg",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "f": "u5_3.jpg",
+     "w": 960,
+     "h": 1280
+    },
+    {
+     "f": "u5_4.jpg",
+     "w": 720,
+     "h": 1280
+    },
+    {
+     "f": "u5_5.jpg",
+     "w": 720,
+     "h": 1280
+    }
+   ],
+   "pick": false
+  }
+ ],
+ "wa": "66949937880",
+ "line": "https://line.me/R/ti/p/@194ecehr",
+ "slots": [
+  {
+   "t": "2026-12-12T10:30",
+   "single": false
+  },
+  {
+   "t": "2026-12-12T14:30",
+   "single": false
+  },
+  {
+   "t": "2026-12-14T18:30",
+   "single": true
+  },
+  {
+   "t": "2026-12-15T10:30",
+   "single": false
+  }
+ ],
+ "brief": [
+  [
+   "budget",
+   "Around 30K a month"
+  ],
+  [
+   "area",
+   "Thonglor, Ekkamai and Sukhumvit"
+  ]
+ ],
+ "client_type": "expat_working",
+ "video_option": false,
+ "agent": "jason"
+}
