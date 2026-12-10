@@ -1,0 +1,94 @@
+{
+ "name": "Gabriella",
+ "lang": "en",
+ "units": [
+  {
+   "name": "DS Tower 1 Sukhumvit 39",
+   "area": "Sukhumvit 39",
+   "price": "120K",
+   "unit": "/ month",
+   "spec": {
+    "beds": 3,
+    "baths": 3,
+    "sqm": 250
+   },
+   "highlights": [
+    "Newly renovated",
+    "Maid room with ensuite",
+    "Walk to EmQuartier"
+   ],
+   "photos": [
+    {
+     "f": "u1_1.jpg",
+     "w": 1568,
+     "h": 1046
+    },
+    {
+     "f": "u1_2.jpg",
+     "w": 1533,
+     "h": 1069
+    },
+    {
+     "f": "u1_3.jpg",
+     "w": 1567,
+     "h": 1047
+    },
+    {
+     "f": "u1_4.jpg",
+     "w": 1561,
+     "h": 1050
+    },
+    {
+     "f": "u1_5.jpg",
+     "w": 1568,
+     "h": 1046
+    },
+    {
+     "f": "u1_6.jpg",
+     "w": 1568,
+     "h": 1046
+    },
+    {
+     "f": "u1_7.jpg",
+     "w": 1561,
+     "h": 1050
+    }
+   ],
+   "pick": false
+  }
+ ],
+ "wa": "66949937880",
+ "line": "https://line.me/R/ti/p/@194ecehr",
+ "slots": [
+  {
+   "t": "2026-12-12T10:30",
+   "single": false
+  },
+  {
+   "t": "2026-12-12T14:30",
+   "single": false
+  },
+  {
+   "t": "2026-12-13T10:30",
+   "single": false
+  },
+  {
+   "t": "2026-12-13T14:30",
+   "single": false
+  }
+ ],
+ "brief": [
+  [
+   "budget",
+   "130K to 160K a month"
+  ],
+  [
+   "area",
+   "Close to BTS"
+  ]
+ ],
+ "client_type": "relocating",
+ "video_option": true,
+ "h1": "Just released by the owner",
+ "agent": "jason"
+}
