@@ -1,0 +1,135 @@
+{
+ "name": "Max",
+ "lang": "en",
+ "units": [
+  {
+   "name": "Runesu Thonglor 5",
+   "area": "Thonglor",
+   "price": "31K",
+   "unit": "/ month",
+   "spec": {
+    "beds": 1,
+    "sqm": 44
+   },
+   "photos": [
+    {
+     "f": "u1_1.jpg",
+     "w": 1108,
+     "h": 1478
+    },
+    {
+     "f": "u1_2.jpg",
+     "w": 1108,
+     "h": 1478
+    },
+    {
+     "f": "u1_3.jpg",
+     "w": 1108,
+     "h": 1478
+    },
+    {
+     "f": "u1_4.jpg",
+     "w": 1108,
+     "h": 1478
+    },
+    {
+     "f": "u1_5.jpg",
+     "w": 1108,
+     "h": 1478
+    }
+   ],
+   "pick": true
+  },
+  {
+   "name": "Silom Grand Terrace",
+   "area": "Silom",
+   "price": "28K",
+   "unit": "/ month",
+   "spec": {
+    "beds": 1,
+    "sqm": 43
+   },
+   "photos": [
+    {
+     "f": "u2_1.jpg",
+     "w": 1600,
+     "h": 1201
+    },
+    {
+     "f": "u2_2.jpg",
+     "w": 1600,
+     "h": 1066
+    },
+    {
+     "f": "u2_3.jpg",
+     "w": 1600,
+     "h": 1069
+    },
+    {
+     "f": "u2_4.jpg",
+     "w": 1600,
+     "h": 1066
+    },
+    {
+     "f": "u2_5.jpg",
+     "w": 1600,
+     "h": 1066
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "IVY Thonglor",
+   "area": "Thonglor",
+   "price": "25K",
+   "unit": "/ month",
+   "spec": {
+    "beds": 1,
+    "sqm": 43
+   },
+   "photos": [
+    {
+     "f": "u3_1.jpg",
+     "w": 1600,
+     "h": 1228
+    },
+    {
+     "f": "u3_2.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u3_3.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u3_4.jpg",
+     "w": 1366,
+     "h": 1600
+    },
+    {
+     "f": "u3_5.jpg",
+     "w": 1600,
+     "h": 1200
+    }
+   ],
+   "pick": false
+  }
+ ],
+ "wa": "66949937880",
+ "line": "https://line.me/R/ti/p/@194ecehr",
+ "slots": [],
+ "brief": [
+  [
+   "budget",
+   "Around 30K a month"
+  ],
+  [
+   "area",
+   "Open"
+  ]
+ ],
+ "client_type": "expat_working",
+ "video_option": false
+}
