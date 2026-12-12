@@ -1,0 +1,138 @@
+{
+ "name": "Jamie",
+ "lang": "en",
+ "units": [
+  {
+   "name": "The Monument Thong Lo",
+   "area": "Thonglor",
+   "price": "150K",
+   "unit": "/ month",
+   "spec": {
+    "beds": 2,
+    "baths": 3,
+    "sqm": 125
+   },
+   "highlights": [
+    "Private lift",
+    "Butler and concierge",
+    "Near BTS Thong Lo"
+   ],
+   "photos": [
+    {
+     "f": "u1_1.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u1_2.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u1_3.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u1_4.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u1_5.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u1_6.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u1_7.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u1_8.jpg",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "f": "u1_9.jpg",
+     "w": 1600,
+     "h": 1199
+    },
+    {
+     "f": "u1_10.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u1_11.jpg",
+     "w": 1600,
+     "h": 1200
+    }
+   ],
+   "pick": true
+  },
+  {
+   "name": "Laviq Sukhumvit 57",
+   "area": "Thonglor",
+   "price": "140K",
+   "unit": "/ month",
+   "spec": {
+    "beds": 2,
+    "sqm": 97
+   },
+   "photos": [
+    {
+     "f": "u2_1.jpg",
+     "w": 720,
+     "h": 540
+    },
+    {
+     "f": "u2_2.jpg",
+     "w": 590,
+     "h": 442
+    },
+    {
+     "f": "u2_3.jpg",
+     "w": 442,
+     "h": 590
+    },
+    {
+     "f": "u2_4.jpg",
+     "w": 590,
+     "h": 442
+    },
+    {
+     "f": "u2_5.jpg",
+     "w": 442,
+     "h": 590
+    }
+   ],
+   "pick": false
+  }
+ ],
+ "wa": "66949937880",
+ "line": "https://line.me/R/ti/p/@194ecehr",
+ "slots": [
+  "2026-12-13T14:00",
+  "2026-12-15T11:00",
+  "2026-12-15T15:00",
+  "2026-12-16T10:00"
+ ],
+ "brief": [
+  [
+   "budget",
+   "120K to 160K a month"
+  ],
+  [
+   "area",
+   "Thonglor"
+  ]
+ ],
+ "client_type": "relocating",
+ "video_option": true
+}
