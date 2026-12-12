@@ -1,0 +1,229 @@
+{
+ "name": "Samyra",
+ "lang": "en",
+ "units": [
+  {
+   "name": "IVY Thonglor",
+   "area": "Thonglor",
+   "price": "25K",
+   "unit": "/ month",
+   "spec": {
+    "beds": 1,
+    "sqm": 43
+   },
+   "highlights": [
+    "City view"
+   ],
+   "photos": [
+    {
+     "f": "u1_1.jpg",
+     "w": 1600,
+     "h": 1228
+    },
+    {
+     "f": "u1_2.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u1_3.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u1_4.jpg",
+     "w": 1366,
+     "h": 1600
+    },
+    {
+     "f": "u1_5.jpg",
+     "w": 1600,
+     "h": 1200
+    }
+   ],
+   "pick": true
+  },
+  {
+   "name": "The Niche Pride",
+   "area": "Thonglor",
+   "price": "21K",
+   "unit": "/ month",
+   "spec": {
+    "beds": 1,
+    "sqm": 35
+   },
+   "highlights": [
+    "East facing"
+   ],
+   "photos": [
+    {
+     "f": "u2_1.jpg",
+     "w": 853,
+     "h": 1280
+    },
+    {
+     "f": "u2_2.jpg",
+     "w": 1280,
+     "h": 853
+    },
+    {
+     "f": "u2_3.jpg",
+     "w": 1108,
+     "h": 1477
+    },
+    {
+     "f": "u2_4.jpg",
+     "w": 1108,
+     "h": 1477
+    },
+    {
+     "f": "u2_5.jpg",
+     "w": 853,
+     "h": 1280
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "Noble Remix",
+   "area": "Thonglor",
+   "price": "26K",
+   "unit": "/ month",
+   "spec": {
+    "beds": 1,
+    "sqm": 38
+   },
+   "photos": [
+    {
+     "f": "u3_1.jpg",
+     "w": 1477,
+     "h": 1108
+    },
+    {
+     "f": "u3_2.jpg",
+     "w": 1478,
+     "h": 1004
+    },
+    {
+     "f": "u3_3.jpg",
+     "w": 1478,
+     "h": 1007
+    },
+    {
+     "f": "u3_4.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u3_5.jpg",
+     "w": 1600,
+     "h": 1200
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "The Fine Bangkok Thonglor-Ekamai",
+   "area": "Thonglor and Ekkamai",
+   "price": "28K",
+   "unit": "/ month",
+   "spec": {
+    "beds": 1,
+    "sqm": 35
+   },
+   "photos": [
+    {
+     "f": "u4_1.jpg",
+     "w": 1600,
+     "h": 1067
+    },
+    {
+     "f": "u4_2.jpg",
+     "w": 1600,
+     "h": 1067
+    },
+    {
+     "f": "u4_3.jpg",
+     "w": 1600,
+     "h": 1067
+    },
+    {
+     "f": "u4_4.jpg",
+     "w": 1600,
+     "h": 1067
+    },
+    {
+     "f": "u4_5.jpg",
+     "w": 1067,
+     "h": 1600
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "The Address Sukhumvit 42",
+   "area": "Ekkamai",
+   "price": "25K",
+   "unit": "/ month",
+   "spec": {
+    "beds": 1,
+    "sqm": 45
+   },
+   "photos": [
+    {
+     "f": "u5_1.jpg",
+     "w": 1477,
+     "h": 1108
+    },
+    {
+     "f": "u5_2.jpg",
+     "w": 898,
+     "h": 674
+    },
+    {
+     "f": "u5_3.jpg",
+     "w": 862,
+     "h": 647
+    },
+    {
+     "f": "u5_4.jpg",
+     "w": 859,
+     "h": 644
+    },
+    {
+     "f": "u5_5.jpg",
+     "w": 960,
+     "h": 650
+    }
+   ],
+   "pick": false
+  }
+ ],
+ "wa": "66949937880",
+ "line": "https://line.me/R/ti/p/@194ecehr",
+ "slots": [
+  {
+   "days": [
+    0,
+    1
+   ],
+   "times": [
+    "10",
+    "15"
+   ]
+  }
+ ],
+ "brief": [
+  [
+   "budget",
+   "Around 25K a month"
+  ],
+  [
+   "area",
+   "Thonglor and Ekkamai"
+  ]
+ ],
+ "client_type": "expat_working",
+ "video_option": false,
+ "h1": "Five bright one beds picked for you"
+}

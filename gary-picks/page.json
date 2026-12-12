@@ -1,0 +1,185 @@
+{
+ "name": "Gary",
+ "lang": "en",
+ "units": [
+  {
+   "name": "28 Chidlom",
+   "area": "Chidlom",
+   "price": "50K",
+   "unit": "/ month",
+   "spec": {
+    "beds": 1,
+    "sqm": 44
+   },
+   "photos": [
+    {
+     "f": "u1_1.jpg",
+     "w": 1600,
+     "h": 1066
+    },
+    {
+     "f": "u1_2.jpg",
+     "w": 1600,
+     "h": 1066
+    },
+    {
+     "f": "u1_3.jpg",
+     "w": 1600,
+     "h": 1066
+    },
+    {
+     "f": "u1_4.jpg",
+     "w": 1600,
+     "h": 1066
+    },
+    {
+     "f": "u1_5.jpg",
+     "w": 1600,
+     "h": 1066
+    }
+   ],
+   "pick": true
+  },
+  {
+   "name": "The Ashton Asoke",
+   "area": "Asoke",
+   "price": "45K",
+   "unit": "/ month",
+   "spec": {
+    "beds": 1,
+    "sqm": 34
+   },
+   "photos": [
+    {
+     "f": "u2_1.jpg",
+     "w": 1045,
+     "h": 1567
+    },
+    {
+     "f": "u2_2.jpg",
+     "w": 1535,
+     "h": 1066
+    },
+    {
+     "f": "u2_3.jpg",
+     "w": 1118,
+     "h": 1463
+    },
+    {
+     "f": "u2_4.jpg",
+     "w": 1567,
+     "h": 1045
+    },
+    {
+     "f": "u2_5.jpg",
+     "w": 1122,
+     "h": 1458
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "Ideo Q Sukhumvit 36",
+   "area": "Sukhumvit 36",
+   "price": "49K",
+   "unit": "/ month",
+   "spec": {
+    "beds": 1,
+    "sqm": 46
+   },
+   "photos": [
+    {
+     "f": "u3_1.jpg",
+     "w": 1320,
+     "h": 845
+    },
+    {
+     "f": "u3_2.jpg",
+     "w": 1320,
+     "h": 873
+    },
+    {
+     "f": "u3_3.jpg",
+     "w": 843,
+     "h": 1214
+    },
+    {
+     "f": "u3_4.jpg",
+     "w": 1320,
+     "h": 864
+    },
+    {
+     "f": "u3_5.jpg",
+     "w": 1320,
+     "h": 851
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "Aequa Residence Sukhumvit 49",
+   "area": "Sukhumvit 49",
+   "price": "50K",
+   "unit": "/ month",
+   "spec": {
+    "beds": 1,
+    "sqm": 60
+   },
+   "photos": [
+    {
+     "f": "u4_1.jpg",
+     "w": 720,
+     "h": 1280
+    },
+    {
+     "f": "u4_2.jpg",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "f": "u4_3.jpg",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "f": "u4_4.jpg",
+     "w": 720,
+     "h": 1280
+    },
+    {
+     "f": "u4_5.jpg",
+     "w": 1280,
+     "h": 720
+    }
+   ],
+   "pick": false
+  }
+ ],
+ "wa": "66949937880",
+ "line": "https://line.me/R/ti/p/@194ecehr",
+ "slots": [
+  {
+   "days": [
+    0,
+    1
+   ],
+   "times": [
+    "10",
+    "15"
+   ]
+  }
+ ],
+ "brief": [
+  [
+   "budget",
+   "Around 52K a month"
+  ],
+  [
+   "area",
+   "Chidlom, Asoke and Sukhumvit"
+  ]
+ ],
+ "client_type": "expat_working",
+ "video_option": false,
+ "h1": "Four one beds picked for you"
+}
