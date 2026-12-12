@@ -1,0 +1,197 @@
+{
+ "name": "Kaniss",
+ "lang": "en",
+ "units": [
+  {
+   "name": "AEQUA Sukhumvit 49",
+   "area": "Sukhumvit 49",
+   "price": "17M",
+   "unit": "",
+   "spec": {
+    "beds": 2,
+    "sqm": 96
+   },
+   "highlights": [],
+   "photos": [
+    {
+     "f": "u1_1.jpg",
+     "w": 1350,
+     "h": 900
+    },
+    {
+     "f": "u1_2.jpg",
+     "w": 1350,
+     "h": 900
+    },
+    {
+     "f": "u1_3.jpg",
+     "w": 1350,
+     "h": 900
+    },
+    {
+     "f": "u1_4.jpg",
+     "w": 1350,
+     "h": 900
+    },
+    {
+     "f": "u1_5.jpg",
+     "w": 1350,
+     "h": 900
+    }
+   ],
+   "pick": true
+  },
+  {
+   "name": "Belle Grand Rama 9",
+   "area": "Rama 9",
+   "price": "10.69M",
+   "unit": "",
+   "spec": {
+    "beds": 2,
+    "sqm": 100
+   },
+   "highlights": [],
+   "photos": [
+    {
+     "f": "u2_1.jpg",
+     "w": 600,
+     "h": 800
+    },
+    {
+     "f": "u2_2.jpg",
+     "w": 800,
+     "h": 503
+    },
+    {
+     "f": "u2_3.jpg",
+     "w": 800,
+     "h": 608
+    },
+    {
+     "f": "u2_4.jpg",
+     "w": 800,
+     "h": 451
+    },
+    {
+     "f": "u2_5.jpg",
+     "w": 800,
+     "h": 451
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "KALM Penthouse",
+   "area": "Phetchaburi 47",
+   "price": "15.5M",
+   "unit": "",
+   "spec": {
+    "beds": 2,
+    "sqm": 143
+   },
+   "highlights": [
+    "Penthouse"
+   ],
+   "photos": [
+    {
+     "f": "u3_1.jpg",
+     "w": 1280,
+     "h": 941
+    },
+    {
+     "f": "u3_2.jpg",
+     "w": 1280,
+     "h": 965
+    },
+    {
+     "f": "u3_3.jpg",
+     "w": 1280,
+     "h": 963
+    },
+    {
+     "f": "u3_4.jpg",
+     "w": 959,
+     "h": 1280
+    },
+    {
+     "f": "u3_5.jpg",
+     "w": 1280,
+     "h": 986
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "D.S. Tower 2",
+   "area": "Phrom Phong",
+   "price": "16.5M",
+   "unit": "",
+   "spec": {
+    "beds": 3,
+    "sqm": 123
+   },
+   "highlights": [],
+   "photos": [
+    {
+     "f": "u4_1.jpg",
+     "w": 590,
+     "h": 393
+    },
+    {
+     "f": "u4_2.jpg",
+     "w": 590,
+     "h": 393
+    },
+    {
+     "f": "u4_3.jpg",
+     "w": 590,
+     "h": 393
+    },
+    {
+     "f": "u4_4.jpg",
+     "w": 590,
+     "h": 394
+    },
+    {
+     "f": "u4_5.jpg",
+     "w": 590,
+     "h": 393
+    }
+   ],
+   "pick": false
+  }
+ ],
+ "wa": "66949937880",
+ "line": "https://line.me/R/ti/p/@194ecehr",
+ "slots": [
+  {
+   "t": "2026-12-14T10:30",
+   "single": false
+  },
+  {
+   "t": "2026-12-14T14:30",
+   "single": false
+  },
+  {
+   "t": "2026-12-15T10:30",
+   "single": false
+  },
+  {
+   "t": "2026-12-15T14:30",
+   "single": false
+  }
+ ],
+ "brief": [
+  [
+   "budget",
+   "10M to 20M"
+  ],
+  [
+   "area",
+   "Asoke, Rama 9, Sukhumvit"
+  ]
+ ],
+ "client_type": "investor",
+ "video_option": false,
+ "h1": "Four modern condos picked for you"
+}
