@@ -3,69 +3,71 @@
  "lang": "en",
  "units": [
   {
-   "name": "Hyde Heritage Thonglor",
+   "name": "Laviq by Real Asset",
    "area": "Thonglor",
-   "price": "68K",
+   "price": "140K",
    "unit": "/ month",
    "spec": {
-    "beds": 1,
-    "sqm": 51
+    "beds": 2,
+    "sqm": 97.5
    },
    "highlights": [
-    "Wifi included",
-    "Washer and dryer included"
+    "Duplex"
    ],
    "photos": [
     {
      "f": "u1_1.jpg",
-     "w": 1600,
-     "h": 1201
+     "w": 1479,
+     "h": 1109
     },
     {
      "f": "u1_2.jpg",
-     "w": 1201,
-     "h": 1600
+     "w": 1479,
+     "h": 1109
     },
     {
      "f": "u1_3.jpg",
-     "w": 1600,
-     "h": 1201
+     "w": 1109,
+     "h": 1479
     },
     {
      "f": "u1_4.jpg",
-     "w": 1080,
-     "h": 1440
+     "w": 1479,
+     "h": 1109
     },
     {
      "f": "u1_5.jpg",
-     "w": 1080,
-     "h": 810
+     "w": 1108,
+     "h": 1478
     }
    ],
    "pick": true
   },
   {
-   "name": "Beatniq",
-   "area": "Thonglor",
-   "price": "67K",
+   "name": "Ashton Residence 41",
+   "area": "Sukhumvit 41",
+   "price": "125K",
    "unit": "/ month",
    "spec": {
-    "beds": 1,
-    "sqm": 54
+    "beds": 3,
+    "sqm": 131
    },
-   "highlights": [
-    "250 m to BTS Thong Lo"
-   ],
+   "highlights": [],
    "photos": [
     {
      "f": "u2_1.jpg",
      "w": 1600,
-     "h": 1067
+     "h": 1066
     },
     {
      "f": "u2_2.jpg",
-     "w": 1600,
-     "h": 1066
+     "w": 1066,
+     "h": 1600
+    },
+    {
+     "f": "u2_3.jpg",
+     "w": 1066,
+     "h": 1600
     },
     {
      "f": "u2_4.jpg",
@@ -81,44 +83,70 @@
    "pick": false
   },
   {
-   "name": "The Bangkok Sathorn",
-   "area": "Sathorn",
-   "price": "60K",
+   "name": "D.S. Tower 1",
+   "area": "Sukhumvit 39",
+   "price": "120K",
    "unit": "/ month",
    "spec": {
-    "beds": 1,
-    "sqm": 60
+    "beds": 3,
+    "sqm": 250
    },
-   "highlights": [
-    "BTS Surasak",
-    "Private lift",
-    "Renovated"
-   ],
+   "highlights": [],
    "photos": [
     {
      "f": "u3_1.jpg",
-     "w": 1600,
-     "h": 1066
+     "w": 1280,
+     "h": 946
     },
     {
      "f": "u3_2.jpg",
-     "w": 1600,
-     "h": 1066
+     "w": 1280,
+     "h": 741
     },
     {
      "f": "u3_3.jpg",
-     "w": 1066,
-     "h": 1600
+     "w": 1280,
+     "h": 830
     },
     {
      "f": "u3_4.jpg",
-     "w": 1066,
-     "h": 1600
+     "w": 1280,
+     "h": 831
     },
     {
      "f": "u3_5.jpg",
-     "w": 1600,
-     "h": 1066
+     "w": 1280,
+     "h": 831
+    },
+    {
+     "f": "u3_6.jpg",
+     "w": 1280,
+     "h": 711
+    },
+    {
+     "f": "u3_7.jpg",
+     "w": 1280,
+     "h": 688
+    },
+    {
+     "f": "u3_8.jpg",
+     "w": 1091,
+     "h": 1600
+    },
+    {
+     "f": "u3_9.jpg",
+     "w": 1280,
+     "h": 949
+    },
+    {
+     "f": "u3_10.jpg",
+     "w": 1280,
+     "h": 872
+    },
+    {
+     "f": "u3_11.jpg",
+     "w": 1280,
+     "h": 860
     }
    ],
    "pick": false
@@ -128,32 +156,33 @@
  "line": "https://line.me/R/ti/p/@194ecehr",
  "slots": [
   {
-   "t": "2026-12-14T18:30",
-   "single": true
+   "t": "2026-12-14T10:30",
+   "single": false
+  },
+  {
+   "t": "2026-12-14T14:30",
+   "single": false
   },
   {
    "t": "2026-12-15T10:30",
    "single": false
   },
   {
-   "t": "2026-12-19T10:30",
-   "single": false
-  },
-  {
-   "t": "2026-12-19T14:30",
+   "t": "2026-12-15T14:30",
    "single": false
   }
  ],
  "brief": [
   [
    "budget",
-   "60K to 68K"
+   "120K and up a month"
   ],
   [
    "area",
-   "Thonglor, Ekkamai and Sathorn"
+   "Thonglor, Ekkamai, Sukhumvit"
   ]
  ],
- "client_type": "expat_working",
- "video_option": false
+ "client_type": "relocating",
+ "video_option": false,
+ "h1": "Three family homes picked for you"
 }
