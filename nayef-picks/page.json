@@ -1,0 +1,153 @@
+{
+ "name": "Nayef",
+ "lang": "en",
+ "units": [
+  {
+   "name": "Culture Thonglor",
+   "area": "Thonglor",
+   "price": "35K",
+   "unit": "/ month",
+   "spec": {
+    "beds": 0,
+    "baths": 1,
+    "sqm": 34
+   },
+   "highlights": [
+    "Duplex layout",
+    "High floor",
+    "5 minute walk to BTS Thonglor"
+   ],
+   "photos": [
+    {
+     "f": "u1_1.jpg",
+     "w": 900,
+     "h": 1600
+    },
+    {
+     "f": "u1_2.jpg",
+     "w": 900,
+     "h": 1600
+    },
+    {
+     "f": "u1_3.jpg",
+     "w": 900,
+     "h": 1600
+    },
+    {
+     "f": "u1_4.jpg",
+     "w": 900,
+     "h": 1600
+    },
+    {
+     "f": "u1_5.jpg",
+     "w": 1200,
+     "h": 1600
+    }
+   ],
+   "pick": true
+  },
+  {
+   "name": "Culture Chula",
+   "area": "Sam Yan",
+   "price": "35K",
+   "unit": "/ month",
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 36
+   },
+   "highlights": [
+    "Duplex layout",
+    "Fully furnished",
+    "Next to MRT Sam Yan"
+   ],
+   "photos": [
+    {
+     "f": "u2_1.jpg",
+     "w": 1108,
+     "h": 1477
+    },
+    {
+     "f": "u2_2.jpg",
+     "w": 1108,
+     "h": 1477
+    },
+    {
+     "f": "u2_3.jpg",
+     "w": 1477,
+     "h": 1108
+    },
+    {
+     "f": "u2_4.jpg",
+     "w": 1462,
+     "h": 1118
+    },
+    {
+     "f": "u2_5.jpg",
+     "w": 1477,
+     "h": 1108
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "Knightsbridge Space",
+   "area": "Phra Khanong",
+   "price": "36K",
+   "unit": "/ month",
+   "spec": {
+    "beds": 1,
+    "sqm": 40
+   },
+   "highlights": [
+    "Duplex layout",
+    "River view",
+    "250 m to BTS Phra Khanong"
+   ],
+   "photos": [
+    {
+     "f": "u3_1.jpg",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "f": "u3_2.jpg",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "f": "u3_3.jpg",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "f": "u3_4.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u3_5.jpg",
+     "w": 1600,
+     "h": 1200
+    }
+   ],
+   "pick": false
+  }
+ ],
+ "wa": "66949937880",
+ "line": "https://line.me/R/ti/p/@194ecehr",
+ "slots": [],
+ "brief": [
+  [
+   "budget",
+   "Around 35K a month"
+  ],
+  [
+   "style",
+   "Duplex condo"
+  ]
+ ],
+ "client_type": "expat_working",
+ "video_option": false,
+ "h1": "Three duplex condos picked for you"
+}
