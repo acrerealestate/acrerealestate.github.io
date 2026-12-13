@@ -129,6 +129,49 @@
     }
    ],
    "pick": false
+  },
+  {
+   "name": "Culture Thonglor",
+   "area": "Thonglor",
+   "price": "34K",
+   "unit": "/ month",
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 37,
+    "floor": 30
+   },
+   "highlights": [
+    "Duplex"
+   ],
+   "photos": [
+    {
+     "f": "u4_1.jpg",
+     "w": 1200,
+     "h": 899
+    },
+    {
+     "f": "u4_2.jpg",
+     "w": 1200,
+     "h": 899
+    },
+    {
+     "f": "u4_3.jpg",
+     "w": 1200,
+     "h": 900
+    },
+    {
+     "f": "u4_4.jpg",
+     "w": 1200,
+     "h": 901
+    },
+    {
+     "f": "u4_5.jpg",
+     "w": 1200,
+     "h": 900
+    }
+   ],
+   "pick": false
   }
  ],
  "wa": "66949937880",
@@ -167,5 +210,5 @@
  ],
  "client_type": "expat_working",
  "video_option": false,
- "h1": "Three Culture Thonglor homes picked for you"
+ "h1": "Four Culture Thonglor homes picked for you"
 }
