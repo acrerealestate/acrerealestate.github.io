@@ -3,95 +3,6 @@
  "lang": "en",
  "units": [
   {
-   "name": "IVY Thonglor",
-   "area": "Thonglor",
-   "price": "25K",
-   "unit": "/ month",
-   "spec": {
-    "beds": 1,
-    "baths": 1,
-    "sqm": 43,
-    "floor": 22
-   },
-   "highlights": [
-    "City view",
-    "Fully furnished"
-   ],
-   "photos": [
-    {
-     "f": "u1_1.jpg",
-     "w": 1600,
-     "h": 1228
-    },
-    {
-     "f": "u1_2.jpg",
-     "w": 1600,
-     "h": 1200
-    },
-    {
-     "f": "u1_3.jpg",
-     "w": 1600,
-     "h": 1200
-    },
-    {
-     "f": "u1_4.jpg",
-     "w": 1366,
-     "h": 1600
-    },
-    {
-     "f": "u1_5.jpg",
-     "w": 1600,
-     "h": 1200
-    }
-   ],
-   "pick": true
-  },
-  {
-   "name": "The Address Sukhumvit 42",
-   "area": "Ekkamai",
-   "price": "25K",
-   "unit": "/ month",
-   "spec": {
-    "beds": 1,
-    "baths": 1,
-    "sqm": 45,
-    "floor": 6
-   },
-   "highlights": [
-    "Newly renovated",
-    "Fully furnished",
-    "400 m to BTS Ekkamai"
-   ],
-   "photos": [
-    {
-     "f": "u2_1.jpg",
-     "w": 1477,
-     "h": 1108
-    },
-    {
-     "f": "u2_2.jpg",
-     "w": 898,
-     "h": 674
-    },
-    {
-     "f": "u2_3.jpg",
-     "w": 862,
-     "h": 647
-    },
-    {
-     "f": "u2_4.jpg",
-     "w": 859,
-     "h": 644
-    },
-    {
-     "f": "u2_5.jpg",
-     "w": 960,
-     "h": 650
-    }
-   ],
-   "pick": false
-  },
-  {
    "name": "Noble BE19",
    "area": "Asok",
    "price": "25K",
@@ -106,22 +17,22 @@
    ],
    "photos": [
     {
-     "f": "u3_1.jpg",
+     "f": "u1_1.jpg",
      "w": 1200,
      "h": 1600
     },
     {
-     "f": "u3_2.jpg",
+     "f": "u1_2.jpg",
      "w": 1200,
      "h": 1600
     },
     {
-     "f": "u3_3.jpg",
+     "f": "u1_3.jpg",
      "w": 1200,
      "h": 1600
     },
     {
-     "f": "u3_4.jpg",
+     "f": "u1_4.jpg",
      "w": 1200,
      "h": 1600
     }
@@ -144,32 +55,32 @@
    ],
    "photos": [
     {
-     "f": "u4_1.jpg",
+     "f": "u2_1.jpg",
      "w": 1080,
      "h": 1440
     },
     {
-     "f": "u4_2.jpg",
+     "f": "u2_2.jpg",
      "w": 1080,
      "h": 1440
     },
     {
-     "f": "u4_3.jpg",
+     "f": "u2_3.jpg",
      "w": 1080,
      "h": 1440
     },
     {
-     "f": "u4_4.jpg",
+     "f": "u2_4.jpg",
      "w": 1080,
      "h": 1440
     },
     {
-     "f": "u4_5.jpg",
+     "f": "u2_5.jpg",
      "w": 1080,
      "h": 810
     }
    ],
-   "pick": false
+   "pick": true
   },
   {
    "name": "Chapter Thonglor 25",
@@ -187,22 +98,22 @@
    ],
    "photos": [
     {
-     "f": "u5_1.jpg",
+     "f": "u3_1.jpg",
      "w": 1200,
      "h": 1600
     },
     {
-     "f": "u5_2.jpg",
+     "f": "u3_2.jpg",
      "w": 1200,
      "h": 1600
     },
     {
-     "f": "u5_3.jpg",
+     "f": "u3_3.jpg",
      "w": 1200,
      "h": 1600
     },
     {
-     "f": "u5_4.jpg",
+     "f": "u3_4.jpg",
      "w": 1200,
      "h": 1600
     }
@@ -246,5 +157,5 @@
  ],
  "client_type": "expat_working",
  "video_option": false,
- "h1": "Five homes picked for you"
+ "h1": "Three homes picked for you"
 }
