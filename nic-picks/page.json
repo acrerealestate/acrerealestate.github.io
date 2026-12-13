@@ -1,0 +1,202 @@
+{
+ "name": "Nic",
+ "lang": "en",
+ "units": [
+  {
+   "name": "Culture Thonglor",
+   "area": "Thonglor",
+   "price": "30K",
+   "unit": "/ month",
+   "spec": {
+    "sqm": 31.5
+   },
+   "highlights": [
+    "Fully furnished",
+    "Washer and dryer",
+    "250 m to BTS Thong Lo"
+   ],
+   "photos": [
+    {
+     "f": "u1_1.jpg",
+     "w": 1086,
+     "h": 1448
+    },
+    {
+     "f": "u1_2.jpg",
+     "w": 1086,
+     "h": 1448
+    },
+    {
+     "f": "u1_3.jpg",
+     "w": 1448,
+     "h": 1086
+    },
+    {
+     "f": "u1_4.jpg",
+     "w": 1028,
+     "h": 1370
+    },
+    {
+     "f": "u1_5.jpg",
+     "w": 1448,
+     "h": 1086
+    }
+   ],
+   "pick": true
+  },
+  {
+   "name": "Noble Form Thonglor",
+   "area": "Thonglor",
+   "price": "31K",
+   "unit": "/ month",
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 33,
+    "floor": 14
+   },
+   "highlights": [],
+   "photos": [
+    {
+     "f": "u2_1.jpg",
+     "w": 1108,
+     "h": 1477
+    },
+    {
+     "f": "u2_2.jpg",
+     "w": 1108,
+     "h": 1477
+    },
+    {
+     "f": "u2_3.jpg",
+     "w": 1108,
+     "h": 1477
+    },
+    {
+     "f": "u2_4.jpg",
+     "w": 1108,
+     "h": 1477
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "Culture Thonglor",
+   "area": "Thonglor",
+   "price": "35K",
+   "unit": "/ month",
+   "spec": {
+    "sqm": 34,
+    "floor": 31
+   },
+   "highlights": [
+    "Duplex loft",
+    "Fully furnished",
+    "250 m to BTS Thong Lo"
+   ],
+   "photos": [
+    {
+     "f": "u3_1.jpg",
+     "w": 900,
+     "h": 1600
+    },
+    {
+     "f": "u3_2.jpg",
+     "w": 900,
+     "h": 1600
+    },
+    {
+     "f": "u3_3.jpg",
+     "w": 900,
+     "h": 1600
+    },
+    {
+     "f": "u3_4.jpg",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "f": "u3_5.jpg",
+     "w": 900,
+     "h": 1600
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "Le Nice Ekamai",
+   "area": "Ekkamai",
+   "price": "29.5K",
+   "unit": "/ month",
+   "spec": {
+    "beds": 1,
+    "sqm": 37
+   },
+   "highlights": [
+    "Corner unit",
+    "Natural light"
+   ],
+   "photos": [
+    {
+     "f": "u4_1.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u4_2.jpg",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "f": "u4_3.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u4_4.jpg",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "f": "u4_5.jpg",
+     "w": 1600,
+     "h": 1200
+    }
+   ],
+   "pick": false
+  }
+ ],
+ "wa": "66949937880",
+ "line": "https://line.me/R/ti/p/@194ecehr",
+ "slots": [
+  {
+   "t": "2026-12-15T18:30",
+   "single": true
+  },
+  {
+   "t": "2026-12-16T10:30",
+   "single": false
+  },
+  {
+   "t": "2026-12-19T10:30",
+   "single": false
+  },
+  {
+   "t": "2026-12-19T14:30",
+   "single": false
+  }
+ ],
+ "brief": [
+  [
+   "budget",
+   "30K to 40K a month"
+  ],
+  [
+   "area",
+   "Thonglor, Ekkamai"
+  ]
+ ],
+ "client_type": "expat_working",
+ "video_option": false,
+ "h1": "Four homes picked for you"
+}
