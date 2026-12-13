@@ -1,0 +1,239 @@
+{
+ "name": "Rod",
+ "lang": "en",
+ "units": [
+  {
+   "name": "Noble Remix",
+   "area": "Thonglor",
+   "price": "26K",
+   "unit": "/ month",
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 38,
+    "floor": 11
+   },
+   "highlights": [
+    "Fully furnished",
+    "Built in furniture",
+    "Bridge to BTS Thong Lo"
+   ],
+   "photos": [
+    {
+     "f": "u1_1.jpg",
+     "w": 1478,
+     "h": 1007
+    },
+    {
+     "f": "u1_2.jpg",
+     "w": 1477,
+     "h": 1108
+    },
+    {
+     "f": "u1_3.jpg",
+     "w": 1478,
+     "h": 1004
+    },
+    {
+     "f": "u1_4.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u1_5.jpg",
+     "w": 1600,
+     "h": 1200
+    }
+   ],
+   "pick": true
+  },
+  {
+   "name": "Noble BE19",
+   "area": "Asok",
+   "price": "25K",
+   "unit": "/ month",
+   "spec": {
+    "sqm": 33
+   },
+   "highlights": [
+    "Fully furnished",
+    "Washer included",
+    "Near BTS Asok and MRT Sukhumvit"
+   ],
+   "photos": [
+    {
+     "f": "u2_1.jpg",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "f": "u2_2.jpg",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "f": "u2_3.jpg",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "f": "u2_4.jpg",
+     "w": 1200,
+     "h": 1600
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "Chapter Thonglor",
+   "area": "Thonglor",
+   "price": "20K",
+   "unit": "/ month",
+   "spec": {
+    "beds": 1,
+    "sqm": 29,
+    "floor": 6
+   },
+   "highlights": [
+    "Fully furnished",
+    "Built in furniture",
+    "Smart TV"
+   ],
+   "photos": [
+    {
+     "f": "u3_1.jpg",
+     "w": 960,
+     "h": 720
+    },
+    {
+     "f": "u3_2.jpg",
+     "w": 960,
+     "h": 720
+    },
+    {
+     "f": "u3_3.jpg",
+     "w": 960,
+     "h": 720
+    },
+    {
+     "f": "u3_4.jpg",
+     "w": 960,
+     "h": 720
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "Noble Form Thonglor",
+   "area": "Thonglor",
+   "price": "31K",
+   "unit": "/ month",
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 33,
+    "floor": 14
+   },
+   "highlights": [],
+   "photos": [
+    {
+     "f": "u4_1.jpg",
+     "w": 1108,
+     "h": 1477
+    },
+    {
+     "f": "u4_2.jpg",
+     "w": 1108,
+     "h": 1477
+    },
+    {
+     "f": "u4_3.jpg",
+     "w": 1108,
+     "h": 1477
+    },
+    {
+     "f": "u4_4.jpg",
+     "w": 1108,
+     "h": 1477
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "Culture Thonglor",
+   "area": "Thonglor",
+   "price": "35K",
+   "unit": "/ month",
+   "spec": {
+    "sqm": 34,
+    "floor": 31
+   },
+   "highlights": [
+    "Duplex loft",
+    "Fully furnished",
+    "250 m to BTS Thong Lo"
+   ],
+   "photos": [
+    {
+     "f": "u5_1.jpg",
+     "w": 900,
+     "h": 1600
+    },
+    {
+     "f": "u5_2.jpg",
+     "w": 900,
+     "h": 1600
+    },
+    {
+     "f": "u5_3.jpg",
+     "w": 900,
+     "h": 1600
+    },
+    {
+     "f": "u5_4.jpg",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "f": "u5_5.jpg",
+     "w": 900,
+     "h": 1600
+    }
+   ],
+   "pick": false
+  }
+ ],
+ "wa": "66949937880",
+ "line": "https://line.me/R/ti/p/@194ecehr",
+ "slots": [
+  {
+   "t": "2026-12-15T10:30",
+   "single": false
+  },
+  {
+   "t": "2026-12-15T14:30",
+   "single": false
+  },
+  {
+   "t": "2026-12-16T14:30",
+   "single": false
+  },
+  {
+   "t": "2026-12-16T18:30",
+   "single": true
+  }
+ ],
+ "brief": [
+  [
+   "budget",
+   "20K to 35K a month"
+  ],
+  [
+   "area",
+   "Asok, Nana, Thonglor"
+  ]
+ ],
+ "client_type": "expat_working",
+ "video_option": false,
+ "h1": "Five homes picked for you"
+}
