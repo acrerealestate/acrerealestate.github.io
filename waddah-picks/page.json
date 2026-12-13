@@ -1,0 +1,198 @@
+{
+ "name": "Waddah",
+ "lang": "en",
+ "units": [
+  {
+   "name": "The Met Sathorn",
+   "area": "Sathorn",
+   "price": "280K",
+   "unit": "/ month",
+   "spec": {
+    "beds": 4,
+    "baths": 5,
+    "sqm": 366,
+    "floor": "50+"
+   },
+   "highlights": [
+    "Duplex",
+    "3 parking spaces",
+    "Fully furnished"
+   ],
+   "photos": [
+    {
+     "f": "u1_1.jpg",
+     "w": 960,
+     "h": 588
+    },
+    {
+     "f": "u1_2.jpg",
+     "w": 720,
+     "h": 960
+    },
+    {
+     "f": "u1_3.jpg",
+     "w": 998,
+     "h": 611
+    },
+    {
+     "f": "u1_4.jpg",
+     "w": 998,
+     "h": 610
+    }
+   ],
+   "pick": true
+  },
+  {
+   "name": "The Sukhothai Residences",
+   "area": "Sathorn",
+   "price": "300K",
+   "unit": "/ month",
+   "spec": {
+    "beds": 4,
+    "baths": 5,
+    "sqm": 351,
+    "floor": 7
+   },
+   "highlights": [
+    "Duplex over two floors",
+    "In the gardens of The Sukhothai Hotel",
+    "Fully furnished"
+   ],
+   "photos": [
+    {
+     "f": "u2_1.jpg",
+     "w": 1200,
+     "h": 800
+    },
+    {
+     "f": "u2_2.jpg",
+     "w": 1200,
+     "h": 800
+    },
+    {
+     "f": "u2_3.jpg",
+     "w": 1200,
+     "h": 800
+    },
+    {
+     "f": "u2_4.jpg",
+     "w": 1200,
+     "h": 800
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "Sage Thonglor 25",
+   "area": "Thonglor",
+   "price": "250K",
+   "unit": "/ month",
+   "spec": {
+    "beds": 3,
+    "baths": 5,
+    "sqm": 362
+   },
+   "highlights": [
+    "Detached house",
+    "4.5 storeys"
+   ],
+   "photos": [
+    {
+     "f": "u3_1.jpg",
+     "w": 1477,
+     "h": 1108
+    },
+    {
+     "f": "u3_2.jpg",
+     "w": 1477,
+     "h": 1108
+    },
+    {
+     "f": "u3_3.jpg",
+     "w": 1477,
+     "h": 1108
+    },
+    {
+     "f": "u3_4.jpg",
+     "w": 1477,
+     "h": 1108
+    },
+    {
+     "f": "u3_5.jpg",
+     "w": 1477,
+     "h": 1108
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "Athenee Residence",
+   "area": "Wireless Road",
+   "price": "250K",
+   "unit": "/ month",
+   "spec": {
+    "beds": 4,
+    "sqm": 388
+   },
+   "photos": [
+    {
+     "f": "u4_1.jpg",
+     "w": 800,
+     "h": 532
+    },
+    {
+     "f": "u4_2.jpg",
+     "w": 800,
+     "h": 532
+    },
+    {
+     "f": "u4_4.jpg",
+     "w": 800,
+     "h": 532
+    },
+    {
+     "f": "u4_5.jpg",
+     "w": 800,
+     "h": 532
+    },
+    {
+     "f": "u4_6.jpg",
+     "w": 800,
+     "h": 532
+    },
+    {
+     "f": "u4_7.jpg",
+     "w": 800,
+     "h": 532
+    },
+    {
+     "f": "u4_8.jpg",
+     "w": 800,
+     "h": 532
+    },
+    {
+     "f": "u4_9.jpg",
+     "w": 800,
+     "h": 532
+    }
+   ],
+   "pick": false
+  }
+ ],
+ "wa": "66949937880",
+ "line": "https://line.me/R/ti/p/@194ecehr",
+ "slots": [],
+ "brief": [
+  [
+   "budget",
+   "Around 330K a month"
+  ],
+  [
+   "area",
+   "Central Bangkok"
+  ]
+ ],
+ "client_type": "expat_working",
+ "video_option": false,
+ "h1": "Four homes picked for you"
+}
