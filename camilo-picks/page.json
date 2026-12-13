@@ -3,43 +3,6 @@
  "lang": "en",
  "units": [
   {
-   "name": "Noble BE19",
-   "area": "Asok",
-   "price": "25K",
-   "unit": "/ month",
-   "spec": {
-    "sqm": 33
-   },
-   "highlights": [
-    "Fully furnished",
-    "Washer included",
-    "Near BTS Asok and MRT Sukhumvit"
-   ],
-   "photos": [
-    {
-     "f": "u1_1.jpg",
-     "w": 1200,
-     "h": 1600
-    },
-    {
-     "f": "u1_2.jpg",
-     "w": 1200,
-     "h": 1600
-    },
-    {
-     "f": "u1_3.jpg",
-     "w": 1200,
-     "h": 1600
-    },
-    {
-     "f": "u1_4.jpg",
-     "w": 1200,
-     "h": 1600
-    }
-   ],
-   "pick": false
-  },
-  {
    "name": "Life Asoke Hype",
    "area": "Asok",
    "price": "25K",
@@ -55,27 +18,27 @@
    ],
    "photos": [
     {
-     "f": "u2_1.jpg",
+     "f": "u1_1.jpg",
      "w": 1080,
      "h": 1440
     },
     {
-     "f": "u2_2.jpg",
+     "f": "u1_2.jpg",
      "w": 1080,
      "h": 1440
     },
     {
-     "f": "u2_3.jpg",
+     "f": "u1_3.jpg",
      "w": 1080,
      "h": 1440
     },
     {
-     "f": "u2_4.jpg",
+     "f": "u1_4.jpg",
      "w": 1080,
      "h": 1440
     },
     {
-     "f": "u2_5.jpg",
+     "f": "u1_5.jpg",
      "w": 1080,
      "h": 810
     }
@@ -98,24 +61,200 @@
    ],
    "photos": [
     {
-     "f": "u3_1.jpg",
+     "f": "u2_1.jpg",
      "w": 1200,
      "h": 1600
+    },
+    {
+     "f": "u2_2.jpg",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "f": "u2_3.jpg",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "f": "u2_4.jpg",
+     "w": 1200,
+     "h": 1600
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "Nue District R9",
+   "area": "Rama 9",
+   "price": "24K",
+   "unit": "/ month",
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 30,
+    "floor": 31
+   },
+   "highlights": [
+    "Fully furnished",
+    "180 m to MRT Rama 9",
+    "Ready to move in"
+   ],
+   "photos": [
+    {
+     "f": "u3_1.jpg",
+     "w": 960,
+     "h": 1394
     },
     {
      "f": "u3_2.jpg",
-     "w": 1200,
-     "h": 1600
+     "w": 1108,
+     "h": 1477
     },
     {
      "f": "u3_3.jpg",
-     "w": 1200,
+     "w": 900,
      "h": 1600
     },
     {
      "f": "u3_4.jpg",
-     "w": 1200,
+     "w": 900,
      "h": 1600
+    },
+    {
+     "f": "u3_5.jpg",
+     "w": 900,
+     "h": 1600
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "Life Asoke Hype",
+   "area": "Rama 9",
+   "price": "26K",
+   "unit": "/ month",
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 35,
+    "floor": 8
+   },
+   "highlights": [
+    "Fully furnished",
+    "Ready now"
+   ],
+   "photos": [
+    {
+     "f": "u4_1.jpg",
+     "w": 1600,
+     "h": 900
+    },
+    {
+     "f": "u4_2.jpg",
+     "w": 1600,
+     "h": 900
+    },
+    {
+     "f": "u4_3.jpg",
+     "w": 1600,
+     "h": 900
+    },
+    {
+     "f": "u4_4.jpg",
+     "w": 1600,
+     "h": 900
+    },
+    {
+     "f": "u4_5.jpg",
+     "w": 1600,
+     "h": 900
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "Life Asoke Hype",
+   "area": "Rama 9",
+   "price": "26K",
+   "unit": "/ month",
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 35,
+    "floor": 16
+   },
+   "highlights": [
+    "Fully furnished",
+    "City view"
+   ],
+   "photos": [
+    {
+     "f": "u5_1.jpg",
+     "w": 1108,
+     "h": 1477
+    },
+    {
+     "f": "u5_2.jpg",
+     "w": 1108,
+     "h": 1477
+    },
+    {
+     "f": "u5_3.jpg",
+     "w": 1477,
+     "h": 1108
+    },
+    {
+     "f": "u5_4.jpg",
+     "w": 1108,
+     "h": 1476
+    },
+    {
+     "f": "u5_5.jpg",
+     "w": 1108,
+     "h": 1477
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "Noble Remix",
+   "area": "Thonglor",
+   "price": "26K",
+   "unit": "/ month",
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 38,
+    "floor": 11
+   },
+   "highlights": [
+    "Fully furnished"
+   ],
+   "photos": [
+    {
+     "f": "u6_1.jpg",
+     "w": 1478,
+     "h": 1007
+    },
+    {
+     "f": "u6_2.jpg",
+     "w": 1477,
+     "h": 1108
+    },
+    {
+     "f": "u6_3.jpg",
+     "w": 1478,
+     "h": 1004
+    },
+    {
+     "f": "u6_4.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u6_5.jpg",
+     "w": 1600,
+     "h": 1200
     }
    ],
    "pick": false
@@ -157,5 +296,5 @@
  ],
  "client_type": "expat_working",
  "video_option": false,
- "h1": "Three homes picked for you"
+ "h1": "Six homes picked for you"
 }
