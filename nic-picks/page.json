@@ -45,42 +45,6 @@
    "pick": true
   },
   {
-   "name": "Noble Form Thonglor",
-   "area": "Thonglor",
-   "price": "31K",
-   "unit": "/ month",
-   "spec": {
-    "beds": 1,
-    "baths": 1,
-    "sqm": 33,
-    "floor": 14
-   },
-   "highlights": [],
-   "photos": [
-    {
-     "f": "u2_1.jpg",
-     "w": 1108,
-     "h": 1477
-    },
-    {
-     "f": "u2_2.jpg",
-     "w": 1108,
-     "h": 1477
-    },
-    {
-     "f": "u2_3.jpg",
-     "w": 1108,
-     "h": 1477
-    },
-    {
-     "f": "u2_4.jpg",
-     "w": 1108,
-     "h": 1477
-    }
-   ],
-   "pick": false
-  },
-  {
    "name": "Culture Thonglor",
    "area": "Thonglor",
    "price": "35K",
@@ -96,27 +60,27 @@
    ],
    "photos": [
     {
-     "f": "u3_1.jpg",
+     "f": "u2_1.jpg",
      "w": 900,
      "h": 1600
     },
     {
-     "f": "u3_2.jpg",
+     "f": "u2_2.jpg",
      "w": 900,
      "h": 1600
     },
     {
-     "f": "u3_3.jpg",
+     "f": "u2_3.jpg",
      "w": 900,
      "h": 1600
     },
     {
-     "f": "u3_4.jpg",
+     "f": "u2_4.jpg",
      "w": 1200,
      "h": 1600
     },
     {
-     "f": "u3_5.jpg",
+     "f": "u2_5.jpg",
      "w": 900,
      "h": 1600
     }
@@ -124,43 +88,44 @@
    "pick": false
   },
   {
-   "name": "Le Nice Ekamai",
-   "area": "Ekkamai",
-   "price": "29.5K",
+   "name": "Culture Thonglor",
+   "area": "Thonglor",
+   "price": "34K",
    "unit": "/ month",
    "spec": {
     "beds": 1,
-    "sqm": 37
+    "baths": 1,
+    "sqm": 37,
+    "floor": 30
    },
    "highlights": [
-    "Corner unit",
-    "Natural light"
+    "Duplex"
    ],
    "photos": [
     {
-     "f": "u4_1.jpg",
-     "w": 1600,
-     "h": 1200
-    },
-    {
-     "f": "u4_2.jpg",
+     "f": "u3_1.jpg",
      "w": 1200,
-     "h": 1600
+     "h": 901
     },
     {
-     "f": "u4_3.jpg",
-     "w": 1600,
-     "h": 1200
+     "f": "u3_2.jpg",
+     "w": 960,
+     "h": 1279
     },
     {
-     "f": "u4_4.jpg",
+     "f": "u3_3.jpg",
      "w": 1200,
-     "h": 1600
+     "h": 899
     },
     {
-     "f": "u4_5.jpg",
-     "w": 1600,
-     "h": 1200
+     "f": "u3_4.jpg",
+     "w": 960,
+     "h": 1279
+    },
+    {
+     "f": "u3_5.jpg",
+     "w": 960,
+     "h": 1281
     }
    ],
    "pick": false
@@ -194,9 +159,13 @@
   [
    "area",
    "Thonglor, Ekkamai"
+  ],
+  [
+   "next step",
+   "Choose a viewing date below and I confirm availability with each owner"
   ]
  ],
  "client_type": "expat_working",
  "video_option": false,
- "h1": "Four homes picked for you"
+ "h1": "Three Culture Thonglor homes picked for you"
 }
