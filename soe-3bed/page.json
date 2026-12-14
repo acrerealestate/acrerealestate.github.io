@@ -1,0 +1,148 @@
+{
+ "name": "Soe",
+ "lang": "en",
+ "units": [
+  {
+   "name": "President Park Sukhumvit 24",
+   "area": "Phrom Phong",
+   "price": "70K",
+   "unit": "/ month",
+   "spec": {
+    "beds": 3,
+    "sqm": 260
+   },
+   "highlights": [
+    "High floor",
+    "Maid's room",
+    "Near BTS Phrom Phong"
+   ],
+   "photos": [
+    {
+     "f": "u1_1.jpg",
+     "w": 1279,
+     "h": 960
+    },
+    {
+     "f": "u1_2.jpg",
+     "w": 1279,
+     "h": 960
+    },
+    {
+     "f": "u1_3.jpg",
+     "w": 1279,
+     "h": 960
+    },
+    {
+     "f": "u1_4.jpg",
+     "w": 960,
+     "h": 1280
+    },
+    {
+     "f": "u1_5.jpg",
+     "w": 960,
+     "h": 1280
+    }
+   ],
+   "pick": true
+  },
+  {
+   "name": "G.P. Grande Tower",
+   "area": "Asoke",
+   "price": "90K",
+   "unit": "/ month",
+   "spec": {
+    "beds": 3,
+    "baths": 3,
+    "sqm": 220
+   },
+   "highlights": [
+    "Near BTS Asok and MRT Sukhumvit",
+    "Large living area",
+    "Terminal 21 and EmQuartier nearby"
+   ],
+   "photos": [
+    {
+     "f": "u2_1.jpg",
+     "w": 1280,
+     "h": 960
+    },
+    {
+     "f": "u2_2.jpg",
+     "w": 1280,
+     "h": 960
+    },
+    {
+     "f": "u2_3.jpg",
+     "w": 960,
+     "h": 1280
+    },
+    {
+     "f": "u2_4.jpg",
+     "w": 960,
+     "h": 1280
+    },
+    {
+     "f": "u2_5.jpg",
+     "w": 960,
+     "h": 1280
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "Supalai River Resort",
+   "area": "Charoen Nakhon",
+   "price": "60K",
+   "unit": "/ month",
+   "spec": {
+    "beds": 3,
+    "sqm": 180
+   },
+   "highlights": [
+    "Chao Phraya river view",
+    "Fully furnished",
+    "High floor"
+   ],
+   "photos": [
+    {
+     "f": "u3_1.jpg",
+     "w": 1280,
+     "h": 960
+    },
+    {
+     "f": "u3_2.jpg",
+     "w": 1280,
+     "h": 960
+    },
+    {
+     "f": "u3_3.jpg",
+     "w": 1280,
+     "h": 960
+    },
+    {
+     "f": "u3_4.jpg",
+     "w": 1280,
+     "h": 960
+    }
+   ],
+   "pick": false
+  }
+ ],
+ "wa": "66949937880",
+ "line": "https://line.me/R/ti/p/@194ecehr",
+ "slots": [],
+ "brief": [
+  [
+   "budget",
+   "Up to 90K a month"
+  ],
+  [
+   "size",
+   "3 bedrooms, 123 sqm or more"
+  ]
+ ],
+ "client_type": "expat_working",
+ "video_option": false,
+ "h1": "Three spacious homes picked for you",
+ "an": "Jason"
+}
