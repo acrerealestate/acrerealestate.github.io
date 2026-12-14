@@ -201,6 +201,94 @@
     }
    ],
    "pick": false
+  },
+  {
+   "name": "Noble Recole",
+   "area": "Asok",
+   "price": "35K",
+   "unit": "/ month",
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 53
+   },
+   "highlights": [
+    "5.5 metre ceiling",
+    "Mezzanine level",
+    "Steps from BTS and MRT Asok"
+   ],
+   "photos": [
+    {
+     "f": "u6_1.jpg",
+     "w": 1280,
+     "h": 960
+    },
+    {
+     "f": "u6_2.jpg",
+     "w": 1280,
+     "h": 960
+    },
+    {
+     "f": "u6_3.jpg",
+     "w": 1280,
+     "h": 960
+    },
+    {
+     "f": "u6_4.jpg",
+     "w": 1280,
+     "h": 960
+    },
+    {
+     "f": "u6_5.jpg",
+     "w": 1280,
+     "h": 960
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "Culture Thonglor Loft",
+   "area": "Thonglor",
+   "price": "35K",
+   "unit": "/ month",
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 37,
+    "floor": 36
+   },
+   "highlights": [
+    "Loft layout",
+    "Fully furnished"
+   ],
+   "photos": [
+    {
+     "f": "u7_1.jpg",
+     "w": 1440,
+     "h": 947
+    },
+    {
+     "f": "u7_2.jpg",
+     "w": 960,
+     "h": 1280
+    },
+    {
+     "f": "u7_3.jpg",
+     "w": 960,
+     "h": 1170
+    },
+    {
+     "f": "u7_4.jpg",
+     "w": 1281,
+     "h": 960
+    },
+    {
+     "f": "u7_5.jpg",
+     "w": 960,
+     "h": 1281
+    }
+   ],
+   "pick": false
   }
  ],
  "wa": "66949937880",
@@ -235,5 +323,6 @@
  ],
  "client_type": "expat_working",
  "video_option": false,
- "h1": "Five homes picked for you"
+ "h1": "Seven homes picked for you",
+ "an": "Jason"
 }
