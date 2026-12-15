@@ -1,0 +1,248 @@
+{
+ "name": "Saipan",
+ "lang": "en",
+ "units": [
+  {
+   "name": "Park 24",
+   "area": "Phrom Phong",
+   "price": "24K",
+   "unit": "/ month",
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 30
+   },
+   "highlights": [
+    "Benjakitti Park view",
+    "Fully furnished",
+    "High floor"
+   ],
+   "photos": [
+    {
+     "f": "u1_1.jpg",
+     "w": 425,
+     "h": 567
+    },
+    {
+     "f": "u1_2.jpg",
+     "w": 425,
+     "h": 567
+    },
+    {
+     "f": "u1_3.jpg",
+     "w": 425,
+     "h": 567
+    },
+    {
+     "f": "u1_4.jpg",
+     "w": 425,
+     "h": 567
+    },
+    {
+     "f": "u1_5.jpg",
+     "w": 425,
+     "h": 567
+    }
+   ],
+   "pick": true
+  },
+  {
+   "name": "KnightsBridge Prime Sathorn",
+   "area": "Sathorn",
+   "price": "34K",
+   "unit": "/ month",
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 38
+   },
+   "highlights": [
+    "Duplex layout",
+    "Available 12 January",
+    "Near BTS Chong Nonsi"
+   ],
+   "photos": [
+    {
+     "f": "u2_1.jpg",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "f": "u2_2.jpg",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "f": "u2_3.jpg",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "f": "u2_4.jpg",
+     "w": 1280,
+     "h": 720
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "Ashton Silom 1",
+   "area": "Silom",
+   "price": "38K",
+   "unit": "/ month",
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 36
+   },
+   "highlights": [
+    "Lumphini Park view",
+    "Fully furnished",
+    "350 m to BTS Chong Nonsi"
+   ],
+   "photos": [
+    {
+     "f": "u3_1.jpg",
+     "w": 1108,
+     "h": 1478
+    },
+    {
+     "f": "u3_2.jpg",
+     "w": 1108,
+     "h": 1478
+    },
+    {
+     "f": "u3_3.jpg",
+     "w": 1108,
+     "h": 1478
+    },
+    {
+     "f": "u3_4.jpg",
+     "w": 1108,
+     "h": 1478
+    },
+    {
+     "f": "u3_5.jpg",
+     "w": 1108,
+     "h": 1478
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "C Ekkamai",
+   "area": "Ekkamai",
+   "price": "30K",
+   "unit": "/ month",
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 42
+   },
+   "highlights": [
+    "Modern loft with open view",
+    "Fully furnished",
+    "Near BTS Ekkamai"
+   ],
+   "photos": [
+    {
+     "f": "u4_1.jpg",
+     "w": 1132,
+     "h": 1390
+    },
+    {
+     "f": "u4_2.jpg",
+     "w": 1119,
+     "h": 1406
+    },
+    {
+     "f": "u4_6.jpg",
+     "w": 1080,
+     "h": 1298
+    },
+    {
+     "f": "u4_8.jpg",
+     "w": 960,
+     "h": 1232
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "Noble Form Thonglor",
+   "area": "Thonglor",
+   "price": "33K",
+   "unit": "/ month",
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 34
+   },
+   "highlights": [
+    "High floor",
+    "Modern building"
+   ],
+   "photos": [
+    {
+     "f": "u5_1.jpg",
+     "w": 960,
+     "h": 1245
+    },
+    {
+     "f": "u5_2.jpg",
+     "w": 960,
+     "h": 1247
+    },
+    {
+     "f": "u5_3.jpg",
+     "w": 960,
+     "h": 1249
+    },
+    {
+     "f": "u5_4.jpg",
+     "w": 960,
+     "h": 1250
+    },
+    {
+     "f": "u5_5.jpg",
+     "w": 960,
+     "h": 1241
+    }
+   ],
+   "pick": false
+  }
+ ],
+ "wa": "66949937880",
+ "line": "https://line.me/R/ti/p/@194ecehr",
+ "slots": [
+  {
+   "t": "2026-12-17T18:30",
+   "single": true
+  },
+  {
+   "t": "2026-12-18T10:30",
+   "single": false
+  },
+  {
+   "t": "2026-12-19T10:30",
+   "single": false
+  },
+  {
+   "t": "2026-12-19T14:30",
+   "single": false
+  }
+ ],
+ "brief": [
+  [
+   "Budget",
+   "Up to 35K a month"
+  ],
+  [
+   "Area",
+   "Phrom Phong, Ratchadamri and the parks"
+  ]
+ ],
+ "client_type": "expat_working",
+ "video_option": false,
+ "h1": "Five homes picked for you"
+}
