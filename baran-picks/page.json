@@ -1,0 +1,259 @@
+{
+ "name": "Baran",
+ "lang": "en",
+ "units": [
+  {
+   "name": "Noble Ploenchit",
+   "area": "Ploenchit",
+   "price": "33K",
+   "unit": "/ month",
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 45
+   },
+   "highlights": [
+    "Sky walk to BTS Ploenchit",
+    "New room, fully furnished",
+    "Pool and sky lounge"
+   ],
+   "photos": [
+    {
+     "f": "u1_3.jpg",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "f": "u1_1.jpg",
+     "w": 720,
+     "h": 960
+    },
+    {
+     "f": "u1_2.jpg",
+     "w": 720,
+     "h": 960
+    },
+    {
+     "f": "u1_4.jpg",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "f": "u1_5.jpg",
+     "w": 1200,
+     "h": 1600
+    }
+   ],
+   "pick": true
+  },
+  {
+   "name": "Life Asoke Hype",
+   "area": "Asoke",
+   "price": "35K",
+   "unit": "/ month",
+   "spec": {
+    "beds": 2,
+    "baths": 2,
+    "sqm": 64
+   },
+   "highlights": [
+    "Corner unit",
+    "Fully furnished",
+    "300 m to MRT Rama 9"
+   ],
+   "photos": [
+    {
+     "f": "u2_1.jpg",
+     "w": 960,
+     "h": 720
+    },
+    {
+     "f": "u2_2.jpg",
+     "w": 960,
+     "h": 720
+    },
+    {
+     "f": "u2_3.jpg",
+     "w": 720,
+     "h": 960
+    },
+    {
+     "f": "u2_4.jpg",
+     "w": 720,
+     "h": 960
+    },
+    {
+     "f": "u2_5.jpg",
+     "w": 720,
+     "h": 960
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "The Address Chidlom",
+   "area": "Chidlom",
+   "price": "36K",
+   "unit": "/ month",
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 58
+   },
+   "highlights": [
+    "300 m to BTS Chit Lom",
+    "Bathtub",
+    "Pool, gym and sauna"
+   ],
+   "photos": [
+    {
+     "f": "u3_1.jpg",
+     "w": 900,
+     "h": 1600
+    },
+    {
+     "f": "u3_2.jpg",
+     "w": 900,
+     "h": 1600
+    },
+    {
+     "f": "u3_3.jpg",
+     "w": 900,
+     "h": 1600
+    },
+    {
+     "f": "u3_4.jpg",
+     "w": 900,
+     "h": 1600
+    },
+    {
+     "f": "u3_5.jpg",
+     "w": 900,
+     "h": 1600
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "Hyde Sukhumvit 11",
+   "area": "Nana",
+   "price": "40K",
+   "unit": "/ month",
+   "spec": {
+    "beds": 1,
+    "baths": 2,
+    "sqm": 53
+   },
+   "highlights": [
+    "Fully furnished",
+    "Separate working room",
+    "400 m to BTS Nana"
+   ],
+   "photos": [
+    {
+     "f": "u4_1.jpg",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "f": "u4_3.jpg",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "f": "u4_4.jpg",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "f": "u4_5.jpg",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "f": "u4_6.jpg",
+     "w": 1200,
+     "h": 1600
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "NUE District R9",
+   "area": "Rama 9",
+   "price": "40K",
+   "unit": "/ month",
+   "spec": {
+    "beds": 2,
+    "baths": 2,
+    "sqm": 46
+   },
+   "highlights": [
+    "High floor with a good view",
+    "Building finished 2025",
+    "Near MRT Rama 9"
+   ],
+   "photos": [
+    {
+     "f": "u5_1.jpg",
+     "w": 1600,
+     "h": 901
+    },
+    {
+     "f": "u5_2.jpg",
+     "w": 1600,
+     "h": 901
+    },
+    {
+     "f": "u5_3.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u5_4.jpg",
+     "w": 1600,
+     "h": 901
+    },
+    {
+     "f": "u5_5.jpg",
+     "w": 1600,
+     "h": 901
+    }
+   ],
+   "pick": false
+  }
+ ],
+ "wa": "66949937880",
+ "line": "https://line.me/R/ti/p/@194ecehr",
+ "slots": [
+  {
+   "t": "2026-12-17T18:30",
+   "single": true
+  },
+  {
+   "t": "2026-12-18T10:30",
+   "single": false
+  },
+  {
+   "t": "2026-12-19T10:30",
+   "single": false
+  },
+  {
+   "t": "2026-12-19T14:30",
+   "single": false
+  }
+ ],
+ "brief": [
+  [
+   "budget",
+   "33K to 40K a month"
+  ],
+  [
+   "style",
+   "Fully furnished condos"
+  ]
+ ],
+ "client_type": "expat_working",
+ "video_option": false,
+ "h1": "Five homes picked for you"
+}
