@@ -1,0 +1,158 @@
+{
+ "name": "Koji",
+ "lang": "en",
+ "units": [
+  {
+   "name": "Le Nice Ekamai",
+   "area": "Ekkamai",
+   "price": "29.5K",
+   "unit": "/ month",
+   "spec": {
+    "beds": 1,
+    "sqm": 37,
+    "baths": 1
+   },
+   "highlights": [
+    "Corner unit with natural light in both rooms",
+    "Large balcony",
+    "Washer, dryer and a full kitchen"
+   ],
+   "photos": [
+    {
+     "f": "u1_1.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u1_2.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u1_3.jpg",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "f": "u1_4.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u1_5.jpg",
+     "w": 1200,
+     "h": 1600
+    }
+   ],
+   "pick": true
+  },
+  {
+   "name": "Art@Thonglor 25",
+   "area": "Thonglor",
+   "price": "25K",
+   "unit": "/ month",
+   "spec": {
+    "beds": 1,
+    "sqm": 36.55,
+    "baths": 1
+   },
+   "highlights": [
+    "Fully furnished, ready from 1 January",
+    "Pool, gym and shuttle to BTS Thong Lo",
+    "Quiet low rise in the heart of Thonglor"
+   ],
+   "photos": [
+    {
+     "f": "u2_1.jpg",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "f": "u2_2.jpg",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "f": "u2_3.jpg",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "f": "u2_4.jpg",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "f": "u2_5.jpg",
+     "w": 1200,
+     "h": 1600
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "Art@Thonglor 25",
+   "area": "Thonglor",
+   "price": "60K",
+   "unit": "/ month",
+   "spec": {
+    "beds": 2,
+    "sqm": 72.04,
+    "baths": 2
+   },
+   "highlights": [
+    "Two bedrooms and two bathrooms",
+    "Internet included in the rent",
+    "Washer, dryer and smart TV"
+   ],
+   "photos": [
+    {
+     "f": "u3_1.jpg",
+     "w": 1600,
+     "h": 900
+    },
+    {
+     "f": "u3_2.jpg",
+     "w": 1600,
+     "h": 900
+    },
+    {
+     "f": "u3_3.jpg",
+     "w": 1600,
+     "h": 900
+    },
+    {
+     "f": "u3_4.jpg",
+     "w": 1600,
+     "h": 900
+    },
+    {
+     "f": "u3_5.jpg",
+     "w": 1600,
+     "h": 900
+    }
+   ],
+   "pick": false
+  }
+ ],
+ "wa": "66949937880",
+ "line": "https://line.me/R/ti/p/@194ecehr",
+ "slots": [],
+ "brief": [
+  [
+   "area",
+   "Thonglor and Ekkamai"
+  ],
+  [
+   "budget",
+   "Up to 40K"
+  ],
+  [
+   "Move in",
+   "March"
+  ]
+ ],
+ "client_type": "expat_working",
+ "video_option": false,
+ "agent": "jason"
+}
