@@ -89,50 +89,6 @@
     }
    ],
    "pick": false
-  },
-  {
-   "name": "Art@Thonglor 25",
-   "area": "Thonglor",
-   "price": "60K",
-   "unit": "/ month",
-   "spec": {
-    "beds": 2,
-    "sqm": 72.04,
-    "baths": 2
-   },
-   "highlights": [
-    "Two bedrooms and two bathrooms",
-    "Internet included in the rent",
-    "Washer, dryer and smart TV"
-   ],
-   "photos": [
-    {
-     "f": "u3_1.jpg",
-     "w": 1600,
-     "h": 900
-    },
-    {
-     "f": "u3_2.jpg",
-     "w": 1600,
-     "h": 900
-    },
-    {
-     "f": "u3_3.jpg",
-     "w": 1600,
-     "h": 900
-    },
-    {
-     "f": "u3_4.jpg",
-     "w": 1600,
-     "h": 900
-    },
-    {
-     "f": "u3_5.jpg",
-     "w": 1600,
-     "h": 900
-    }
-   ],
-   "pick": false
   }
  ],
  "wa": "66949937880",
