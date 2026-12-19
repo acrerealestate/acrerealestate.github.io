@@ -24,11 +24,11 @@
  "brief": [
   [
    "Area",
-   "Ekkamai and Phrom Phong"
+   "Ekkamai, Phrom Phong, Rajadamri"
   ],
   [
    "Budget",
-   "30K to 65K a month"
+   "30K to 70K a month"
   ]
  ],
  "client_type": "expat_working",
@@ -37,45 +37,44 @@
  "an": "Jason",
  "units": [
   {
-   "name": "Le Nice Ekamai",
+   "name": "C Ekkamai",
    "area": "Ekkamai",
-   "price": "29.5K",
+   "price": "30K",
    "unit": "/ month",
    "spec": {
     "beds": 1,
-    "baths": 1,
-    "sqm": 37
+    "sqm": 42
    },
    "highlights": [
-    "Corner unit with large balcony",
-    "Pet friendly",
-    "Pool and gym"
+    "Duplex loft on two levels",
+    "Fully furnished",
+    "Ekkamai"
    ],
    "photos": [
     {
      "f": "u1_1.jpg",
-     "w": 1200,
+     "w": 900,
      "h": 1600
     },
     {
      "f": "u1_2.jpg",
-     "w": 1600,
-     "h": 1200
+     "w": 900,
+     "h": 1600
     },
     {
      "f": "u1_3.jpg",
-     "w": 1200,
+     "w": 900,
      "h": 1600
     },
     {
      "f": "u1_4.jpg",
-     "w": 1600,
-     "h": 1200
+     "w": 900,
+     "h": 1600
     },
     {
      "f": "u1_5.jpg",
-     "w": 1600,
-     "h": 1200
+     "w": 900,
+     "h": 1600
     }
    ],
    "pick": true
@@ -92,7 +91,7 @@
    },
    "highlights": [
     "150 m to BTS Phrom Phong",
-    "Corner unit, 9th floor",
+    "Corner unit",
     "Workspace set up"
    ],
    "photos": [
@@ -125,40 +124,45 @@
    "pick": false
   },
   {
-   "name": "Noble State 39",
-   "area": "Phrom Phong",
-   "price": "65K",
+   "name": "185 Rajadamri",
+   "area": "Rajadamri",
+   "price": "70K",
    "unit": "/ month",
    "spec": {
-    "beds": 2,
-    "baths": 2,
-    "sqm": 58.45
+    "beds": 1,
+    "baths": 1,
+    "sqm": 70
    },
    "highlights": [
-    "23rd floor, city view",
-    "Free shuttle to BTS",
-    "Jacuzzi pool and sky lounge"
+    "City views",
+    "Luxury high rise",
+    "Central Rajadamri"
    ],
    "photos": [
     {
      "f": "u3_1.jpg",
-     "w": 1600,
-     "h": 1200
+     "w": 900,
+     "h": 1600
     },
     {
      "f": "u3_2.jpg",
-     "w": 1600,
-     "h": 1200
+     "w": 900,
+     "h": 1600
     },
     {
      "f": "u3_3.jpg",
-     "w": 1600,
-     "h": 1200
+     "w": 900,
+     "h": 1600
     },
     {
      "f": "u3_4.jpg",
-     "w": 1600,
-     "h": 1200
+     "w": 900,
+     "h": 1600
+    },
+    {
+     "f": "u3_5.jpg",
+     "w": 900,
+     "h": 1600
     }
    ],
    "pick": false
