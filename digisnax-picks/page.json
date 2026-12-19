@@ -1,0 +1,167 @@
+{
+ "name": "digisnax",
+ "lang": "en",
+ "wa": "66949937880",
+ "line": "https://line.me/R/ti/p/@194ecehr",
+ "slots": [
+  {
+   "t": "2026-12-21T10:30",
+   "single": false
+  },
+  {
+   "t": "2026-12-21T14:30",
+   "single": false
+  },
+  {
+   "t": "2026-12-22T14:30",
+   "single": false
+  },
+  {
+   "t": "2026-12-22T18:30",
+   "single": true
+  }
+ ],
+ "brief": [
+  [
+   "Area",
+   "Ekkamai and Phrom Phong"
+  ],
+  [
+   "Budget",
+   "30K to 65K a month"
+  ]
+ ],
+ "client_type": "expat_working",
+ "video_option": false,
+ "h1": "Three homes picked for you",
+ "an": "Jason",
+ "units": [
+  {
+   "name": "Le Nice Ekamai",
+   "area": "Ekkamai",
+   "price": "29.5K",
+   "unit": "/ month",
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 37
+   },
+   "highlights": [
+    "Corner unit with large balcony",
+    "Pet friendly",
+    "Pool and gym"
+   ],
+   "photos": [
+    {
+     "f": "u1_1.jpg",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "f": "u1_2.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u1_3.jpg",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "f": "u1_4.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u1_5.jpg",
+     "w": 1600,
+     "h": 1200
+    }
+   ],
+   "pick": true
+  },
+  {
+   "name": "Noble Refine",
+   "area": "Phrom Phong",
+   "price": "50K",
+   "unit": "/ month",
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 54
+   },
+   "highlights": [
+    "150 m to BTS Phrom Phong",
+    "Corner unit, 9th floor",
+    "Workspace set up"
+   ],
+   "photos": [
+    {
+     "f": "u2_1.jpg",
+     "w": 1448,
+     "h": 1086
+    },
+    {
+     "f": "u2_2.jpg",
+     "w": 1476,
+     "h": 1066
+    },
+    {
+     "f": "u2_3.jpg",
+     "w": 1589,
+     "h": 990
+    },
+    {
+     "f": "u2_4.jpg",
+     "w": 1449,
+     "h": 1086
+    },
+    {
+     "f": "u2_5.jpg",
+     "w": 1534,
+     "h": 1025
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "Noble State 39",
+   "area": "Phrom Phong",
+   "price": "65K",
+   "unit": "/ month",
+   "spec": {
+    "beds": 2,
+    "baths": 2,
+    "sqm": 58.45
+   },
+   "highlights": [
+    "23rd floor, city view",
+    "Free shuttle to BTS",
+    "Jacuzzi pool and sky lounge"
+   ],
+   "photos": [
+    {
+     "f": "u3_1.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u3_2.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u3_3.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u3_4.jpg",
+     "w": 1600,
+     "h": 1200
+    }
+   ],
+   "pick": false
+  }
+ ]
+}
