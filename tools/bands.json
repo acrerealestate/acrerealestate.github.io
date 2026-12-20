@@ -1,0 +1,122 @@
+{
+ "rent-35k-55k": [
+  "35K to 55K a month",
+  [
+   [
+    "L10889_01.jpg",
+    "Noble Form Thonglor",
+    "Thonglor",
+    "35K",
+    "1 bed, 33 sqm"
+   ],
+   [
+    "L10210_02g.jpg",
+    "Noble Ploenchit",
+    "Ploenchit",
+    "35K",
+    "1 bed, 47 sqm"
+   ],
+   [
+    "L13079_04.jpg",
+    "Siamese39",
+    "Phrom Phong",
+    "37K",
+    "2 bed, 67 sqm"
+   ],
+   [
+    "L12478_04.jpg",
+    "RHYTHM Sathorn",
+    "Sathorn",
+    "39K",
+    "2 bed, 60 sqm"
+   ],
+   [
+    "L13154_01.jpg",
+    "Noble Form Thonglor",
+    "Thonglor",
+    "55K",
+    "1 bed plus, 53 sqm"
+   ]
+  ]
+ ],
+ "rent-60k-80k": [
+  "60K to 80K a month",
+  [
+   [
+    "L12388_00.jpg",
+    "The Bangkok Sathorn",
+    "Sathorn",
+    "60K",
+    "1 bed, 60 sqm"
+   ],
+   [
+    "L11112_1.jpg",
+    "BEATNIQ",
+    "Thonglor",
+    "67K",
+    "1 bed, 54 sqm"
+   ],
+   [
+    "L11794_02.jpg",
+    "Noble State 39",
+    "Phrom Phong",
+    "67K",
+    "2 bed, 58 sqm"
+   ],
+   [
+    "L12233_02.jpg",
+    "Hyde Heritage Thonglor",
+    "Thonglor",
+    "68K",
+    "1 bed, 51 sqm"
+   ],
+   [
+    "L10530_01.jpg",
+    "28 Chidlom",
+    "Chidlom",
+    "80K",
+    "2 bed, 74 sqm"
+   ]
+  ]
+ ],
+ "rent-125k-plus": [
+  "125K to 280K a month",
+  [
+   [
+    "L11462_01.jpg",
+    "Ashton Residence 41",
+    "Phrom Phong",
+    "125K",
+    "3 bed, 131 sqm"
+   ],
+   [
+    "L13112_01.jpg",
+    "The Monument Thonglo",
+    "Thonglor",
+    "150K",
+    "2 bed, 125 sqm"
+   ],
+   [
+    "L12170_02.jpg",
+    "Royal Residence Park",
+    "Wireless Road",
+    "180K",
+    "3 bed, 220 sqm"
+   ],
+   [
+    "L11515_01.jpg",
+    "Burasingha",
+    "Krungthep Kreetha",
+    "200K",
+    "4 bed house, 300 sqm"
+   ],
+   [
+    "L11484_00.jpg",
+    "VIVE",
+    "Krungthep Kreetha",
+    "280K",
+    "4 bed house, 421 sqm"
+   ]
+  ]
+ ]
+}
