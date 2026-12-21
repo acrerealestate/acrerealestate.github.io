@@ -1,0 +1,355 @@
+{
+ "name": "Daniel",
+ "lang": "en",
+ "units": [
+  {
+   "name": "DS Tower 1 Sukhumvit 39",
+   "area": "Phrom Phong",
+   "price": "120K",
+   "unit": "/ month",
+   "spec": {
+    "beds": 3,
+    "sqm": 250
+   },
+   "photos": [
+    {
+     "f": "u1_1.jpg",
+     "w": 1200,
+     "h": 801
+    }
+   ],
+   "pick": false,
+   "ll": [
+    13.7365,
+    100.5718
+   ],
+   "around": [
+    [
+     "transit",
+     "Phrom Phong BTS",
+     821,
+     "walk"
+    ],
+    [
+     "supermarket",
+     "UFM Fuji",
+     978,
+     "road"
+    ],
+    [
+     "school",
+     "Modern International School, Bangkok",
+     1140,
+     "road"
+    ],
+    [
+     "hospital",
+     "Samitivej Sukhumvit Hospital",
+     938,
+     "road"
+    ],
+    [
+     "park",
+     "Benchasiri Park",
+     827,
+     "line"
+    ],
+    [
+     "mall",
+     "EmQuartier",
+     797,
+     "road"
+    ],
+    [
+     "expressway",
+     "Asok",
+     2652,
+     "road"
+    ]
+   ]
+  },
+  {
+   "name": "Ashton Residence 41",
+   "area": "Phrom Phong",
+   "price": "125K",
+   "unit": "/ month",
+   "spec": {
+    "beds": 3,
+    "baths": 3,
+    "sqm": 131
+   },
+   "photos": [
+    {
+     "f": "u2_1.jpg",
+     "w": 1200,
+     "h": 800
+    }
+   ],
+   "pick": false,
+   "ll": [
+    13.7318,
+    100.5745
+   ],
+   "around": [
+    [
+     "transit",
+     "Phrom Phong BTS",
+     1110,
+     "walk"
+    ],
+    [
+     "supermarket",
+     "UFM Fuji",
+     1207,
+     "road"
+    ],
+    [
+     "school",
+     "Wells International School",
+     950,
+     "road"
+    ],
+    [
+     "hospital",
+     "Samitivej Sukhumvit Hospital",
+     1649,
+     "road"
+    ],
+    [
+     "park",
+     "Benchasiri Park",
+     793,
+     "line"
+    ],
+    [
+     "mall",
+     "Emporium Bangkok",
+     1492,
+     "road"
+    ],
+    [
+     "expressway",
+     "At Narong",
+     3947,
+     "road"
+    ]
+   ]
+  },
+  {
+   "name": "Royal Residence Park",
+   "area": "Wireless Road",
+   "price": "180K",
+   "unit": "/ month",
+   "spec": {
+    "beds": 3,
+    "sqm": 220
+   },
+   "photos": [
+    {
+     "f": "u3_1.jpg",
+     "w": 900,
+     "h": 1200
+    }
+   ],
+   "pick": true,
+   "ll": [
+    13.73438,
+    100.546498
+   ],
+   "around": [
+    [
+     "transit",
+     "Lumphini MRT",
+     1178,
+     "walk"
+    ],
+    [
+     "supermarket",
+     "Villa Market",
+     1974,
+     "road"
+    ],
+    [
+     "school",
+     "NIST International School",
+     3967,
+     "road"
+    ],
+    [
+     "hospital",
+     "BNH Hospital",
+     2359,
+     "road"
+    ],
+    [
+     "park",
+     "Lumphini Park",
+     680,
+     "line"
+    ],
+    [
+     "mall",
+     "Central Embassy",
+     1219,
+     "road"
+    ],
+    [
+     "expressway",
+     "Rama IV",
+     1955,
+     "road"
+    ]
+   ]
+  },
+  {
+   "name": "Burasingha",
+   "area": "Krungthep Kreetha",
+   "price": "200K",
+   "unit": "/ month",
+   "facts": "4 bed house, 300 sqm",
+   "photos": [
+    {
+     "f": "u4_1.jpg",
+     "w": 900,
+     "h": 1200
+    }
+   ],
+   "pick": false,
+   "ll": [
+    13.747,
+    100.656
+   ],
+   "around": [
+    [
+     "transit",
+     "Hua Mak Airport Rail Link",
+     2811,
+     "walk"
+    ],
+    [
+     "school",
+     "Brighton College Bangkok",
+     3282,
+     "road"
+    ],
+    [
+     "hospital",
+     "Samitivej Srinakarin Hospital",
+     3390,
+     "road"
+    ],
+    [
+     "park",
+     "Seri Thai Park",
+     4670,
+     "line"
+    ],
+    [
+     "mall",
+     "Market Place Krungthep Kreetha",
+     2551,
+     "road"
+    ],
+    [
+     "expressway",
+     "Srinagarindra",
+     6480,
+     "road"
+    ]
+   ]
+  },
+  {
+   "name": "VIVE",
+   "area": "Krungthep Kreetha",
+   "price": "280K",
+   "unit": "/ month",
+   "facts": "4 bed house, 421 sqm",
+   "photos": [
+    {
+     "f": "u5_1.jpg",
+     "w": 1200,
+     "h": 800
+    }
+   ],
+   "pick": false,
+   "ll": [
+    13.74,
+    100.6677
+   ],
+   "around": [
+    [
+     "transit",
+     "Hua Mak Airport Rail Link",
+     5225,
+     "walk"
+    ],
+    [
+     "supermarket",
+     "Tops",
+     3812,
+     "road"
+    ],
+    [
+     "school",
+     "Brighton College Bangkok",
+     4393,
+     "road"
+    ],
+    [
+     "hospital",
+     "Samitivej Srinakarin Hospital",
+     5749,
+     "road"
+    ],
+    [
+     "park",
+     "Seri Thai Park",
+     5163,
+     "line"
+    ],
+    [
+     "mall",
+     "Market Place Krungthep Kreetha",
+     3663,
+     "road"
+    ],
+    [
+     "expressway",
+     "Srinagarindra",
+     8840,
+     "road"
+    ]
+   ]
+  }
+ ],
+ "wa": "66949937880",
+ "line": "https://line.me/R/ti/p/@194ecehr",
+ "slots": [
+  "2026-12-28T10:30",
+  "2026-12-28T14:00",
+  "2026-12-29T10:30",
+  "2026-12-30T15:00"
+ ],
+ "brief": [
+  [
+   "budget",
+   "100K plus a month"
+  ],
+  [
+   "area",
+   "Sukhumvit and east"
+  ]
+ ],
+ "client_type": "expat_working",
+ "video_option": false,
+ "map": true,
+ "anchors": [
+  {
+   "name": "Your office",
+   "ll": [
+    13.7203,
+    100.5302
+   ]
+  }
+ ]
+}
