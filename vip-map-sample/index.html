@@ -23,8 +23,10 @@ a{color:inherit}
 .pin:after{content:"";position:absolute;left:50%;bottom:-5px;margin-left:-5px;border:5px solid transparent;border-bottom:0;border-top-color:#1d1d1b}
 .pin.l{transform:translate(-92%,-100%)}.pin.l:after{left:auto;right:6px}
 .pin.r{transform:translate(-8%,-100%)}.pin.r:after{left:6px;margin-left:0}
+.pin.b{transform:translate(-50%,10px)}.pin.b:after{bottom:auto;top:-5px;border:5px solid transparent;border-top:0;border-bottom-color:inherit;border-bottom-color:#1d1d1b}
 .pin.on{background:#a3ae9a;color:#1d1d1b}.pin.on:after{border-top-color:#a3ae9a}
 .place{position:relative;display:inline-block;font:500 11px/1.2 IN,sans-serif;color:#1d1d1b;white-space:nowrap;transform:translate(8px,-50%)}
+.place.pl{transform:translate(calc(-100% - 8px),-50%)}.place.pl:before{left:auto;right:-10px}
 .place:before{content:"";position:absolute;left:-10px;top:50%;margin-top:-3px;width:6px;height:6px;background:#1d1d1b}
 .leaflet-container{font-family:IN,sans-serif;background:#ece9e4}
 .leaflet-control-attribution{font-size:9px!important}
@@ -71,8 +73,9 @@ a{color:inherit}
 .vC h1{font-family:'Noto Serif Display',serif;font-weight:400;font-size:38px;line-height:1.02;letter-spacing:-.01em;max-width:11ch}
 .vC .title p{font-size:14px;color:#c9c6bf;margin-top:12px;max-width:32ch;line-height:1.5}
 .vC .pin{background:#f1efe9;color:#14161a}.vC .pin:after{border-top-color:#f1efe9}
-.vC .pin.on{background:#a3ae9a}.vC .pin.on:after{border-top-color:#a3ae9a}
-.vC .place{color:#f1efe9}.vC .place:before{background:#f1efe9}
+.vC .pin.b:after{border-bottom-color:#f1efe9}.vC .pin.on{background:#a3ae9a}.vC .pin.on:after{border-top-color:#a3ae9a}
+.vC .place{color:#f1efe9}.vC .place.pl{transform:translate(calc(-100% - 8px),-50%)}.place.pl:before{left:auto;right:-10px}
+.place:before{background:#f1efe9}
 .vC .leaflet-container{background:#14161a}
 .vC .home{margin:0 22px 44px}
 .vC .home img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block}
@@ -88,15 +91,15 @@ a{color:inherit}
 <script>
 const CLIENT='Daniel';
 const HOMES=[
- {n:'DS Tower 1 Sukhumvit 39',a:'Phrom Phong',p:'120K',s:'3 bed, 250 sqm',img:'u1.jpg',side:'l',ll:[13.7365,100.5718],km:[7.5,3.7,3.9]},
- {n:'Ashton Residence 41',a:'Phrom Phong',p:'125K',s:'3 bed, 131 sqm',img:'u2.jpg',side:'r',ll:[13.7318,100.5745],km:[8.0,4.1,4.4]},
- {n:'Royal Residence Park',a:'Wireless Road',p:'180K',s:'3 bed, 220 sqm',img:'u3.jpg',ll:[13.7344,100.5465],km:[2.9,4.0,4.0]},
+ {n:'DS Tower 1 Sukhumvit 39',a:'Phrom Phong',p:'120K',s:'3 bed, 250 sqm',img:'u1.jpg',side:'r',ll:[13.7365,100.5718],km:[7.5,3.7,3.9]},
+ {n:'Ashton Residence 41',a:'Phrom Phong',p:'125K',s:'3 bed, 131 sqm',img:'u2.jpg',side:'b',ll:[13.7318,100.5745],km:[8.0,4.1,4.4]},
+ {n:'Royal Residence Park',a:'Wireless Road',p:'180K',s:'3 bed, 220 sqm',img:'u3.jpg',side:'l',ll:[13.7344,100.5465],km:[2.9,4.0,4.0]},
  {n:'Burasingha',a:'Krungthep Kreetha',p:'200K',s:'4 bed house, 300 sqm',img:'u4.jpg',side:'l',ll:[13.7470,100.6560],km:[20.6,15.2,16.1]},
  {n:'VIVE',a:'Krungthep Kreetha',p:'280K',s:'4 bed house, 421 sqm',img:'u5.jpg',side:'r',ll:[13.7400,100.6677],km:[23.0,17.6,18.5]}];
 const PLACES=[
  {n:'Your office',ll:[13.7203,100.5302]},
- {n:'NIST',ll:[13.7471,100.5601]},
- {n:'Bumrungrad',ll:[13.7464,100.5524]}];
+ {n:'NIST',ll:[13.7471,100.5601],l:1},
+ {n:'Bumrungrad',ll:[13.7464,100.5524],l:1}];
 const KM=['to your office','to NIST','to Bumrungrad'];
 const WA='https://wa.me/66949937880?text='+encodeURIComponent('Hi Jason, about my homes');
 const v=(new URLSearchParams(location.search).get('v')||'a').toLowerCase();
@@ -127,7 +130,7 @@ const tiles='https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/'+(v===
 const map=L.map('map',{zoomControl:false,attributionControl:true,scrollWheelZoom:false});
 L.tileLayer(tiles,{attribution:'Esri, HERE, Garmin, © OpenStreetMap',maxZoom:16}).addTo(map);
 const marks=HOMES.map((h,i)=>L.marker(h.ll,{icon:L.divIcon({className:'',html:`<div class="pin ${h.side||''}" data-i="${i}">${h.p}</div>`,iconSize:null})}).addTo(map));
-PLACES.forEach(p=>L.marker(p.ll,{interactive:false,icon:L.divIcon({className:'',html:`<div class="place">${p.n}</div>`,iconSize:null})}).addTo(map));
+PLACES.forEach(p=>L.marker(p.ll,{interactive:false,icon:L.divIcon({className:'',html:`<div class="place${p.l?' pl':''}">${p.n}</div>`,iconSize:null})}).addTo(map));
 const all=L.latLngBounds([...HOMES.map(h=>h.ll),...PLACES.map(p=>p.ll)]);
 const pad=v==='a'?{paddingTopLeft:[24,120],paddingBottomRight:[24,330]}:v==='c'?{paddingTopLeft:[24,70],paddingBottomRight:[24,230]}:{padding:[24,24]};
 map.fitBounds(all,pad);
