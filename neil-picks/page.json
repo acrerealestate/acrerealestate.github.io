@@ -1,0 +1,198 @@
+{
+ "name": "Neil",
+ "lang": "en",
+ "units": [
+  {
+   "name": "Park Origin Thonglor",
+   "area": "Thonglor",
+   "price": "69K",
+   "unit": "/ month",
+   "photos": [
+    {
+     "f": "u1_1.jpg",
+     "w": 1600,
+     "h": 1066
+    },
+    {
+     "f": "u1_2.jpg",
+     "w": 1400,
+     "h": 933
+    },
+    {
+     "f": "u1_3.jpg",
+     "w": 1400,
+     "h": 933
+    },
+    {
+     "f": "u1_4.jpg",
+     "w": 1400,
+     "h": 933
+    },
+    {
+     "f": "u1_5.jpg",
+     "w": 1400,
+     "h": 933
+    }
+   ],
+   "pick": true
+  },
+  {
+   "name": "Art @ Thonglor 25",
+   "area": "Thonglor",
+   "price": "60K",
+   "unit": "/ month",
+   "photos": [
+    {
+     "f": "u2_1.jpg",
+     "w": 1600,
+     "h": 900
+    },
+    {
+     "f": "u2_2.jpg",
+     "w": 1600,
+     "h": 900
+    },
+    {
+     "f": "u2_3.jpg",
+     "w": 1600,
+     "h": 900
+    },
+    {
+     "f": "u2_4.jpg",
+     "w": 1600,
+     "h": 900
+    },
+    {
+     "f": "u2_5.jpg",
+     "w": 1600,
+     "h": 900
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "Ivy Ampio",
+   "area": "Rama 9",
+   "price": "65K",
+   "unit": "/ month",
+   "photos": [
+    {
+     "f": "u3_1.jpg",
+     "w": 1280,
+     "h": 721
+    },
+    {
+     "f": "u3_2.jpg",
+     "w": 1280,
+     "h": 691
+    },
+    {
+     "f": "u3_3.jpg",
+     "w": 1280,
+     "h": 721
+    },
+    {
+     "f": "u3_4.jpg",
+     "w": 1280,
+     "h": 721
+    },
+    {
+     "f": "u3_5.jpg",
+     "w": 721,
+     "h": 1280
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "The Bangkok Sathorn",
+   "area": "Sathorn",
+   "price": "60K",
+   "unit": "/ month",
+   "photos": [
+    {
+     "f": "u4_1.jpg",
+     "w": 1600,
+     "h": 1066
+    },
+    {
+     "f": "u4_2.jpg",
+     "w": 1600,
+     "h": 1066
+    },
+    {
+     "f": "u4_3.jpg",
+     "w": 1600,
+     "h": 1066
+    },
+    {
+     "f": "u4_4.jpg",
+     "w": 1066,
+     "h": 1600
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "The Estelle Phrom Phong",
+   "area": "Phrom Phong",
+   "price": "75K",
+   "unit": "/ month",
+   "photos": [
+    {
+     "f": "u5_1.jpg",
+     "w": 1477,
+     "h": 1108
+    },
+    {
+     "f": "u5_2.jpg",
+     "w": 1477,
+     "h": 1108
+    },
+    {
+     "f": "u5_3.jpg",
+     "w": 1477,
+     "h": 1108
+    },
+    {
+     "f": "u5_4.jpg",
+     "w": 1477,
+     "h": 1108
+    }
+   ],
+   "pick": false
+  }
+ ],
+ "wa": "66949937880",
+ "line": "https://line.me/R/ti/p/@194ecehr",
+ "slots": [
+  {
+   "t": "2026-12-23T18:30",
+   "single": true
+  },
+  {
+   "t": "2026-12-24T10:30",
+   "single": false
+  },
+  {
+   "t": "2026-12-26T10:30",
+   "single": false
+  },
+  {
+   "t": "2026-12-26T14:30",
+   "single": false
+  }
+ ],
+ "brief": [
+  [
+   "budget",
+   "60K to 120K a month"
+  ],
+  [
+   "area",
+   "Thonglor, Sathorn, Phrom Phong and Rama 9"
+  ]
+ ],
+ "client_type": "expat_working",
+ "video_option": false
+}
