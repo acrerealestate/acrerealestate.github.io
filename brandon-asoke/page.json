@@ -1,0 +1,71 @@
+{
+ "name": "Brandon",
+ "lang": "en",
+ "units": [
+  {
+   "name": "Asoke Place",
+   "area": "Asoke",
+   "price": "50K",
+   "unit": "/ month",
+   "spec": {
+    "beds": 2,
+    "sqm": 83
+   },
+   "photos": [
+    {
+     "f": "u1_1.jpg",
+     "w": 1477,
+     "h": 1108
+    },
+    {
+     "f": "u1_2.jpg",
+     "w": 1477,
+     "h": 1108
+    },
+    {
+     "f": "u1_3.jpg",
+     "w": 1477,
+     "h": 1108
+    },
+    {
+     "f": "u1_4.jpg",
+     "w": 1477,
+     "h": 1108
+    }
+   ],
+   "pick": true
+  }
+ ],
+ "wa": "66949937880",
+ "line": "https://line.me/R/ti/p/@194ecehr",
+ "slots": [
+  {
+   "t": "2026-12-23T18:30",
+   "single": true
+  },
+  {
+   "t": "2026-12-24T10:30",
+   "single": false
+  },
+  {
+   "t": "2026-12-26T10:30",
+   "single": false
+  },
+  {
+   "t": "2026-12-26T14:30",
+   "single": false
+  }
+ ],
+ "brief": [
+  [
+   "budget",
+   "2 bed from 50K a month"
+  ],
+  [
+   "area",
+   "Asoke or Rama 9"
+  ]
+ ],
+ "client_type": "expat_working",
+ "video_option": false
+}
