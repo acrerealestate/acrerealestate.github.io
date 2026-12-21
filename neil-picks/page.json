@@ -3,132 +3,100 @@
  "lang": "en",
  "units": [
   {
-   "name": "Park Origin Thonglor",
+   "name": "Noble Form Thonglor",
    "area": "Thonglor",
    "price": "69K",
    "unit": "/ month",
+   "spec": {
+    "beds": 2,
+    "sqm": 64
+   },
    "photos": [
     {
      "f": "u1_1.jpg",
-     "w": 1600,
-     "h": 1066
+     "w": 1280,
+     "h": 960
     },
     {
      "f": "u1_2.jpg",
-     "w": 1400,
-     "h": 933
+     "w": 1280,
+     "h": 960
     },
     {
      "f": "u1_3.jpg",
-     "w": 1400,
-     "h": 933
+     "w": 960,
+     "h": 1280
     },
     {
      "f": "u1_4.jpg",
-     "w": 1400,
-     "h": 933
-    },
-    {
-     "f": "u1_5.jpg",
-     "w": 1400,
-     "h": 933
+     "w": 960,
+     "h": 1280
     }
    ],
    "pick": true
   },
   {
-   "name": "Art @ Thonglor 25",
-   "area": "Thonglor",
-   "price": "60K",
+   "name": "28 Chidlom",
+   "area": "Chidlom",
+   "price": "80K",
    "unit": "/ month",
+   "spec": {
+    "beds": 2,
+    "sqm": 74
+   },
    "photos": [
     {
      "f": "u2_1.jpg",
-     "w": 1600,
-     "h": 900
+     "w": 1108,
+     "h": 1477
     },
     {
      "f": "u2_2.jpg",
-     "w": 1600,
-     "h": 900
+     "w": 1108,
+     "h": 1477
     },
     {
      "f": "u2_3.jpg",
-     "w": 1600,
-     "h": 900
-    },
-    {
-     "f": "u2_4.jpg",
-     "w": 1600,
-     "h": 900
-    },
-    {
-     "f": "u2_5.jpg",
-     "w": 1600,
-     "h": 900
+     "w": 1108,
+     "h": 1477
     }
    ],
    "pick": false
   },
   {
-   "name": "Ivy Ampio",
-   "area": "Rama 9",
-   "price": "65K",
+   "name": "Hyde Heritage Thonglor",
+   "area": "Thonglor",
+   "price": "68K",
    "unit": "/ month",
+   "spec": {
+    "beds": 1,
+    "sqm": 51
+   },
    "photos": [
     {
      "f": "u3_1.jpg",
-     "w": 1280,
-     "h": 721
+     "w": 1600,
+     "h": 1201
     },
     {
      "f": "u3_2.jpg",
-     "w": 1280,
-     "h": 691
+     "w": 1201,
+     "h": 1600
     },
     {
      "f": "u3_3.jpg",
-     "w": 1280,
-     "h": 721
+     "w": 1600,
+     "h": 1201
     },
     {
      "f": "u3_4.jpg",
-     "w": 1280,
-     "h": 721
+     "w": 1080,
+     "h": 810
     },
     {
      "f": "u3_5.jpg",
-     "w": 721,
-     "h": 1280
-    }
-   ],
-   "pick": false
-  },
-  {
-   "name": "The Bangkok Sathorn",
-   "area": "Sathorn",
-   "price": "60K",
-   "unit": "/ month",
-   "photos": [
-    {
-     "f": "u4_1.jpg",
-     "w": 1600,
-     "h": 1066
-    },
-    {
-     "f": "u4_2.jpg",
-     "w": 1600,
-     "h": 1066
-    },
-    {
-     "f": "u4_3.jpg",
-     "w": 1600,
-     "h": 1066
-    },
-    {
-     "f": "u4_4.jpg",
-     "w": 1066,
-     "h": 1600
+     "w": 1080,
+     "h": 1440
     }
    ],
    "pick": false
@@ -138,26 +106,68 @@
    "area": "Phrom Phong",
    "price": "75K",
    "unit": "/ month",
+   "spec": {
+    "beds": 1,
+    "sqm": 58
+   },
+   "photos": [
+    {
+     "f": "u4_1.jpg",
+     "w": 1477,
+     "h": 1108
+    },
+    {
+     "f": "u4_2.jpg",
+     "w": 1477,
+     "h": 1108
+    },
+    {
+     "f": "u4_3.jpg",
+     "w": 1477,
+     "h": 1108
+    },
+    {
+     "f": "u4_4.jpg",
+     "w": 1477,
+     "h": 1108
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "DS Tower 1",
+   "area": "Sukhumvit 39",
+   "price": "120K",
+   "unit": "/ month",
+   "spec": {
+    "beds": 3,
+    "sqm": 250
+   },
    "photos": [
     {
      "f": "u5_1.jpg",
-     "w": 1477,
-     "h": 1108
+     "w": 1533,
+     "h": 1069
     },
     {
      "f": "u5_2.jpg",
-     "w": 1477,
-     "h": 1108
+     "w": 1568,
+     "h": 1046
     },
     {
      "f": "u5_3.jpg",
-     "w": 1477,
-     "h": 1108
+     "w": 1561,
+     "h": 1050
     },
     {
      "f": "u5_4.jpg",
-     "w": 1477,
-     "h": 1108
+     "w": 1280,
+     "h": 711
+    },
+    {
+     "f": "u5_5.jpg",
+     "w": 1280,
+     "h": 831
     }
    ],
    "pick": false
@@ -190,7 +200,7 @@
   ],
   [
    "area",
-   "Thonglor, Sathorn, Phrom Phong and Rama 9"
+   "Thonglor, Chidlom, Phrom Phong and Sukhumvit 39"
   ]
  ],
  "client_type": "expat_working",
