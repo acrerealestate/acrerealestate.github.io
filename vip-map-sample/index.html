@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Your homes in Bangkok</title>
+<link rel="icon" href="/assets/favicon-32.png">
+<link rel="stylesheet" href="leaflet.css">
+<style>
+@font-face{font-family:'Noto Serif Display';src:url(serif.woff2) format('woff2');font-weight:400}
+@font-face{font-family:IN;src:url(/fonts/Inter.woff2) format('woff2');font-weight:100 900}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{font-family:IN,system-ui,sans-serif;color:#1d1d1b;background:#fff;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.brand{display:flex;align-items:center;gap:10px;font-weight:600;font-size:10.5px;letter-spacing:.32em;text-decoration:none}
+.brand img{height:22px}
+
+/* shared map bits */
+.leaflet-div-icon,.leaflet-marker-icon{background:none;border:0}
+.pin{display:inline-block;background:#1d1d1b;color:#fff;font:600 12px/1 IN,sans-serif;padding:6px 8px;white-space:nowrap;transform:translate(-50%,-100%);position:relative;cursor:pointer}
+.pin:after{content:"";position:absolute;left:50%;bottom:-5px;margin-left:-5px;border:5px solid transparent;border-bottom:0;border-top-color:#1d1d1b}
+.pin.on{background:#a3ae9a;color:#1d1d1b}.pin.on:after{border-top-color:#a3ae9a}
+.place{position:relative;display:inline-block;font:500 11px/1.2 IN,sans-serif;color:#1d1d1b;white-space:nowrap;transform:translate(8px,-50%)}
+.place:before{content:"";position:absolute;left:-10px;top:50%;margin-top:-3px;width:6px;height:6px;background:#1d1d1b}
+.leaflet-container{font-family:IN,sans-serif;background:#ece9e4}
+.leaflet-control-attribution{font-size:9px!important}
+
+/* ---------- A: map first ---------- */
+.vA header{position:fixed;top:0;left:0;right:0;z-index:500;padding:18px 20px calc(18px);display:flex;justify-content:space-between;align-items:center;background:linear-gradient(#fff 60%,rgba(255,255,255,0))}
+.vA #map{position:fixed;inset:0}
+.vA .intro{position:fixed;top:64px;left:20px;right:20px;z-index:500;pointer-events:none}
+.vA .intro h1{font-weight:700;font-size:26px;letter-spacing:-.02em;line-height:1.08;max-width:17ch}
+.vA .sheet{position:fixed;left:0;right:0;bottom:0;z-index:500;padding:0 0 calc(14px + env(safe-area-inset-bottom));background:#fff}
+.vA .strip{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:14px 20px 4px;scrollbar-width:none}
+.vA .strip::-webkit-scrollbar{display:none}
+.vA .card{flex:0 0 78%;scroll-snap-align:start;cursor:pointer}
+.vA .card img{width:100%;aspect-ratio:3/2;object-fit:cover;display:block}
+.vA .card h2{font-size:16px;font-weight:700;letter-spacing:-.01em;margin-top:10px}
+.vA .card .sp{font-size:13px;color:#55534e;margin-top:2px}
+.vA .card .km{font-size:13px;margin-top:8px;line-height:1.5}
+.vA .cta{display:block;margin:12px 20px 0;background:#1d1d1b;color:#fff;text-align:center;padding:15px;font-weight:600;font-size:15px;text-decoration:none}
+
+/* ---------- B: editorial ---------- */
+.vB{background:#f4f2ee}
+.vB header{padding:22px 24px;display:flex;justify-content:space-between}
+.vB .hero{margin:8px 24px 0}
+.vB .hero img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block}
+.vB .loc{font-size:12px;color:#55534e;margin:10px 0 0}
+.vB h1{font-weight:700;font-size:34px;letter-spacing:-.03em;line-height:1.02;margin:34px 24px 0;max-width:12ch}
+.vB .lede{font-size:16px;line-height:1.5;margin:14px 24px 0;max-width:34ch;color:#3a3935}
+.vB #map{height:56vh;margin:34px 24px 0}
+.vB ol{list-style:none;margin:28px 24px 0}
+.vB li{padding:18px 0;border-top:1px solid #d8d4cc;display:grid;grid-template-columns:96px 1fr;gap:14px;cursor:pointer}
+.vB li img{width:96px;height:120px;object-fit:cover}
+.vB li h2{font-size:18px;font-weight:700;letter-spacing:-.015em}
+.vB li .sp{font-size:14px;color:#55534e;margin-top:3px}
+.vB li .km{font-size:13px;margin-top:10px;line-height:1.55}
+.vB .cta{display:block;margin:20px 24px 40px;background:#1d1d1b;color:#fff;text-align:center;padding:16px;font-weight:600;text-decoration:none}
+
+/* ---------- C: dusk ---------- */
+.vC{background:#14161a;color:#f1efe9}
+.vC header{position:absolute;top:0;left:0;right:0;z-index:600;padding:20px 22px;color:#fff}
+.vC .top{position:relative;height:88vh}
+.vC #map{position:absolute;inset:0}
+.vC .top:after{content:"";position:absolute;left:0;right:0;bottom:0;height:46%;background:linear-gradient(rgba(20,22,26,0),#14161a 92%);z-index:450;pointer-events:none}
+.vC .title{position:absolute;left:22px;right:22px;bottom:26px;z-index:500}
+.vC h1{font-family:'Noto Serif Display',serif;font-weight:400;font-size:38px;line-height:1.02;letter-spacing:-.01em;max-width:11ch}
+.vC .title p{font-size:14px;color:#c9c6bf;margin-top:12px;max-width:32ch;line-height:1.5}
+.vC .pin{background:#f1efe9;color:#14161a}.vC .pin:after{border-top-color:#f1efe9}
+.vC .pin.on{background:#a3ae9a}.vC .pin.on:after{border-top-color:#a3ae9a}
+.vC .place{color:#f1efe9}.vC .place:before{background:#f1efe9}
+.vC .leaflet-container{background:#14161a}
+.vC .home{margin:0 22px 44px}
+.vC .home img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block}
+.vC .home h2{font-family:'Noto Serif Display',serif;font-weight:400;font-size:26px;margin-top:16px}
+.vC .home .sp{font-size:14px;color:#c9c6bf;margin-top:4px}
+.vC .home .km{font-size:13px;margin-top:12px;line-height:1.6;color:#e6e3dc}
+.vC .cta{display:block;margin:0 22px 48px;border:1px solid #f1efe9;color:#f1efe9;text-align:center;padding:16px;font-weight:600;text-decoration:none}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script src="leaflet.js"></script>
+<script>
+const CLIENT='Daniel';
+const HOMES=[
+ {n:'DS Tower 1 Sukhumvit 39',a:'Phrom Phong',p:'120K',s:'3 bed, 250 sqm',img:'u1.jpg',ll:[13.7365,100.5718],km:[7.5,3.7,3.9]},
+ {n:'Ashton Residence 41',a:'Phrom Phong',p:'125K',s:'3 bed, 131 sqm',img:'u2.jpg',ll:[13.7318,100.5745],km:[8.0,4.1,4.4]},
+ {n:'Royal Residence Park',a:'Wireless Road',p:'180K',s:'3 bed, 220 sqm',img:'u3.jpg',ll:[13.7344,100.5465],km:[2.9,4.0,4.0]},
+ {n:'Burasingha',a:'Krungthep Kreetha',p:'200K',s:'4 bed house, 300 sqm',img:'u4.jpg',ll:[13.7470,100.6560],km:[20.6,15.2,16.1]},
+ {n:'VIVE',a:'Krungthep Kreetha',p:'280K',s:'4 bed house, 421 sqm',img:'u5.jpg',ll:[13.7400,100.6677],km:[23.0,17.6,18.5]}];
+const PLACES=[
+ {n:'Your office',ll:[13.7203,100.5302]},
+ {n:'NIST',ll:[13.7471,100.5601]},
+ {n:'Bumrungrad',ll:[13.7464,100.5524]}];
+const KM=['to your office','to NIST','to Bumrungrad'];
+const WA='https://wa.me/66949937880?text='+encodeURIComponent('Hi Jason, about my homes');
+const v=(new URLSearchParams(location.search).get('v')||'a').toLowerCase();
+document.body.className='v'+v.toUpperCase();
+const brand=`<a class="brand" href="/"><img src="/assets/${v==='c'?'mark-white':'mark-dark'}.png" alt="">ACRE REAL ESTATE</a>`;
+const km=h=>h.km.map((d,i)=>`${d} km ${KM[i]}`).join('<br>');
+const app=document.getElementById('app');
+if(v==='a'){
+ app.innerHTML=`<header>${brand}</header><div id="map"></div>
+ <div class="intro"><h1>${CLIENT}, your 5 homes and the places you go</h1></div>
+ <div class="sheet"><div class="strip">${HOMES.map((h,i)=>`<div class="card" data-i="${i}"><img src="${h.img}" alt=""><h2>${h.n}</h2><div class="sp">${h.p} a month, ${h.s}</div><div class="km">${km(h)}</div></div>`).join('')}</div>
+ <a class="cta" href="${WA}">Pick two to see this week</a></div>`;
+}else if(v==='b'){
+ app.innerHTML=`<header>${brand}</header>
+ <div class="hero"><img src="${HOMES[0].img}" alt=""><p class="loc">${HOMES[0].n}, ${HOMES[0].a}</p></div>
+ <h1>${CLIENT}, here is where each home sits</h1>
+ <p class="lede">I put your office, the school and the hospital on the map, so you can see the distance from every home before we go.</p>
+ <div id="map"></div>
+ <ol>${HOMES.map((h,i)=>`<li data-i="${i}"><img src="${h.img}" alt=""><div><h2>${h.n}</h2><div class="sp">${h.p} a month, ${h.s}</div><div class="km">${km(h)}</div></div></li>`).join('')}</ol>
+ <a class="cta" href="${WA}">Pick two to see this week</a>`;
+}else{
+ app.innerHTML=`<header>${brand}</header><div class="top"><div id="map"></div>
+ <div class="title"><h1>${CLIENT}, your homes in Bangkok</h1><p>Five homes I picked for you, with your office, school and hospital on the same map.</p></div></div>
+ ${HOMES.map((h,i)=>`<div class="home" data-i="${i}"><img src="${h.img}" alt=""><h2>${h.n}</h2><div class="sp">${h.p} a month, ${h.s}</div><div class="km">${km(h)}</div></div>`).join('')}
+ <a class="cta" href="${WA}">Pick two to see this week</a>`;
+}
+const tiles=v==='c'?'https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png':'https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png';
+const map=L.map('map',{zoomControl:false,attributionControl:true,scrollWheelZoom:false});
+L.tileLayer(tiles,{attribution:'© OpenStreetMap © CARTO',maxZoom:18}).addTo(map);
+const marks=HOMES.map((h,i)=>L.marker(h.ll,{icon:L.divIcon({className:'',html:`<div class="pin" data-i="${i}">${h.p}</div>`,iconSize:null})}).addTo(map));
+PLACES.forEach(p=>L.marker(p.ll,{interactive:false,icon:L.divIcon({className:'',html:`<div class="place">${p.n}</div>`,iconSize:null})}).addTo(map));
+const all=L.latLngBounds([...HOMES.map(h=>h.ll),...PLACES.map(p=>p.ll)]);
+const pad=v==='a'?{paddingTopLeft:[24,120],paddingBottomRight:[24,330]}:v==='c'?{paddingTopLeft:[24,70],paddingBottomRight:[24,230]}:{padding:[24,24]};
+map.fitBounds(all,pad);
+function focus(i){document.querySelectorAll('.pin').forEach(p=>p.classList.toggle('on',+p.dataset.i===i));
+ const c=document.querySelector(`[data-i="${i}"]:not(.pin)`);if(c&&v==='a')c.scrollIntoView({behavior:'smooth',inline:'start',block:'nearest'});}
+document.addEventListener('click',e=>{const t=e.target.closest('[data-i]');if(!t)return;const i=+t.dataset.i;focus(i);if(!t.classList.contains('pin'))map.flyTo(HOMES[i].ll,14,{duration:.6});});
+</script>
+</body>
+</html>
