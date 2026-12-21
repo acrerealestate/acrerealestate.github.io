@@ -21,6 +21,8 @@ a{color:inherit}
 .leaflet-div-icon,.leaflet-marker-icon{background:none;border:0}
 .pin{display:inline-block;background:#1d1d1b;color:#fff;font:600 12px/1 IN,sans-serif;padding:6px 8px;white-space:nowrap;transform:translate(-50%,-100%);position:relative;cursor:pointer}
 .pin:after{content:"";position:absolute;left:50%;bottom:-5px;margin-left:-5px;border:5px solid transparent;border-bottom:0;border-top-color:#1d1d1b}
+.pin.l{transform:translate(-92%,-100%)}.pin.l:after{left:auto;right:6px}
+.pin.r{transform:translate(-8%,-100%)}.pin.r:after{left:6px;margin-left:0}
 .pin.on{background:#a3ae9a;color:#1d1d1b}.pin.on:after{border-top-color:#a3ae9a}
 .place{position:relative;display:inline-block;font:500 11px/1.2 IN,sans-serif;color:#1d1d1b;white-space:nowrap;transform:translate(8px,-50%)}
 .place:before{content:"";position:absolute;left:-10px;top:50%;margin-top:-3px;width:6px;height:6px;background:#1d1d1b}
@@ -33,7 +35,7 @@ a{color:inherit}
 .vA .intro{position:fixed;top:64px;left:20px;right:20px;z-index:500;pointer-events:none}
 .vA .intro h1{font-weight:700;font-size:26px;letter-spacing:-.02em;line-height:1.08;max-width:17ch}
 .vA .sheet{position:fixed;left:0;right:0;bottom:0;z-index:500;padding:0 0 calc(14px + env(safe-area-inset-bottom));background:#fff}
-.vA .strip{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:14px 20px 4px;scrollbar-width:none}
+.vA .strip{scroll-padding-left:20px;display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:14px 20px 4px;scrollbar-width:none}
 .vA .strip::-webkit-scrollbar{display:none}
 .vA .card{flex:0 0 78%;scroll-snap-align:start;cursor:pointer}
 .vA .card img{width:100%;aspect-ratio:3/2;object-fit:cover;display:block}
@@ -86,11 +88,11 @@ a{color:inherit}
 <script>
 const CLIENT='Daniel';
 const HOMES=[
- {n:'DS Tower 1 Sukhumvit 39',a:'Phrom Phong',p:'120K',s:'3 bed, 250 sqm',img:'u1.jpg',ll:[13.7365,100.5718],km:[7.5,3.7,3.9]},
- {n:'Ashton Residence 41',a:'Phrom Phong',p:'125K',s:'3 bed, 131 sqm',img:'u2.jpg',ll:[13.7318,100.5745],km:[8.0,4.1,4.4]},
+ {n:'DS Tower 1 Sukhumvit 39',a:'Phrom Phong',p:'120K',s:'3 bed, 250 sqm',img:'u1.jpg',side:'l',ll:[13.7365,100.5718],km:[7.5,3.7,3.9]},
+ {n:'Ashton Residence 41',a:'Phrom Phong',p:'125K',s:'3 bed, 131 sqm',img:'u2.jpg',side:'r',ll:[13.7318,100.5745],km:[8.0,4.1,4.4]},
  {n:'Royal Residence Park',a:'Wireless Road',p:'180K',s:'3 bed, 220 sqm',img:'u3.jpg',ll:[13.7344,100.5465],km:[2.9,4.0,4.0]},
- {n:'Burasingha',a:'Krungthep Kreetha',p:'200K',s:'4 bed house, 300 sqm',img:'u4.jpg',ll:[13.7470,100.6560],km:[20.6,15.2,16.1]},
- {n:'VIVE',a:'Krungthep Kreetha',p:'280K',s:'4 bed house, 421 sqm',img:'u5.jpg',ll:[13.7400,100.6677],km:[23.0,17.6,18.5]}];
+ {n:'Burasingha',a:'Krungthep Kreetha',p:'200K',s:'4 bed house, 300 sqm',img:'u4.jpg',side:'l',ll:[13.7470,100.6560],km:[20.6,15.2,16.1]},
+ {n:'VIVE',a:'Krungthep Kreetha',p:'280K',s:'4 bed house, 421 sqm',img:'u5.jpg',side:'r',ll:[13.7400,100.6677],km:[23.0,17.6,18.5]}];
 const PLACES=[
  {n:'Your office',ll:[13.7203,100.5302]},
  {n:'NIST',ll:[13.7471,100.5601]},
@@ -121,10 +123,10 @@ if(v==='a'){
  ${HOMES.map((h,i)=>`<div class="home" data-i="${i}"><img src="${h.img}" alt=""><h2>${h.n}</h2><div class="sp">${h.p} a month, ${h.s}</div><div class="km">${km(h)}</div></div>`).join('')}
  <a class="cta" href="${WA}">Pick two to see this week</a>`;
 }
-const tiles=v==='c'?'https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png':'https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png';
+const tiles='https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/'+(v==='c'?'World_Dark_Gray_Base':'World_Light_Gray_Base')+'/MapServer/tile/{z}/{y}/{x}';
 const map=L.map('map',{zoomControl:false,attributionControl:true,scrollWheelZoom:false});
-L.tileLayer(tiles,{attribution:'© OpenStreetMap © CARTO',maxZoom:18}).addTo(map);
-const marks=HOMES.map((h,i)=>L.marker(h.ll,{icon:L.divIcon({className:'',html:`<div class="pin" data-i="${i}">${h.p}</div>`,iconSize:null})}).addTo(map));
+L.tileLayer(tiles,{attribution:'Esri, HERE, Garmin, © OpenStreetMap',maxZoom:16}).addTo(map);
+const marks=HOMES.map((h,i)=>L.marker(h.ll,{icon:L.divIcon({className:'',html:`<div class="pin ${h.side||''}" data-i="${i}">${h.p}</div>`,iconSize:null})}).addTo(map));
 PLACES.forEach(p=>L.marker(p.ll,{interactive:false,icon:L.divIcon({className:'',html:`<div class="place">${p.n}</div>`,iconSize:null})}).addTo(map));
 const all=L.latLngBounds([...HOMES.map(h=>h.ll),...PLACES.map(p=>p.ll)]);
 const pad=v==='a'?{paddingTopLeft:[24,120],paddingBottomRight:[24,330]}:v==='c'?{paddingTopLeft:[24,70],paddingBottomRight:[24,230]}:{padding:[24,24]};
