@@ -1,0 +1,137 @@
+{
+ "name": "Mark",
+ "lang": "en",
+ "units": [
+  {
+   "name": "Rhythm Asoke",
+   "area": "Asoke",
+   "price": "27K",
+   "unit": "/ month",
+   "spec": {
+    "beds": 2,
+    "sqm": 45
+   },
+   "photos": [
+    {
+     "f": "u1_1.jpg",
+     "w": 1204,
+     "h": 1600
+    },
+    {
+     "f": "u1_2.jpg",
+     "w": 1206,
+     "h": 1577
+    },
+    {
+     "f": "u1_3.jpg",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "f": "u1_4.jpg",
+     "w": 1204,
+     "h": 1600
+    }
+   ],
+   "pick": true
+  },
+  {
+   "name": "Ashton Asoke",
+   "area": "Asoke",
+   "price": "36K",
+   "unit": "/ month",
+   "spec": {
+    "beds": 1,
+    "sqm": 36
+   },
+   "photos": [
+    {
+     "f": "u2_1.jpg",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "f": "u2_2.jpg",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "f": "u2_3.jpg",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "f": "u2_4.jpg",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "f": "u2_5.jpg",
+     "w": 1200,
+     "h": 1600
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "oka HAUS",
+   "area": "Sukhumvit 36",
+   "price": "22K",
+   "unit": "/ month",
+   "spec": {
+    "beds": 1,
+    "sqm": 35
+   },
+   "photos": [
+    {
+     "f": "u3_1.jpg",
+     "w": 1478,
+     "h": 1108
+    },
+    {
+     "f": "u3_2.jpg",
+     "w": 1108,
+     "h": 1478
+    },
+    {
+     "f": "u3_3.jpg",
+     "w": 1108,
+     "h": 1478
+    }
+   ],
+   "pick": false
+  }
+ ],
+ "wa": "66949937880",
+ "line": "https://line.me/R/ti/p/@194ecehr",
+ "slots": [
+  {
+   "t": "2026-12-23T18:30",
+   "single": true
+  },
+  {
+   "t": "2026-12-24T10:30",
+   "single": false
+  },
+  {
+   "t": "2026-12-26T10:30",
+   "single": false
+  },
+  {
+   "t": "2026-12-26T14:30",
+   "single": false
+  }
+ ],
+ "brief": [
+  [
+   "budget",
+   "Up to 35K a month"
+  ],
+  [
+   "area",
+   "Asoke to Phra Khanong, and Ari"
+  ]
+ ],
+ "client_type": "expat_working",
+ "video_option": false
+}
