@@ -53,7 +53,7 @@ h1{font:400 46px/1.0 IS,serif;letter-spacing:-.01em;max-width:11ch;white-space:p
 .pin:after{content:"";position:absolute;left:50%;bottom:-5px;margin-left:-5px;border:5px solid transparent;border-bottom:0;border-top-color:#2B2B2B}
 .pin.l{transform:translate(-92%,-100%)}.pin.l:after{left:auto;right:6px}.pin.r{transform:translate(-8%,-100%)}.pin.r:after{left:6px;margin-left:0}.pin.b{transform:translate(-50%,10px)}.pin.b:after{bottom:auto;top:-5px;border:5px solid transparent;border-top:0;border-bottom-color:#2B2B2B}
 .pin.on{background:#A3AE9A;color:#2B2B2B}.pin.on:after{border-top-color:#A3AE9A}.pin.b.on:after{border-top-color:transparent;border-bottom-color:#A3AE9A}
-.anc{position:relative;display:inline-block;font:600 11px/1.2 IN,system-ui,sans-serif;color:#2B2B2B;white-space:nowrap;transform:translate(9px,-50%)}.anc:before{content:"";position:absolute;left:-11px;top:50%;margin-top:-4px;width:8px;height:8px;border-radius:50%;background:#fff;border:2px solid #2B2B2B;box-sizing:border-box}
+.anc{position:relative;display:inline-block;font:600 11px/1.2 IN,system-ui,sans-serif;color:#2B2B2B;white-space:nowrap;transform:translate(9px,-50%)}.anc.l{transform:translate(calc(-100% - 9px),-50%)}.anc.l:before{left:auto;right:-11px}.anc:before{content:"";position:absolute;left:-11px;top:50%;margin-top:-4px;width:8px;height:8px;border-radius:50%;background:#fff;border:2px solid #2B2B2B;box-sizing:border-box}
 .near{margin-top:12px;font-size:13px;line-height:1.6;color:#4a4a4a}.near b{display:block;font-size:11.5px;font-weight:600;color:#8a857d;margin-bottom:2px}
 .u.flash .nm{color:#6f7d63;transition:color .3s}
 @media(min-width:760px){
@@ -171,12 +171,13 @@ let GI=0;function step(k){const w=$('lbs').clientWidth;$('lbs').scrollBy({left:k
 document.addEventListener('keydown',e=>{if(!$('lb').classList.contains('on'))return;if(e.key=='Escape')$('lb').classList.remove('on');if(e.key=='ArrowRight')step(1);if(e.key=='ArrowLeft')step(-1)});
 function mapInit(){if(!D.map||!window.L)return;const H=D.units.map((u,i)=>[u,i]).filter(x=>x[0].ll);if(H.length<2)return;$('mp').style.display='';$('mp-t').textContent=T.mp;
  const m=L.map('map',{zoomControl:false,scrollWheelZoom:false,tap:true});L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}',{attribution:'Esri, HERE, Garmin, &copy; OpenStreetMap',maxZoom:16}).addTo(m);
- const A=(D.anchors||[]).filter(a=>a.ll);A.forEach(a=>L.marker(a.ll,{interactive:false,icon:L.divIcon({className:'',html:`<div class="anc">${a.name}</div>`,iconSize:null})}).addTo(m));
+ const A=(D.anchors||[]).filter(a=>a.ll);const AM=A.map(a=>L.marker(a.ll,{interactive:false,icon:L.divIcon({className:'',html:`<div class="anc">${a.name}</div>`,iconSize:null})}).addTo(m));
  m.fitBounds(L.latLngBounds([...H.map(x=>x[0].ll),...A.map(a=>a.ll)]),{paddingTopLeft:[40,46],paddingBottomRight:[40,20],maxZoom:15});
  const bx=(p,sd)=>{const w=54,h=24;return sd=='b'?[p.x-w/2,p.y+10,p.x+w/2,p.y+10+h]:sd=='l'?[p.x-w+4,p.y-29,p.x+4,p.y-5]:sd=='r'?[p.x-4,p.y-29,p.x+w-4,p.y-5]:[p.x-w/2,p.y-29,p.x+w/2,p.y-5]},hit=(a,b)=>a[0]<b[2]+3&&b[0]<a[2]+3&&a[1]<b[3]+3&&b[1]<a[3]+3;
  const MK=H.map((x,k)=>L.marker(x[0].ll,{icon:L.divIcon({className:'',html:`<div class="pin" data-u="${x[1]}">${x[0].price}</div>`,iconSize:null})}).addTo(m).on('click',()=>go(x[1])));
- const place=()=>{const used=A.map(a=>{const p=m.latLngToContainerPoint(a.ll);return [p.x-6,p.y-9,p.x+12+7*a.name.length,p.y+9]});
-  H.forEach((x,k)=>{const p=m.latLngToContainerPoint(x[0].ll),el=MK[k].getElement()&&MK[k].getElement().firstChild;let s='';for(const sd of ['','b','r','l']){const b=bx(p,sd);if(!used.some(u=>hit(u,b))){s=sd;break}}used.push(bx(p,s));if(el)el.className='pin '+s+(el.classList.contains('on')?' on':'')})};
+ const ov=(a,b)=>Math.max(0,Math.min(a[2],b[2])+3-Math.max(a[0],b[0]))*Math.max(0,Math.min(a[3],b[3])+3-Math.max(a[1],b[1]));
+ const place=()=>{const used=[];H.forEach((x,k)=>{const p=m.latLngToContainerPoint(x[0].ll),el=MK[k].getElement()&&MK[k].getElement().firstChild;let best=null;for(const sd of ['','b','r','l']){const c=used.reduce((t,u)=>t+ov(u,bx(p,sd)),0);if(!best||c<best[1])best=[sd,c];if(!c)break}used.push(bx(p,best[0]));if(el)el.className='pin '+best[0]+(el.classList.contains('on')?' on':'')});
+  A.forEach((a,k)=>{const p=m.latLngToContainerPoint(a.ll),w=12+7*a.name.length,R=[p.x-6,p.y-9,p.x+w,p.y+9],Lb=[p.x-w,p.y-9,p.x+6,p.y+9],el=AM[k].getElement()&&AM[k].getElement().firstChild,l=used.reduce((t,u)=>t+ov(u,Lb),0)<used.reduce((t,u)=>t+ov(u,R),0);if(el)el.className='anc'+(l?' l':'')})};
  place();m.on('zoomend moveend',place);window.addEventListener('load',()=>{m.invalidateSize();m.fitBounds(L.latLngBounds([...H.map(x=>x[0].ll),...A.map(a=>a.ll)]),{paddingTopLeft:[40,46],paddingBottomRight:[40,20],maxZoom:15});place()})}
 function go(i){document.querySelectorAll('.pin').forEach(p=>p.classList.toggle('on',+p.dataset.u===i));const s=$('u'+i);if(!s)return;s.scrollIntoView({behavior:'smooth',block:'start'});s.classList.add('flash');setTimeout(()=>s.classList.remove('flash'),1600)}
 mapInit();
