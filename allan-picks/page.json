@@ -1,0 +1,185 @@
+{
+ "name": "Allan",
+ "lang": "en",
+ "units": [
+  {
+   "name": "Noble State 39",
+   "area": "Phrom Phong",
+   "price": "40K",
+   "unit": "/ month",
+   "spec": {
+    "beds": 1,
+    "sqm": 42
+   },
+   "photos": [
+    {
+     "f": "u1_1.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u1_2.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u1_3.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u1_4.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u1_5.jpg",
+     "w": 1600,
+     "h": 1200
+    }
+   ],
+   "pick": true
+  },
+  {
+   "name": "Culture Thonglor",
+   "area": "Thonglor",
+   "price": "31K",
+   "unit": "/ month",
+   "spec": {
+    "beds": 1,
+    "sqm": 33
+   },
+   "photos": [
+    {
+     "f": "u2_1.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u2_2.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u2_3.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u2_4.jpg",
+     "w": 1600,
+     "h": 1209
+    },
+    {
+     "f": "u2_5.jpg",
+     "w": 1171,
+     "h": 855
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "Noble Form Thonglor",
+   "area": "Thonglor",
+   "price": "35K",
+   "unit": "/ month",
+   "spec": {
+    "beds": 1,
+    "sqm": 32
+   },
+   "photos": [
+    {
+     "f": "u3_1.jpg",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "f": "u3_2.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u3_3.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u3_4.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u3_5.jpg",
+     "w": 1200,
+     "h": 1600
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "Wind Sukhumvit 23",
+   "area": "Asoke",
+   "price": "31.5K",
+   "unit": "/ month",
+   "spec": {
+    "beds": 1,
+    "sqm": 53
+   },
+   "photos": [
+    {
+     "f": "u4_2.jpg",
+     "w": 1600,
+     "h": 1600
+    },
+    {
+     "f": "u4_1.jpg",
+     "w": 1083,
+     "h": 1080
+    },
+    {
+     "f": "u4_3.jpg",
+     "w": 1600,
+     "h": 1600
+    },
+    {
+     "f": "u4_4.jpg",
+     "w": 1080,
+     "h": 1080
+    }
+   ],
+   "pick": false
+  }
+ ],
+ "wa": "66949937880",
+ "line": "https://line.me/R/ti/p/@194ecehr",
+ "slots": [
+  {
+   "t": "2026-12-23T18:30",
+   "single": true
+  },
+  {
+   "t": "2026-12-24T10:30",
+   "single": false
+  },
+  {
+   "t": "2026-12-26T10:30",
+   "single": false
+  },
+  {
+   "t": "2026-12-26T14:30",
+   "single": false
+  }
+ ],
+ "brief": [
+  [
+   "budget",
+   "35K to 50K a month"
+  ],
+  [
+   "area",
+   "Phrom Phong, Thonglor and Asoke"
+  ]
+ ],
+ "client_type": "expat_working",
+ "video_option": false
+}
