@@ -87,9 +87,9 @@ body,.nav{max-width:1200px}.bar{display:none}body{padding-bottom:0}.toast{bottom
 const $=i=>document.getElementById(i);
 const T={
 en:{h1:(n,c)=>`${c} homes picked for you`,for:n=>n?`Prepared for ${n}`:'Prepared for you',intro:(c,d)=>`A penthouse I found for you, in the centre of Bangkok. Tap a photo to see every room.`,
- proof:'Over the last 2 years I have helped 72 foreigners settle into a new home in Bangkok.',pick:'My pick',of:(i,n)=>`${i} of ${n}`,ph:'All photos',nav:'Book a few together',book:'Book a viewing',top3:'See the ones you like in one trip',stM:'See a few in one trip',spM:'Tick the homes you like and pick a time. I line them up back to back.',none:'None feel right? I will send 5 more',noneMsg:()=>`Hi ${D.an}, none of these feel right yet. Could you send me 5 more?`,
+ proof:'Over the last 2 years I have helped 72 foreigners settle into a new home in Bangkok.',pick:'My pick',of:(i,n)=>`${i} of ${n}`,ph:'All photos',nav:'Book a viewing',book:'Book a viewing',top3:'Book a viewing',stM:'See a few in one trip',spM:'Tick the homes you like and pick a time. I line them up back to back.',none:'Not the right fit? I will send other options',noneMsg:()=>`Hi ${D.an}, none of these feel right yet. Could you send me 5 more?`,
  st1:'Book a viewing',sp1:n=>`Pick a time for ${n}. I confirm with the owner and send you the address.`,st3:'Your top 3, one afternoon',sp3:n=>`I line up ${n} back to back so you see them in one trip.`,
- oth:'None of these times work',foot:'I confirm every unit with the owner before you view it. If none of these feel right, message me and I will send 5 more at no cost.',
+ oth:'None of these times work',foot:'I confirm every unit with the owner before you view it. If it is not the right fit, message me and I will send other options.',
  b:{budget:'Budget',area:'Area'},bd:n=>`${n} bed`,stu:'Studio',ba:n=>`${n} bath`,sz:n=>`${n} sqm`,fl:n=>{const x=['th','st','nd','rd'],v=n%100;return n+(x[(v-20)%10]||x[v]||x[0])+' floor'},t:{'10':'10am','11':'11am','15':'3pm'},loc:'en-GB',copied:'Copied',sep:', ',
  msg:(n,d,t)=>`Hi ${D.an}, I would like to view ${n}${d?` on ${d} at ${t}`:''}.`,alt:n=>`Hi ${D.an}, I would like to view ${n}. Which other times do you have?`},
 zh:{h1:(n,c)=>`为你挑选的\n${c} 套房源`,for:n=>n?`为 ${n} 准备`:'为你准备',intro:(c,d)=>`我看过目前在租在售的房源，留下最符合你要求的 ${c} 套。点照片可以看更多。`,
@@ -107,7 +107,7 @@ th:{h1:(n,c)=>`${c} ห้อง\nที่ผมคัดมาให้คุ�
 }[D.lang||'en'];
 const spec=u=>{const s=u.spec||{},o=[];if(s.beds===0)o.push(T.stu);else if(s.beds)o.push(T.bd(s.beds));if(s.baths)o.push(T.ba(s.baths));if(s.sqm)o.push(T.sz(Math.round(s.sqm)));if(s.floor)o.push(T.fl(s.floor));return o.join(' · ')};
 const N=D.units.length,tl=x=>T.t[x]||x,bg=p=>`background-image:url('${p.f}')`;
-document.title=T.h1(D.name,N)+' | Acre Real Estate';
+document.title=(D.h1||T.h1(D.name,N))+' | Acre Real Estate';
 $('for').textContent=T.for(D.name);$('h1').textContent=D.h1||T.h1(D.name,N);$('intro').textContent=T.intro(N);
 if(D.units[0]&&D.units[0].photos[0])$('hero').style.backgroundImage=`url('${D.units[0].photos[0].f}')`;
 $('brief').innerHTML=(D.brief||[]).map(b=>`<div><small>${T.b[b[0]]||b[0]}</small>${b[1]}</div>`).join('');if(!(D.brief||[]).length)$('brief').style.display='none';
