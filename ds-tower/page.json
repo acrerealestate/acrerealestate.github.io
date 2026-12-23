@@ -1,0 +1,112 @@
+{
+ "name": "",
+ "lang": "en",
+ "units": [
+  {
+   "name": "DS Tower 1 Sukhumvit 39",
+   "area": "Phrom Phong",
+   "price": "120K",
+   "unit": "/ month",
+   "spec": {
+    "beds": 3,
+    "baths": 3,
+    "sqm": 250,
+    "floor": 19
+   },
+   "highlights": [
+    "Newly renovated",
+    "2 balconies",
+    "2 parking spots"
+   ],
+   "photos": [
+    {
+     "f": "u1_1.jpg",
+     "w": 1568,
+     "h": 1046
+    },
+    {
+     "f": "u1_2.jpg",
+     "w": 1533,
+     "h": 1069
+    },
+    {
+     "f": "u1_3.jpg",
+     "w": 1561,
+     "h": 1050
+    },
+    {
+     "f": "u1_4.jpg",
+     "w": 1280,
+     "h": 688
+    },
+    {
+     "f": "u1_5.jpg",
+     "w": 1280,
+     "h": 711
+    },
+    {
+     "f": "u1_6.jpg",
+     "w": 1280,
+     "h": 949
+    },
+    {
+     "f": "u1_7.jpg",
+     "w": 1280,
+     "h": 872
+    },
+    {
+     "f": "u1_8.jpg",
+     "w": 1280,
+     "h": 831
+    },
+    {
+     "f": "u1_9.jpg",
+     "w": 1280,
+     "h": 831
+    },
+    {
+     "f": "u1_10.jpg",
+     "w": 1091,
+     "h": 1600
+    },
+    {
+     "f": "u1_11.jpg",
+     "w": 1280,
+     "h": 860
+    },
+    {
+     "f": "u1_12.jpg",
+     "w": 1280,
+     "h": 741
+    }
+   ],
+   "pick": false,
+   "facts": "Furnished, with a bathtub, a maid room and a storage room. Pool, gym and tennis court in the building."
+  }
+ ],
+ "wa": "66949937880",
+ "line": "https://line.me/R/ti/p/@194ecehr",
+ "slots": [
+  {
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "times": [
+    "10",
+    "15"
+   ]
+  }
+ ],
+ "brief": [],
+ "video_option": false,
+ "h1": "250 sqm in Phrom Phong",
+ "agent": "jason",
+ "an": "Jason",
+ "slug": "ds-tower"
+}
