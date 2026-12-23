@@ -117,9 +117,9 @@ $('top3').textContent=T.book;$('oth').textContent=T.oth;$('foot').textContent='I
 $('units').innerHTML=D.units.map((u,i)=>{const p=u.photos,r=p[0]?p[0].w/p[0].h:1.4,fit=(r<0.5||r>2.6)?' fit':'';
  return `<section class="u${u.pick?' pk2':''}"><div class="uh">${u.pick?`<span class="pk">${T.pick}</span>`:''}</div>
  ${p.length?`<div class="main${fit}" style="${bg(p[1])}" onclick="gal(${i},1)"></div>`:''}
- ${p.length>2?`<div class="strip">${[2,3,7].map(k=>`<span style="${bg(p[k])}" onclick="gal(${i},${k})"></span>`).join('')}</div>`:''}
+ ${p.length>2?`<div class="strip">${[2,3,4].filter(k=>p[k]).map(k=>`<span style="${bg(p[k])}" onclick="gal(${i},${k})"></span>`).join('')}</div>`:''}
  <div class="ub"><div class="nm">${u.name}</div><div class="ln"><span class="ar">${u.area}</span><span class="pr">${u.price}<small>${u.unit}</small></span></div>${spec(u)?`<div class="sp">${spec(u)}</div>`:''}${(u.highlights||[]).length?`<div class="hl">${u.highlights.slice(0,3).map(h=>`<span>${h}</span>`).join('')}</div>`:''}${u.facts?`<div class="facts">${u.facts}</div>`:''}</div>
- <div class="acts"><a class="btn" onclick="book([${i}])">${T.book}</a>${p.length>1?`<a class="txt" onclick="gal(${i},0)">${T.ph} (${p.length})</a>`:''}</div><a class="oth1" href="${wa('Hi '+D.an+', I saw the DS Tower home. I want something ')}">Want something smaller or bigger? Tell me</a></section><section class="gr">${[0,4,5,6,8,11,10,9].map(k=>`<div style="${bg(p[k])}" onclick="gal(${i},${k})"></div>`).join('')}</section>`}).join('');
+ <div class="acts"><a class="btn" onclick="book([${i}])">${T.book}</a>${p.length>1?`<a class="txt" onclick="gal(${i},0)">${T.ph} (${p.length})</a>`:''}</div><a class="oth1" href="${wa('Hi '+D.an+', I saw the Hyde Heritage home. I want something ')}">Want something smaller or bigger? Tell me</a></section><section class="gr">${[0,5,6,7,8,9,10,11].filter(k=>p[k]).map(k=>`<div style="${bg(p[k])}" onclick="gal(${i},${k})"></div>`).join('')}</section>`}).join('');
 const SL=Array.isArray(D.slots)?D.slots:[D.slots],EX=SL.length&&(typeof SL[0]=='string'||SL[0].t);
 const TZ=(()=>{try{return Intl.DateTimeFormat().resolvedOptions().timeZone}catch(e){return ''}})();
 const LT='';  // all slots in Thai time only, for every client (Jason 6 Dec 11:52)
