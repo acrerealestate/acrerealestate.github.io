@@ -110,7 +110,7 @@ const wa=m=>'https://wa.me/'+D.wa+'?text='+encodeURIComponent(m);
 const spec=u=>{const s=u.spec||{},o=[];if(s.beds===0)o.push(T.stu);else if(s.beds)o.push(T.bd(s.beds));if(s.baths)o.push(T.ba(s.baths));if(s.sqm)o.push(T.sz(Math.round(s.sqm)));if(s.floor)o.push(T.fl(s.floor));return o.join(' · ')};
 const N=D.units.length,tl=x=>T.t[x]||x,bg=p=>`background-image:url('${p.f}')`;
 document.title='2 bed in Thonglor, 59K a month';
-$('for').textContent='Villa Sikhara Thonglor 25';$('h1').textContent=D.h1||T.h1(D.name,N);$('intro').textContent='One bedroom for 59K a month. Tap a photo to see them all.';
+$('for').textContent='Villa Sikhara Thonglor 25';$('h1').textContent=D.h1||T.h1(D.name,N);$('intro').textContent='Two bedrooms for 59K a month. Tap a photo to see them all.';
 if(D.units[0]&&D.units[0].photos[0])$('hero').style.backgroundImage=`url('${D.units[0].photos[0].f}')`;
 $('brief').innerHTML=(D.brief||[]).map(b=>`<div><small>${T.b[b[0]]||b[0]}</small>${b[1]}</div>`).join('');if(!(D.brief||[]).length)$('brief').style.display='none';
 $('top3').textContent=T.book;$('oth').textContent=T.oth;$('foot').textContent='I ask the owner before every viewing.';$('proof').textContent=T.proof;$('navb').textContent=T.book;
