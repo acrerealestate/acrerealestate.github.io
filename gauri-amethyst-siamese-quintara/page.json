@@ -1,0 +1,143 @@
+{
+ "name": "",
+ "lang": "en",
+ "units": [
+  {
+   "name": "Amethyst Sukhumvit 39",
+   "area": "Phrom Phong",
+   "price": "33,500",
+   "unit": "baht a month",
+   "photos": [
+    {
+     "f": "u1_1.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u1_2.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u1_3.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u1_4.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u1_5.jpg",
+     "w": 1200,
+     "h": 1600
+    }
+   ],
+   "pick": true
+  },
+  {
+   "name": "Siamese39",
+   "area": "Phrom Phong",
+   "price": "37,000",
+   "unit": "baht a month",
+   "photos": [
+    {
+     "f": "u2_1.jpg",
+     "w": 1447,
+     "h": 1087
+    },
+    {
+     "f": "u2_2.jpg",
+     "w": 1448,
+     "h": 1086
+    },
+    {
+     "f": "u2_3.jpg",
+     "w": 1448,
+     "h": 1086
+    },
+    {
+     "f": "u2_4.jpg",
+     "w": 1448,
+     "h": 1086
+    },
+    {
+     "f": "u2_5.jpg",
+     "w": 1448,
+     "h": 1086
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "Quintara Phume Sukhumvit 39",
+   "area": "Phrom Phong",
+   "price": "39,000",
+   "unit": "baht a month",
+   "photos": [
+    {
+     "f": "u3_1.jpg",
+     "w": 960,
+     "h": 1280
+    },
+    {
+     "f": "u3_2.jpg",
+     "w": 960,
+     "h": 1280
+    },
+    {
+     "f": "u3_3.jpg",
+     "w": 958,
+     "h": 1280
+    },
+    {
+     "f": "u3_4.jpg",
+     "w": 811,
+     "h": 1280
+    },
+    {
+     "f": "u3_5.jpg",
+     "w": 960,
+     "h": 1280
+    }
+   ],
+   "pick": false
+  }
+ ],
+ "wa": "66949937880",
+ "line": "https://line.me/R/ti/p/@194ecehr",
+ "slots": [
+  {
+   "days": [
+    0,
+    1
+   ],
+   "times": [
+    "10",
+    "15"
+   ]
+  },
+  {
+   "days": [
+    5
+   ],
+   "times": [
+    "11"
+   ]
+  }
+ ],
+ "brief": [
+  [
+   "budget",
+   "Up to 40,000 baht a month"
+  ],
+  [
+   "area",
+   "2 bed 2 bath, Phrom Phong to Thonglor"
+  ]
+ ],
+ "client_type": "expat_working",
+ "video_option": false,
+ "agent": "jason"
+}
