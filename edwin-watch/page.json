@@ -3,50 +3,6 @@
  "lang": "en",
  "units": [
   {
-   "name": "Ideo Q Sukhumvit 36",
-   "area": "Thonglor",
-   "price": "49,000",
-   "unit": "baht a month",
-   "spec": {
-    "beds": 1,
-    "baths": 1,
-    "sqm": 46
-   },
-   "highlights": [
-    "Premium built in furniture throughout",
-    "Next to BTS Thong Lo",
-    "Sky onsen and full facilities"
-   ],
-   "photos": [
-    {
-     "f": "u1_1.jpg",
-     "w": 1320,
-     "h": 880
-    },
-    {
-     "f": "u1_2.jpg",
-     "w": 1320,
-     "h": 880
-    },
-    {
-     "f": "u1_3.jpg",
-     "w": 1320,
-     "h": 880
-    },
-    {
-     "f": "u1_4.jpg",
-     "w": 1320,
-     "h": 880
-    },
-    {
-     "f": "u1_5.jpg",
-     "w": 1320,
-     "h": 880
-    }
-   ],
-   "pick": true
-  },
-  {
    "name": "Ideo Q Sukhumvit 36 corner",
    "area": "Thonglor",
    "price": "40,000",
@@ -63,24 +19,58 @@
    ],
    "photos": [
     {
-     "f": "u2_1.jpg",
+     "f": "u1_1.jpg",
      "w": 960,
      "h": 1280
+    },
+    {
+     "f": "u1_2.jpg",
+     "w": 960,
+     "h": 1280
+    },
+    {
+     "f": "u1_3.jpg",
+     "w": 960,
+     "h": 1280
+    },
+    {
+     "f": "u1_4.jpg",
+     "w": 960,
+     "h": 1280
+    }
+   ],
+   "pick": true
+  },
+  {
+   "name": "Noble BE19",
+   "area": "Asoke",
+   "price": "40,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 50.96
+   },
+   "highlights": [
+    "Large corner room with a city view",
+    "Fully furnished",
+    "Near BTS Asok and MRT Sukhumvit"
+   ],
+   "photos": [
+    {
+     "f": "u2_1.jpg",
+     "w": 1280,
+     "h": 720
     },
     {
      "f": "u2_2.jpg",
-     "w": 960,
-     "h": 1280
+     "w": 1280,
+     "h": 720
     },
     {
      "f": "u2_3.jpg",
-     "w": 960,
-     "h": 1280
-    },
-    {
-     "f": "u2_4.jpg",
-     "w": 960,
-     "h": 1280
+     "w": 1280,
+     "h": 720
     }
    ],
    "pick": false
@@ -124,6 +114,44 @@
      "f": "u3_5.jpg",
      "w": 1600,
      "h": 1201
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "Fynn Asoke",
+   "area": "Asoke",
+   "price": "40,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": "1+1",
+    "baths": 1,
+    "sqm": 41
+   },
+   "highlights": [
+    "180 m to BTS Asok",
+    "Ready to move in"
+   ],
+   "photos": [
+    {
+     "f": "u4_1.jpg",
+     "w": 960,
+     "h": 1280
+    },
+    {
+     "f": "u4_2.jpg",
+     "w": 960,
+     "h": 1280
+    },
+    {
+     "f": "u4_3.jpg",
+     "w": 960,
+     "h": 1280
+    },
+    {
+     "f": "u4_4.jpg",
+     "w": 960,
+     "h": 1280
     }
    ],
    "pick": false
