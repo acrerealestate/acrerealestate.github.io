@@ -1,0 +1,237 @@
+{
+ "name": "",
+ "lang": "en",
+ "units": [
+  {
+   "name": "Noble Form Thonglor",
+   "area": "Thonglor",
+   "price": "55,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": "1 bed plus",
+    "sqm": 53
+   },
+   "highlights": [
+    "Southeast view, windows in every room",
+    "Smart home system",
+    "Pool, gym, yoga and rooftop garden"
+   ],
+   "photos": [
+    {
+     "f": "u1_1.jpg",
+     "w": 1200,
+     "h": 900
+    },
+    {
+     "f": "u1_2.jpg",
+     "w": 1600,
+     "h": 1201
+    },
+    {
+     "f": "u1_3.jpg",
+     "w": 900,
+     "h": 1200
+    },
+    {
+     "f": "u1_4.jpg",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "f": "u1_5.jpg",
+     "w": 1600,
+     "h": 1201
+    }
+   ],
+   "pick": true
+  },
+  {
+   "name": "Park Origin Phrom Phong",
+   "area": "Phrom Phong",
+   "price": "48,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 41
+   },
+   "highlights": [
+    "500 m to BTS Phrom Phong",
+    "Two TVs and a washing machine",
+    "Pool, gym and parking"
+   ],
+   "photos": [
+    {
+     "f": "u2_1.jpg",
+     "w": 1108,
+     "h": 1477
+    },
+    {
+     "f": "u2_2.jpg",
+     "w": 1477,
+     "h": 1108
+    },
+    {
+     "f": "u2_3.jpg",
+     "w": 1108,
+     "h": 1477
+    },
+    {
+     "f": "u2_4.jpg",
+     "w": 1108,
+     "h": 1477
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "Sukhumvit Suite",
+   "area": "Sukhumvit 13",
+   "price": "38,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 52
+   },
+   "highlights": [
+    "Panoramic skyline view, wrap around windows",
+    "King size bed and a desk by the window",
+    "7 to 8 minute walk to BTS Nana"
+   ],
+   "photos": [
+    {
+     "f": "u3_2.jpg",
+     "w": 1500,
+     "h": 1125
+    },
+    {
+     "f": "u3_1.jpg",
+     "w": 960,
+     "h": 720
+    },
+    {
+     "f": "u3_3.jpg",
+     "w": 960,
+     "h": 720
+    },
+    {
+     "f": "u3_4.jpg",
+     "w": 1500,
+     "h": 1125
+    },
+    {
+     "f": "u3_5.jpg",
+     "w": 1500,
+     "h": 1125
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "The Address Sukhumvit 28",
+   "area": "Phrom Phong",
+   "price": "38,000",
+   "unit": "baht a month on a 1 year lease",
+   "spec": {
+    "beds": 1,
+    "sqm": 45
+   },
+   "highlights": [
+    "400 m to BTS Phrom Phong",
+    "42,000 a month on a 6 month lease"
+   ],
+   "photos": [
+    {
+     "f": "u4_1.jpg",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "f": "u4_2.jpg",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "f": "u4_3.jpg",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "f": "u4_4.jpg",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "f": "u4_5.jpg",
+     "w": 1280,
+     "h": 720
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "Park Origin Thonglor",
+   "area": "Thonglor",
+   "price": "37,000",
+   "unit": "baht a month on a 1 year lease",
+   "spec": {
+    "beds": 1,
+    "sqm": 32
+   },
+   "highlights": [
+    "Pool, gym, sauna and covered parking",
+    "Fully furnished, move in ready"
+   ],
+   "photos": [
+    {
+     "f": "u5_1.jpg",
+     "w": 1108,
+     "h": 1477
+    },
+    {
+     "f": "u5_2.jpg",
+     "w": 1108,
+     "h": 1477
+    },
+    {
+     "f": "u5_3.jpg",
+     "w": 1108,
+     "h": 1477
+    },
+    {
+     "f": "u5_4.jpg",
+     "w": 1108,
+     "h": 1477
+    },
+    {
+     "f": "u5_5.jpg",
+     "w": 1108,
+     "h": 1477
+    }
+   ],
+   "pick": false
+  }
+ ],
+ "wa": "66949937880",
+ "line": "https://line.me/R/ti/p/@194ecehr",
+ "slots": [
+  "2026-12-29T15:00",
+  "2026-12-30T10:00",
+  "2026-12-30T15:00",
+  "2027-01-02T11:00"
+ ],
+ "brief": [
+  [
+   "budget",
+   "Up to 50,000 baht a month"
+  ],
+  [
+   "area",
+   "1 bed, Phrom Phong to Thonglor, many windows and a view"
+  ]
+ ],
+ "client_type": "expat_working",
+ "video_option": false,
+ "agent": "jason"
+}
