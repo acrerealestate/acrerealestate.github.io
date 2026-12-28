@@ -1,0 +1,83 @@
+{
+ "name": "",
+ "lang": "en",
+ "units": [
+  {
+   "name": "Metris Rama 9 Ramkhamhaeng",
+   "area": "Rama 9",
+   "price": "17,500",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 31,
+    "floor": 12
+   },
+   "highlights": [
+    "300 m to MRT Ramkhamhaeng",
+    "Ready to move in",
+    "Pool in the building"
+   ],
+   "photos": [
+    {
+     "f": "u1_1.jpg",
+     "w": 843,
+     "h": 503
+    },
+    {
+     "f": "u1_2.jpg",
+     "w": 590,
+     "h": 443
+    },
+    {
+     "f": "u1_3.jpg",
+     "w": 590,
+     "h": 443
+    },
+    {
+     "f": "u1_4.jpg",
+     "w": 590,
+     "h": 443
+    },
+    {
+     "f": "u1_5.jpg",
+     "w": 590,
+     "h": 443
+    }
+   ],
+   "pick": true
+  }
+ ],
+ "wa": "66949937880",
+ "line": "https://line.me/R/ti/p/@194ecehr",
+ "slots": [
+  {
+   "t": "2026-12-30T18:30",
+   "single": true
+  },
+  {
+   "t": "2026-12-31T10:30",
+   "single": false
+  },
+  {
+   "t": "2027-01-02T10:30",
+   "single": false
+  },
+  {
+   "t": "2027-01-02T14:30",
+   "single": false
+  }
+ ],
+ "brief": [
+  [
+   "budget",
+   "Around 20,000 baht a month"
+  ],
+  [
+   "area",
+   "Rama 9"
+  ]
+ ],
+ "client_type": "expat_working",
+ "video_option": false
+}
