@@ -1,0 +1,83 @@
+{
+ "name": "",
+ "lang": "zh",
+ "units": [
+  {
+   "name": "Life Asoke Hype",
+   "area": "阿索克 拉玛九",
+   "price": "22,000",
+   "unit": "泰铢/月",
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 33,
+    "floor": 35
+   },
+   "highlights": [
+    "35 楼高层 朝北",
+    "靠近 MRT 拉玛九",
+    "家具家电齐全 拎包入住"
+   ],
+   "photos": [
+    {
+     "f": "u1_1.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u1_2.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u1_3.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u1_4.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u1_5.jpg",
+     "w": 1600,
+     "h": 1200
+    }
+   ],
+   "pick": true
+  }
+ ],
+ "wa": "66949937880",
+ "line": "https://line.me/R/ti/p/@194ecehr",
+ "slots": [
+  {
+   "t": "2026-12-30T10:30",
+   "single": false
+  },
+  {
+   "t": "2026-12-30T14:30",
+   "single": false
+  },
+  {
+   "t": "2026-12-31T10:30",
+   "single": false
+  },
+  {
+   "t": "2026-12-31T14:30",
+   "single": false
+  }
+ ],
+ "brief": [
+  [
+   "budget",
+   "月租 2 到 3 万泰铢"
+  ],
+  [
+   "area",
+   "拉玛九 素坤逸"
+  ]
+ ],
+ "client_type": "relocating",
+ "video_option": true
+}
