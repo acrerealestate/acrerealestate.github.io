@@ -1,0 +1,77 @@
+{
+ "name": "Fredrik",
+ "lang": "en",
+ "units": [
+  {
+   "name": "The Bangkok Sathorn",
+   "area": "Sathorn",
+   "price": "45,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 60
+   },
+   "highlights": [
+    "Private lift straight to the unit",
+    "Two large pools, gym and lounge",
+    "Next to BTS Surasak"
+   ],
+   "photos": [
+    {
+     "f": "u1_1.jpg",
+     "w": 1600,
+     "h": 1067
+    },
+    {
+     "f": "u1_2.jpg",
+     "w": 1600,
+     "h": 1067
+    },
+    {
+     "f": "u1_3.jpg",
+     "w": 1067,
+     "h": 1600
+    },
+    {
+     "f": "u1_4.jpg",
+     "w": 1477,
+     "h": 1108
+    }
+   ],
+   "pick": true
+  }
+ ],
+ "wa": "66949937880",
+ "line": "https://line.me/R/ti/p/@194ecehr",
+ "slots": [
+  {
+   "t": "2026-12-30T18:30",
+   "single": true
+  },
+  {
+   "t": "2026-12-31T10:30",
+   "single": false
+  },
+  {
+   "t": "2027-01-02T10:30",
+   "single": false
+  },
+  {
+   "t": "2027-01-02T14:30",
+   "single": false
+  }
+ ],
+ "brief": [
+  [
+   "budget",
+   "35,000 to 50,000 baht a month"
+  ],
+  [
+   "area",
+   "Washer and dryer, TV in living room and bedroom, open pool"
+  ]
+ ],
+ "client_type": "expat_working",
+ "video_option": false
+}
