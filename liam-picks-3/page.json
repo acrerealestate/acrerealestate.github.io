@@ -1,0 +1,249 @@
+{
+ "name": "Liam",
+ "lang": "en",
+ "units": [
+  {
+   "name": "The Monument Thong Lo",
+   "area": "Thonglor",
+   "price": "110,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 2,
+    "baths": 2,
+    "sqm": 124
+   },
+   "highlights": [
+    "124 sqm of open living space",
+    "Extra guest powder room",
+    "Tall windows along the living room"
+   ],
+   "photos": [
+    {
+     "f": "u1_1.jpg",
+     "w": 590,
+     "h": 393
+    },
+    {
+     "f": "u1_2.jpg",
+     "w": 590,
+     "h": 393
+    },
+    {
+     "f": "u1_3.jpg",
+     "w": 590,
+     "h": 393
+    },
+    {
+     "f": "u1_4.jpg",
+     "w": 590,
+     "h": 393
+    },
+    {
+     "f": "u1_5.jpg",
+     "w": 590,
+     "h": 393
+    }
+   ],
+   "pick": true,
+   "ll": [
+    13.7418,
+    100.5854
+   ],
+   "around": [
+    [
+     "transit",
+     "Ramkhamhaeng Airport Rail Link",
+     1999,
+     "walk"
+    ],
+    [
+     "supermarket",
+     "Villa Market",
+     1017,
+     "road"
+    ],
+    [
+     "school",
+     "Modern International School, Bangkok",
+     3177,
+     "road"
+    ],
+    [
+     "hospital",
+     "Camillian Hospital",
+     763,
+     "road"
+    ],
+    [
+     "park",
+     "Benchasiri Park",
+     2326,
+     "line"
+    ],
+    [
+     "mall",
+     "Market Place Thonglor",
+     1028,
+     "road"
+    ],
+    [
+     "expressway",
+     "Ramkhamhaeng",
+     3139,
+     "road"
+    ]
+   ]
+  },
+  {
+   "name": "The Strand Thonglor",
+   "area": "Thonglor",
+   "price": "120,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 2,
+    "baths": 2,
+    "sqm": 91
+   },
+   "highlights": [
+    "6 month lease possible",
+    "Close to BTS Thong Lo",
+    "Kitchen island and a bathtub"
+   ],
+   "photos": [
+    {
+     "f": "u2_1.jpg",
+     "w": 960,
+     "h": 561
+    },
+    {
+     "f": "u2_2.jpg",
+     "w": 960,
+     "h": 538
+    },
+    {
+     "f": "u2_3.jpg",
+     "w": 960,
+     "h": 575
+    },
+    {
+     "f": "u2_4.jpg",
+     "w": 960,
+     "h": 564
+    },
+    {
+     "f": "u2_5.jpg",
+     "w": 960,
+     "h": 640
+    },
+    {
+     "f": "u2_6.jpg",
+     "w": 960,
+     "h": 528
+    },
+    {
+     "f": "u2_7.jpg",
+     "w": 640,
+     "h": 960
+    },
+    {
+     "f": "u2_8.jpg",
+     "w": 640,
+     "h": 960
+    },
+    {
+     "f": "u2_9.jpg",
+     "w": 960,
+     "h": 640
+    },
+    {
+     "f": "u2_10.jpg",
+     "w": 626,
+     "h": 960
+    }
+   ],
+   "pick": false,
+   "ll": [
+    13.724163,
+    100.579841
+   ],
+   "around": [
+    [
+     "transit",
+     "Thong Lo BTS",
+     216,
+     "walk"
+    ],
+    [
+     "supermarket",
+     "UFM Fuji",
+     1230,
+     "road"
+    ],
+    [
+     "school",
+     "Wells International School",
+     973,
+     "road"
+    ],
+    [
+     "hospital",
+     "Samitivej Sukhumvit Hospital",
+     1672,
+     "road"
+    ],
+    [
+     "park",
+     "Benchasiri Park",
+     1529,
+     "line"
+    ],
+    [
+     "mall",
+     "Emporium Bangkok",
+     1486,
+     "road"
+    ],
+    [
+     "expressway",
+     "At Narong",
+     3480,
+     "road"
+    ]
+   ]
+  }
+ ],
+ "wa": "66949937880",
+ "line": "https://line.me/R/ti/p/@194ecehr",
+ "slots": [
+  {
+   "t": "2026-12-30T10:30",
+   "single": false
+  },
+  {
+   "t": "2026-12-30T14:30",
+   "single": false
+  },
+  {
+   "t": "2026-12-31T14:30",
+   "single": false
+  },
+  {
+   "t": "2027-01-01T10:30",
+   "single": false
+  }
+ ],
+ "brief": [
+  [
+   "budget",
+   "50,000 to 100,000 baht a month"
+  ],
+  [
+   "area",
+   "Ekkamai, Thonglor"
+  ]
+ ],
+ "client_type": "relocating",
+ "video_option": true,
+ "map": true,
+ "anchors": []
+}
