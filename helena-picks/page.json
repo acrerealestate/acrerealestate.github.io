@@ -1,0 +1,214 @@
+{
+ "name": "Helena",
+ "lang": "en",
+ "units": [
+  {
+   "name": "Noble Refine",
+   "area": "Phrom Phong",
+   "price": "50,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 54
+   },
+   "highlights": [
+    "Corner unit with a private balcony",
+    "Desk and ergonomic chair ready for work",
+    "150 m to BTS Phrom Phong"
+   ],
+   "photos": [
+    {
+     "f": "u1_1.jpg",
+     "w": 1534,
+     "h": 1025
+    },
+    {
+     "f": "u1_2.jpg",
+     "w": 1448,
+     "h": 1086
+    },
+    {
+     "f": "u1_3.jpg",
+     "w": 1476,
+     "h": 1066
+    },
+    {
+     "f": "u1_4.jpg",
+     "w": 1589,
+     "h": 990
+    },
+    {
+     "f": "u1_5.jpg",
+     "w": 1449,
+     "h": 1086
+    }
+   ],
+   "pick": true
+  },
+  {
+   "name": "Siamese39",
+   "area": "Phrom Phong",
+   "price": "37,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 2,
+    "baths": 2,
+    "sqm": 67
+   },
+   "highlights": [
+    "Two bedrooms, one with a bathtub",
+    "Boutique building on Sukhumvit 39",
+    "Near EmQuartier and Emporium"
+   ],
+   "photos": [
+    {
+     "f": "u2_1.jpg",
+     "w": 1447,
+     "h": 1087
+    },
+    {
+     "f": "u2_2.jpg",
+     "w": 1448,
+     "h": 1086
+    },
+    {
+     "f": "u2_3.jpg",
+     "w": 1448,
+     "h": 1086
+    },
+    {
+     "f": "u2_4.jpg",
+     "w": 1448,
+     "h": 1086
+    },
+    {
+     "f": "u2_5.jpg",
+     "w": 1448,
+     "h": 1086
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "Keyne by Sansiri",
+   "area": "Thonglor",
+   "price": "50,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 2,
+    "baths": 2,
+    "sqm": 81
+   },
+   "highlights": [
+    "Double height living room",
+    "Pool, gym, sauna and co working space",
+    "Steps from BTS Thong Lo"
+   ],
+   "photos": [
+    {
+     "f": "u3_1.jpg",
+     "w": 526,
+     "h": 701
+    },
+    {
+     "f": "u3_2.jpg",
+     "w": 590,
+     "h": 442
+    },
+    {
+     "f": "u3_3.jpg",
+     "w": 590,
+     "h": 443
+    },
+    {
+     "f": "u3_4.jpg",
+     "w": 590,
+     "h": 443
+    },
+    {
+     "f": "u3_5.jpg",
+     "w": 590,
+     "h": 443
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "Noble State 39",
+   "area": "Phrom Phong",
+   "price": "40,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 42
+   },
+   "highlights": [
+    "Brand new corner unit, fully furnished",
+    "High floor with a city view",
+    "450 m to BTS Phrom Phong"
+   ],
+   "photos": [
+    {
+     "f": "u4_1.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u4_2.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u4_3.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u4_4.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u4_5.jpg",
+     "w": 1600,
+     "h": 1200
+    }
+   ],
+   "pick": false
+  }
+ ],
+ "wa": "66949937880",
+ "line": "https://line.me/R/ti/p/@194ecehr",
+ "slots": [
+  {
+   "t": "2026-12-30T14:30",
+   "single": false
+  },
+  {
+   "t": "2026-12-31T10:30",
+   "single": false
+  },
+  {
+   "t": "2026-12-31T14:30",
+   "single": false
+  },
+  {
+   "t": "2027-01-01T10:30",
+   "single": false
+  }
+ ],
+ "brief": [
+  [
+   "budget",
+   "35,000 to 50,000 baht a month"
+  ],
+  [
+   "area",
+   "Phrom Phong, Thonglor, Langsuan and nearby"
+  ]
+ ],
+ "client_type": "relocating",
+ "video_option": false
+}
