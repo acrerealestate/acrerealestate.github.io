@@ -1,0 +1,84 @@
+{
+ "name": "Saipan",
+ "lang": "en",
+ "units": [
+  {
+   "name": "Life One Wireless",
+   "area": "Wireless Road, Ploen Chit",
+   "price": "28,500",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 38,
+    "floor": 37
+   },
+   "highlights": [
+    "High floor, 37",
+    "Near BTS Ploen Chit and the Wireless pier",
+    "Free shuttle service"
+   ],
+   "photos": [
+    {
+     "f": "u1_1.jpg",
+     "w": 1477,
+     "h": 1108
+    },
+    {
+     "f": "u1_2.jpg",
+     "w": 1477,
+     "h": 1108
+    },
+    {
+     "f": "u1_3.jpg",
+     "w": 1477,
+     "h": 1108
+    },
+    {
+     "f": "u1_4.jpg",
+     "w": 1477,
+     "h": 1108
+    },
+    {
+     "f": "u1_5.jpg",
+     "w": 1477,
+     "h": 1108
+    }
+   ],
+   "pick": true
+  }
+ ],
+ "wa": "66949937880",
+ "line": "https://line.me/R/ti/p/@194ecehr",
+ "slots": [
+  {
+   "t": "2026-12-30T18:30",
+   "single": true
+  },
+  {
+   "t": "2026-12-31T10:30",
+   "single": false
+  },
+  {
+   "t": "2027-01-02T10:30",
+   "single": false
+  },
+  {
+   "t": "2027-01-02T14:30",
+   "single": false
+  }
+ ],
+ "brief": [
+  [
+   "budget",
+   "Up to 30,000 baht a month"
+  ],
+  [
+   "area",
+   "Ploen Chit, Lumpini, Sala Daeng or Phrom Phong"
+  ]
+ ],
+ "client_type": "expat_working",
+ "video_option": false,
+ "h1": "One more home for you"
+}
