@@ -1,0 +1,171 @@
+{
+ "name": "",
+ "lang": "en",
+ "units": [
+  {
+   "name": "Culture Thonglor",
+   "area": "Thonglor",
+   "price": "35,000",
+   "unit": "baht a month",
+   "spec": {
+    "sqm": 34,
+    "floor": 31
+   },
+   "highlights": [
+    "Duplex on the 31st floor",
+    "250 m walk to BTS Thong Lo",
+    "Washer and dryer"
+   ],
+   "photos": [
+    {
+     "f": "u1_1.jpg",
+     "w": 900,
+     "h": 1600
+    },
+    {
+     "f": "u1_2.jpg",
+     "w": 900,
+     "h": 1600
+    },
+    {
+     "f": "u1_3.jpg",
+     "w": 900,
+     "h": 1600
+    },
+    {
+     "f": "u1_4.jpg",
+     "w": 900,
+     "h": 1600
+    },
+    {
+     "f": "u1_5.jpg",
+     "w": 1200,
+     "h": 1600
+    }
+   ],
+   "pick": true
+  },
+  {
+   "name": "Waterford Diamond",
+   "area": "Phrom Phong",
+   "price": "40,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 2,
+    "baths": 1,
+    "sqm": 68,
+    "floor": 14
+   },
+   "highlights": [
+    "Newly renovated, loft style",
+    "Private balcony",
+    "Sukhumvit 30/1"
+   ],
+   "photos": [
+    {
+     "f": "u2_1.jpg",
+     "w": 1179,
+     "h": 884
+    },
+    {
+     "f": "u2_2.jpg",
+     "w": 1179,
+     "h": 891
+    },
+    {
+     "f": "u2_3.jpg",
+     "w": 1280,
+     "h": 960
+    },
+    {
+     "f": "u2_4.jpg",
+     "w": 1280,
+     "h": 960
+    },
+    {
+     "f": "u2_5.jpg",
+     "w": 1280,
+     "h": 960
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "Park Origin Thonglor",
+   "area": "Thonglor",
+   "price": "69,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 2,
+    "baths": 2,
+    "sqm": 60,
+    "floor": 39
+   },
+   "highlights": [
+    "Duplex with double height windows",
+    "City view from the 39th floor",
+    "Sky pools, onsen and gym"
+   ],
+   "photos": [
+    {
+     "f": "u3_1.jpg",
+     "w": 1600,
+     "h": 1066
+    },
+    {
+     "f": "u3_2.jpg",
+     "w": 1400,
+     "h": 933
+    },
+    {
+     "f": "u3_3.jpg",
+     "w": 1400,
+     "h": 933
+    },
+    {
+     "f": "u3_4.jpg",
+     "w": 1400,
+     "h": 933
+    },
+    {
+     "f": "u3_5.jpg",
+     "w": 1400,
+     "h": 933
+    }
+   ],
+   "pick": false
+  }
+ ],
+ "wa": "66949937880",
+ "line": "https://line.me/R/ti/p/@194ecehr",
+ "slots": [
+  {
+   "t": "2026-12-30T18:30",
+   "single": true
+  },
+  {
+   "t": "2026-12-31T10:30",
+   "single": false
+  },
+  {
+   "t": "2027-01-02T10:30",
+   "single": false
+  },
+  {
+   "t": "2027-01-02T14:30",
+   "single": false
+  }
+ ],
+ "brief": [
+  [
+   "budget",
+   "35,000 to 50,000 baht a month"
+  ],
+  [
+   "area",
+   "Thonglor or Phrom Phong"
+  ]
+ ],
+ "client_type": "expat_working",
+ "video_option": false
+}
