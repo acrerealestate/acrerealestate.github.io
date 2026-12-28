@@ -1,0 +1,215 @@
+{
+ "name": "",
+ "lang": "en",
+ "units": [
+  {
+   "name": "Park Origin Thonglor",
+   "area": "Thonglor",
+   "price": "37,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 32
+   },
+   "highlights": [
+    "Near BTS Thong Lo",
+    "Fully furnished, move in ready",
+    "1 year lease"
+   ],
+   "photos": [
+    {
+     "f": "u1_1.jpg",
+     "w": 1108,
+     "h": 1477
+    },
+    {
+     "f": "u1_2.jpg",
+     "w": 1108,
+     "h": 1477
+    },
+    {
+     "f": "u1_3.jpg",
+     "w": 1108,
+     "h": 1477
+    },
+    {
+     "f": "u1_4.jpg",
+     "w": 1108,
+     "h": 1477
+    },
+    {
+     "f": "u1_5.jpg",
+     "w": 1108,
+     "h": 1477
+    }
+   ],
+   "pick": true
+  },
+  {
+   "name": "Rhythm Ekkamai Estate",
+   "area": "Ekkamai, next to Thonglor",
+   "price": "36,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 35
+   },
+   "highlights": [
+    "Wifi included in the rent",
+    "Pool, onsen and co working space",
+    "Shuttle to BTS Ekkamai and Thong Lo"
+   ],
+   "photos": [
+    {
+     "f": "u2_1.jpg",
+     "w": 1086,
+     "h": 1448
+    },
+    {
+     "f": "u2_2.jpg",
+     "w": 1086,
+     "h": 1448
+    },
+    {
+     "f": "u2_3.jpg",
+     "w": 1086,
+     "h": 1448
+    },
+    {
+     "f": "u2_4.jpg",
+     "w": 1086,
+     "h": 1448
+    },
+    {
+     "f": "u2_5.jpg",
+     "w": 1086,
+     "h": 1448
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "Wind Sukhumvit 23",
+   "area": "Asoke",
+   "price": "50,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 2,
+    "baths": 2,
+    "sqm": 77,
+    "floor": 7
+   },
+   "highlights": [
+    "Newly renovated, new bathrooms and air con",
+    "Walk in closet and a storage room",
+    "Pool, gym, steam and sauna"
+   ],
+   "photos": [
+    {
+     "f": "u3_1.jpg",
+     "w": 590,
+     "h": 433
+    },
+    {
+     "f": "u3_2.jpg",
+     "w": 590,
+     "h": 429
+    },
+    {
+     "f": "u3_3.jpg",
+     "w": 590,
+     "h": 429
+    },
+    {
+     "f": "u3_4.jpg",
+     "w": 590,
+     "h": 430
+    },
+    {
+     "f": "u3_5.jpg",
+     "w": 590,
+     "h": 435
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "HQ by Sansiri",
+   "area": "Thonglor",
+   "price": "40,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 51
+   },
+   "highlights": [
+    "51 sqm, big for a 1 bed",
+    "Sky pool, gym and sauna",
+    "Tops Market 50 m away"
+   ],
+   "photos": [
+    {
+     "f": "u4_1.jpg",
+     "w": 1477,
+     "h": 1108
+    },
+    {
+     "f": "u4_2.jpg",
+     "w": 1280,
+     "h": 960
+    },
+    {
+     "f": "u4_3.jpg",
+     "w": 1280,
+     "h": 960
+    },
+    {
+     "f": "u4_4.jpg",
+     "w": 1280,
+     "h": 960
+    },
+    {
+     "f": "u4_5.jpg",
+     "w": 1280,
+     "h": 960
+    }
+   ],
+   "pick": false
+  }
+ ],
+ "wa": "66949937880",
+ "line": "https://line.me/R/ti/p/@194ecehr",
+ "slots": [
+  {
+   "t": "2026-12-30T18:30",
+   "single": true
+  },
+  {
+   "t": "2026-12-31T10:30",
+   "single": false
+  },
+  {
+   "t": "2027-01-02T10:30",
+   "single": false
+  },
+  {
+   "t": "2027-01-02T14:30",
+   "single": false
+  }
+ ],
+ "brief": [
+  [
+   "budget",
+   "35,000 to 50,000 baht a month"
+  ],
+  [
+   "area",
+   "Thonglor and Asoke"
+  ]
+ ],
+ "client_type": "expat_working",
+ "video_option": false
+}
