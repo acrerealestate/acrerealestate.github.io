@@ -1,0 +1,173 @@
+{
+ "name": "",
+ "lang": "en",
+ "units": [
+  {
+   "name": "Rhythm Sukhumvit 36-38",
+   "area": "Thonglor",
+   "price": "38,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 50,
+    "floor": 24
+   },
+   "highlights": [
+    "Corner unit on the top floor",
+    "Bathtub in the bathroom",
+    "Next to BTS Thong Lo"
+   ],
+   "photos": [
+    {
+     "f": "u1_1.jpg",
+     "w": 1600,
+     "h": 900
+    },
+    {
+     "f": "u1_2.jpg",
+     "w": 1600,
+     "h": 900
+    },
+    {
+     "f": "u1_3.jpg",
+     "w": 1600,
+     "h": 900
+    },
+    {
+     "f": "u1_4.jpg",
+     "w": 1600,
+     "h": 900
+    },
+    {
+     "f": "u1_5.jpg",
+     "w": 1600,
+     "h": 900
+    }
+   ],
+   "pick": true
+  },
+  {
+   "name": "Siri at Sukhumvit",
+   "area": "Thonglor",
+   "price": "35,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 52,
+    "floor": 18
+   },
+   "highlights": [
+    "52 sqm on the 18th floor",
+    "Near BTS Thong Lo",
+    "1 year lease"
+   ],
+   "photos": [
+    {
+     "f": "u2_1.jpg",
+     "w": 526,
+     "h": 697
+    },
+    {
+     "f": "u2_2.jpg",
+     "w": 449,
+     "h": 590
+    },
+    {
+     "f": "u2_3.jpg",
+     "w": 453,
+     "h": 590
+    },
+    {
+     "f": "u2_4.jpg",
+     "w": 447,
+     "h": 590
+    },
+    {
+     "f": "u2_5.jpg",
+     "w": 446,
+     "h": 590
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "The Esse Sukhumvit 36",
+   "area": "Thonglor",
+   "price": "45,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 38,
+    "floor": 12
+   },
+   "highlights": [
+    "0 m to BTS Thong Lo",
+    "Designer finished",
+    "Washer dryer in the unit"
+   ],
+   "photos": [
+    {
+     "f": "u3_1.jpg",
+     "w": 720,
+     "h": 521
+    },
+    {
+     "f": "u3_2.jpg",
+     "w": 590,
+     "h": 393
+    },
+    {
+     "f": "u3_3.jpg",
+     "w": 590,
+     "h": 393
+    },
+    {
+     "f": "u3_4.jpg",
+     "w": 590,
+     "h": 393
+    },
+    {
+     "f": "u3_5.jpg",
+     "w": 393,
+     "h": 590
+    }
+   ],
+   "pick": false
+  }
+ ],
+ "wa": "66949937880",
+ "line": "https://line.me/R/ti/p/@194ecehr",
+ "slots": [
+  {
+   "t": "2026-12-30T18:30",
+   "single": true
+  },
+  {
+   "t": "2026-12-31T10:30",
+   "single": false
+  },
+  {
+   "t": "2027-01-02T10:30",
+   "single": false
+  },
+  {
+   "t": "2027-01-02T14:30",
+   "single": false
+  }
+ ],
+ "brief": [
+  [
+   "budget",
+   "35,000 to 50,000 baht a month"
+  ],
+  [
+   "area",
+   "Thonglor, right by the BTS"
+  ]
+ ],
+ "client_type": "expat_working",
+ "video_option": false
+}
