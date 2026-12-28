@@ -1,0 +1,166 @@
+{
+ "name": "",
+ "lang": "en",
+ "units": [
+  {
+   "name": "Maru Ekkamai 2",
+   "area": "Ekkamai",
+   "price": "33,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 42
+   },
+   "highlights": [
+    "Duplex on a high floor",
+    "About 500 m to BTS Ekkamai",
+    "Big C Ekkamai 300 m away"
+   ],
+   "photos": [
+    {
+     "f": "u1_1.jpg",
+     "w": 841,
+     "h": 540
+    },
+    {
+     "f": "u1_2.jpg",
+     "w": 590,
+     "h": 376
+    },
+    {
+     "f": "u1_3.jpg",
+     "w": 590,
+     "h": 580
+    },
+    {
+     "f": "u1_4.jpg",
+     "w": 590,
+     "h": 376
+    }
+   ],
+   "pick": true
+  },
+  {
+   "name": "Up Ekamai",
+   "area": "Ekkamai",
+   "price": "39,500",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 2,
+    "baths": 2,
+    "sqm": 66
+   },
+   "highlights": [
+    "Newly built in, first tenant",
+    "Pool, gym and sauna",
+    "Near BTS Ekkamai"
+   ],
+   "photos": [
+    {
+     "f": "u2_1.jpg",
+     "w": 1280,
+     "h": 960
+    },
+    {
+     "f": "u2_2.jpg",
+     "w": 1280,
+     "h": 960
+    },
+    {
+     "f": "u2_3.jpg",
+     "w": 1280,
+     "h": 960
+    },
+    {
+     "f": "u2_4.jpg",
+     "w": 1280,
+     "h": 960
+    },
+    {
+     "f": "u2_5.jpg",
+     "w": 960,
+     "h": 1280
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "Le Nice Ekamai",
+   "area": "Ekkamai",
+   "price": "28,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 40,
+    "floor": 7
+   },
+   "highlights": [
+    "Corner unit with a big balcony",
+    "Washer and dryer",
+    "Near BTS Ekkamai"
+   ],
+   "photos": [
+    {
+     "f": "u3_1.jpg",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "f": "u3_2.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u3_3.jpg",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "f": "u3_4.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u3_5.jpg",
+     "w": 1600,
+     "h": 1200
+    }
+   ],
+   "pick": false
+  }
+ ],
+ "wa": "66949937880",
+ "line": "https://line.me/R/ti/p/@194ecehr",
+ "slots": [
+  {
+   "t": "2026-12-30T18:30",
+   "single": true
+  },
+  {
+   "t": "2026-12-31T10:30",
+   "single": false
+  },
+  {
+   "t": "2027-01-02T10:30",
+   "single": false
+  },
+  {
+   "t": "2027-01-02T14:30",
+   "single": false
+  }
+ ],
+ "brief": [
+  [
+   "budget",
+   "Around 35,000 baht a month"
+  ],
+  [
+   "area",
+   "Ekkamai and Thonglor"
+  ]
+ ],
+ "client_type": "expat_working",
+ "video_option": false
+}
