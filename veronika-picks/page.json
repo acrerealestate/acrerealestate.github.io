@@ -1,0 +1,258 @@
+{
+ "name": "Veronika",
+ "lang": "en",
+ "units": [
+  {
+   "name": "Park Origin Thonglor",
+   "area": "Thonglor",
+   "price": "37,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 32
+   },
+   "highlights": [
+    "Near BTS Thong Lo",
+    "Fully furnished, move in ready",
+    "1 year lease"
+   ],
+   "photos": [
+    {
+     "f": "u1_1.jpg",
+     "w": 1108,
+     "h": 1477
+    },
+    {
+     "f": "u1_2.jpg",
+     "w": 1108,
+     "h": 1477
+    },
+    {
+     "f": "u1_3.jpg",
+     "w": 1108,
+     "h": 1477
+    },
+    {
+     "f": "u1_4.jpg",
+     "w": 1108,
+     "h": 1477
+    },
+    {
+     "f": "u1_5.jpg",
+     "w": 1108,
+     "h": 1477
+    }
+   ],
+   "pick": true
+  },
+  {
+   "name": "Siri at Sukhumvit",
+   "area": "Thonglor",
+   "price": "35,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 52
+   },
+   "highlights": [
+    "52 sqm, the biggest of the 5",
+    "Near BTS Thong Lo",
+    "1 year lease"
+   ],
+   "photos": [
+    {
+     "f": "u2_1.jpg",
+     "w": 526,
+     "h": 697
+    },
+    {
+     "f": "u2_2.jpg",
+     "w": 449,
+     "h": 590
+    },
+    {
+     "f": "u2_3.jpg",
+     "w": 453,
+     "h": 590
+    },
+    {
+     "f": "u2_4.jpg",
+     "w": 447,
+     "h": 590
+    },
+    {
+     "f": "u2_5.jpg",
+     "w": 446,
+     "h": 590
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "Noble Form Thonglor",
+   "area": "Thonglor",
+   "price": "31,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 33
+   },
+   "highlights": [
+    "Work desk by the window",
+    "Dining table for four",
+    "Under your budget"
+   ],
+   "photos": [
+    {
+     "f": "u3_1.jpg",
+     "w": 1108,
+     "h": 1477
+    },
+    {
+     "f": "u3_2.jpg",
+     "w": 1108,
+     "h": 1477
+    },
+    {
+     "f": "u3_3.jpg",
+     "w": 1108,
+     "h": 1477
+    },
+    {
+     "f": "u3_4.jpg",
+     "w": 1108,
+     "h": 1477
+    },
+    {
+     "f": "u3_5.jpg",
+     "w": 1108,
+     "h": 1477
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "Culture Thonglor",
+   "area": "Thonglor",
+   "price": "30,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 31.5
+   },
+   "highlights": [
+    "250 m to BTS Thong Lo",
+    "Washer and dryer",
+    "Separate living area"
+   ],
+   "photos": [
+    {
+     "f": "u4_1.jpg",
+     "w": 1448,
+     "h": 1086
+    },
+    {
+     "f": "u4_2.jpg",
+     "w": 1028,
+     "h": 1370
+    },
+    {
+     "f": "u4_3.jpg",
+     "w": 1448,
+     "h": 1086
+    },
+    {
+     "f": "u4_4.jpg",
+     "w": 1447,
+     "h": 1087
+    },
+    {
+     "f": "u4_5.jpg",
+     "w": 1448,
+     "h": 1086
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "Chapter Thonglor 25",
+   "area": "Thonglor",
+   "price": "26,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 35
+   },
+   "highlights": [
+    "Free shuttle to BTS Thong Lo",
+    "Closed kitchen, washer dryer in the unit",
+    "Pool, gym, sauna and rooftop garden"
+   ],
+   "photos": [
+    {
+     "f": "u5_1.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u5_2.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u5_3.jpg",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "f": "u5_4.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u5_5.jpg",
+     "w": 1600,
+     "h": 1200
+    }
+   ],
+   "pick": false
+  }
+ ],
+ "wa": "66949937880",
+ "line": "https://line.me/R/ti/p/@194ecehr",
+ "slots": [
+  {
+   "t": "2026-12-30T18:30",
+   "single": true
+  },
+  {
+   "t": "2026-12-31T10:30",
+   "single": false
+  },
+  {
+   "t": "2027-01-02T10:30",
+   "single": false
+  },
+  {
+   "t": "2027-01-02T14:30",
+   "single": false
+  }
+ ],
+ "brief": [
+  [
+   "budget",
+   "35,000 baht a month"
+  ],
+  [
+   "area",
+   "Thonglor"
+  ]
+ ],
+ "client_type": "expat_working",
+ "video_option": false
+}
