@@ -1,0 +1,180 @@
+{
+ "name": "Helena",
+ "lang": "en",
+ "units": [
+  {
+   "name": "Saladaeng Residences",
+   "area": "Sala Daeng",
+   "price": "45,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 61
+   },
+   "highlights": [
+    "61 sqm, a big 1 bed",
+    "Large windows in the living room and bedroom",
+    "Separate dining area next to the kitchen"
+   ],
+   "photos": [
+    {
+     "f": "u1_1.jpg",
+     "w": 960,
+     "h": 640
+    },
+    {
+     "f": "u1_2.jpg",
+     "w": 960,
+     "h": 640
+    },
+    {
+     "f": "u1_3.jpg",
+     "w": 960,
+     "h": 640
+    },
+    {
+     "f": "u1_4.jpg",
+     "w": 960,
+     "h": 640
+    },
+    {
+     "f": "u1_5.jpg",
+     "w": 960,
+     "h": 640
+    },
+    {
+     "f": "u1_6.jpg",
+     "w": 960,
+     "h": 640
+    },
+    {
+     "f": "u1_7.jpg",
+     "w": 960,
+     "h": 640
+    }
+   ],
+   "pick": true
+  },
+  {
+   "name": "The Address Sathorn",
+   "area": "Sathorn",
+   "price": "50,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 2,
+    "baths": 2,
+    "sqm": 74
+   },
+   "highlights": [
+    "Next to BTS Saint Louis",
+    "High floor with a panoramic city view",
+    "Fully furnished, parking included"
+   ],
+   "photos": [
+    {
+     "f": "u2_1.jpg",
+     "w": 526,
+     "h": 934
+    },
+    {
+     "f": "u2_2.jpg",
+     "w": 332,
+     "h": 590
+    },
+    {
+     "f": "u2_3.jpg",
+     "w": 332,
+     "h": 590
+    },
+    {
+     "f": "u2_4.jpg",
+     "w": 332,
+     "h": 590
+    },
+    {
+     "f": "u2_5.jpg",
+     "w": 332,
+     "h": 590
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "Waterford Diamond",
+   "area": "Phrom Phong",
+   "price": "47,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 2,
+    "baths": 1,
+    "sqm": 83
+   },
+   "highlights": [
+    "The biggest of the 3, about 83 sqm",
+    "2 bedrooms plus an extra room",
+    "High floor on Sukhumvit 30/1"
+   ],
+   "photos": [
+    {
+     "f": "u3_1.jpg",
+     "w": 720,
+     "h": 528
+    },
+    {
+     "f": "u3_2.jpg",
+     "w": 590,
+     "h": 434
+    },
+    {
+     "f": "u3_3.jpg",
+     "w": 590,
+     "h": 432
+    },
+    {
+     "f": "u3_4.jpg",
+     "w": 590,
+     "h": 423
+    },
+    {
+     "f": "u3_5.jpg",
+     "w": 590,
+     "h": 432
+    }
+   ],
+   "pick": false
+  }
+ ],
+ "wa": "66949937880",
+ "line": "https://line.me/R/ti/p/@194ecehr",
+ "slots": [
+  {
+   "t": "2026-12-30T10:30",
+   "single": false
+  },
+  {
+   "t": "2026-12-30T14:30",
+   "single": false
+  },
+  {
+   "t": "2026-12-31T14:30",
+   "single": false
+  },
+  {
+   "t": "2027-01-01T10:30",
+   "single": false
+  }
+ ],
+ "brief": [
+  [
+   "budget",
+   "35,000 to 50,000 baht a month"
+  ],
+  [
+   "area",
+   "Sala Daeng, Sathorn, Phrom Phong and nearby"
+  ]
+ ],
+ "client_type": "relocating",
+ "video_option": false
+}
