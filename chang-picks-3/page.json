@@ -1,0 +1,173 @@
+{
+ "name": "",
+ "lang": "zh",
+ "units": [
+  {
+   "name": "Supalai Premier Narathiwas-Sathorn",
+   "area": "沙吞 拉玛三",
+   "price": "28,000",
+   "unit": "泰铢/月",
+   "spec": {
+    "beds": 2,
+    "baths": 2,
+    "sqm": 87,
+    "floor": 23
+   },
+   "highlights": [
+    "87 平 三套里空间最大",
+    "两卫 带浴缸",
+    "对面就是 Central 拉玛三"
+   ],
+   "photos": [
+    {
+     "f": "u1_1.jpg",
+     "w": 1600,
+     "h": 1202
+    },
+    {
+     "f": "u1_2.jpg",
+     "w": 1447,
+     "h": 1087
+    },
+    {
+     "f": "u1_3.jpg",
+     "w": 1087,
+     "h": 1447
+    },
+    {
+     "f": "u1_4.jpg",
+     "w": 1447,
+     "h": 1087
+    },
+    {
+     "f": "u1_5.jpg",
+     "w": 1477,
+     "h": 1108
+    }
+   ],
+   "pick": true
+  },
+  {
+   "name": "NUE District R9",
+   "area": "拉玛九",
+   "price": "26,000",
+   "unit": "泰铢/月",
+   "spec": {
+    "beds": 2,
+    "baths": 1,
+    "sqm": 36,
+    "floor": 28
+   },
+   "highlights": [
+    "离 MRT 拉玛九 350 米",
+    "厨房带中岛和餐桌",
+    "家具家电齐全 拎包入住"
+   ],
+   "photos": [
+    {
+     "f": "u2_1.jpg",
+     "w": 590,
+     "h": 443
+    },
+    {
+     "f": "u2_2.jpg",
+     "w": 590,
+     "h": 443
+    },
+    {
+     "f": "u2_3.jpg",
+     "w": 590,
+     "h": 443
+    },
+    {
+     "f": "u2_4.jpg",
+     "w": 590,
+     "h": 443
+    },
+    {
+     "f": "u2_5.jpg",
+     "w": 443,
+     "h": 590
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "Vtara 36",
+   "area": "素坤逸 36 巷 通罗",
+   "price": "30,000",
+   "unit": "泰铢/月",
+   "spec": {
+    "beds": 2,
+    "baths": 2,
+    "sqm": 63,
+    "floor": 3
+   },
+   "highlights": [
+    "刚翻新 家具家电齐全",
+    "两房两卫 63 平",
+    "窗外是泳池"
+   ],
+   "photos": [
+    {
+     "f": "u3_1.jpg",
+     "w": 590,
+     "h": 443
+    },
+    {
+     "f": "u3_2.jpg",
+     "w": 590,
+     "h": 443
+    },
+    {
+     "f": "u3_3.jpg",
+     "w": 590,
+     "h": 443
+    },
+    {
+     "f": "u3_4.jpg",
+     "w": 590,
+     "h": 443
+    },
+    {
+     "f": "u3_5.jpg",
+     "w": 590,
+     "h": 443
+    }
+   ],
+   "pick": false
+  }
+ ],
+ "wa": "66949937880",
+ "line": "https://line.me/R/ti/p/@194ecehr",
+ "slots": [
+  {
+   "t": "2026-12-31T10:30",
+   "single": false
+  },
+  {
+   "t": "2026-12-31T14:30",
+   "single": false
+  },
+  {
+   "t": "2027-01-01T10:30",
+   "single": false
+  },
+  {
+   "t": "2027-01-01T14:30",
+   "single": false
+  }
+ ],
+ "brief": [
+  [
+   "budget",
+   "月租 2 到 3 万泰铢"
+  ],
+  [
+   "area",
+   "曼谷市中心"
+  ]
+ ],
+ "client_type": "relocating",
+ "video_option": true
+}
