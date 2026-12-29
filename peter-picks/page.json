@@ -1,0 +1,460 @@
+{
+ "name": "Peter",
+ "lang": "en",
+ "units": [
+  {
+   "name": "Quattro by Sansiri",
+   "area": "Thonglor",
+   "price": "60,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 2,
+    "sqm": 85,
+    "floor": 27
+   },
+   "highlights": [
+    "85 sqm with two double bedrooms",
+    "Open kitchen and a dining area",
+    "Fully furnished"
+   ],
+   "photos": [
+    {
+     "f": "u1_1.jpg",
+     "w": 1024,
+     "h": 768
+    },
+    {
+     "f": "u1_2.jpg",
+     "w": 1024,
+     "h": 768
+    },
+    {
+     "f": "u1_3.jpg",
+     "w": 1024,
+     "h": 768
+    },
+    {
+     "f": "u1_4.jpg",
+     "w": 1024,
+     "h": 768
+    },
+    {
+     "f": "u1_5.jpg",
+     "w": 1024,
+     "h": 768
+    },
+    {
+     "f": "u1_6.jpg",
+     "w": 1024,
+     "h": 768
+    },
+    {
+     "f": "u1_8.jpg",
+     "w": 1024,
+     "h": 768
+    },
+    {
+     "f": "u1_9.jpg",
+     "w": 768,
+     "h": 1024
+    }
+   ],
+   "pick": true,
+   "ll": [
+    13.727582,
+    100.581598
+   ],
+   "around": [
+    [
+     "transit",
+     "Thong Lo BTS",
+     742,
+     "walk"
+    ],
+    [
+     "supermarket",
+     "Foodland",
+     524,
+     "road"
+    ],
+    [
+     "school",
+     "Wells International School",
+     1511,
+     "road"
+    ],
+    [
+     "hospital",
+     "Samitivej Sukhumvit Hospital",
+     1386,
+     "road"
+    ],
+    [
+     "park",
+     "Benchasiri Park",
+     1580,
+     "line"
+    ],
+    [
+     "mall",
+     "Market Place Thonglor",
+     918,
+     "road"
+    ],
+    [
+     "expressway",
+     "Phra Khanong",
+     3713,
+     "road"
+    ]
+   ]
+  },
+  {
+   "name": "Richmond Palace",
+   "area": "Phrom Phong, Sukhumvit 43",
+   "price": "70,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 3,
+    "baths": 3,
+    "sqm": 164,
+    "floor": 11
+   },
+   "highlights": [
+    "3 bedrooms and 3 balconies",
+    "Bathroom with a bathtub",
+    "Washer, dryer and oven included"
+   ],
+   "photos": [
+    {
+     "f": "u2_1.jpg",
+     "w": 590,
+     "h": 332
+    },
+    {
+     "f": "u2_2.jpg",
+     "w": 590,
+     "h": 332
+    },
+    {
+     "f": "u2_3.jpg",
+     "w": 590,
+     "h": 332
+    },
+    {
+     "f": "u2_4.jpg",
+     "w": 590,
+     "h": 332
+    },
+    {
+     "f": "u2_5.jpg",
+     "w": 590,
+     "h": 332
+    }
+   ],
+   "pick": false,
+   "ll": [
+    13.732169,
+    100.574331
+   ],
+   "around": [
+    [
+     "transit",
+     "Phrom Phong BTS",
+     1147,
+     "walk"
+    ],
+    [
+     "supermarket",
+     "UFM Fuji",
+     1243,
+     "road"
+    ],
+    [
+     "school",
+     "Wells International School",
+     986,
+     "road"
+    ],
+    [
+     "hospital",
+     "Samitivej Sukhumvit Hospital",
+     1685,
+     "road"
+    ],
+    [
+     "park",
+     "Benchasiri Park",
+     784,
+     "line"
+    ],
+    [
+     "mall",
+     "Emporium Bangkok",
+     1529,
+     "road"
+    ],
+    [
+     "expressway",
+     "At Narong",
+     3984,
+     "road"
+    ]
+   ]
+  },
+  {
+   "name": "39 by Sansiri",
+   "area": "Phrom Phong, Sukhumvit 39",
+   "price": "58,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 2,
+    "sqm": 81,
+    "floor": 20
+   },
+   "highlights": [
+    "Bathtub by the window",
+    "Work desk in both bedrooms",
+    "Living room open to the kitchen"
+   ],
+   "photos": [
+    {
+     "f": "u3_1.jpg",
+     "w": 1479,
+     "h": 1109
+    },
+    {
+     "f": "u3_2.jpg",
+     "w": 1479,
+     "h": 1109
+    },
+    {
+     "f": "u3_3.jpg",
+     "w": 1479,
+     "h": 1109
+    },
+    {
+     "f": "u3_4.jpg",
+     "w": 1479,
+     "h": 1109
+    },
+    {
+     "f": "u3_5.jpg",
+     "w": 1479,
+     "h": 1109
+    },
+    {
+     "f": "u3_6.jpg",
+     "w": 1109,
+     "h": 1479
+    },
+    {
+     "f": "u3_7.jpg",
+     "w": 1479,
+     "h": 1109
+    },
+    {
+     "f": "u3_8.jpg",
+     "w": 1479,
+     "h": 1109
+    },
+    {
+     "f": "u3_9.jpg",
+     "w": 1479,
+     "h": 1109
+    },
+    {
+     "f": "u3_10.jpg",
+     "w": 1109,
+     "h": 1479
+    },
+    {
+     "f": "u3_11.jpg",
+     "w": 1479,
+     "h": 1109
+    },
+    {
+     "f": "u3_12.jpg",
+     "w": 1109,
+     "h": 1479
+    }
+   ],
+   "pick": false,
+   "ll": [
+    13.731766,
+    100.570231
+   ],
+   "around": [
+    [
+     "transit",
+     "Phrom Phong BTS",
+     343,
+     "walk"
+    ],
+    [
+     "supermarket",
+     "UFM Fuji",
+     1049,
+     "road"
+    ],
+    [
+     "school",
+     "Wells International School",
+     1223,
+     "road"
+    ],
+    [
+     "hospital",
+     "Samitivej Sukhumvit Hospital",
+     1312,
+     "road"
+    ],
+    [
+     "park",
+     "Benchasiri Park",
+     348,
+     "line"
+    ],
+    [
+     "mall",
+     "Emporium Bangkok",
+     1048,
+     "road"
+    ],
+    [
+     "expressway",
+     "At Narong",
+     4369,
+     "road"
+    ]
+   ]
+  },
+  {
+   "name": "The Empire Place Sathorn",
+   "area": "Sathorn, near BTS Chong Nonsi",
+   "price": "55,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 2,
+    "baths": 2,
+    "sqm": 96,
+    "floor": 11
+   },
+   "highlights": [
+    "96 sqm with a separate dining area",
+    "City view from the living room",
+    "1 year lease"
+   ],
+   "photos": [
+    {
+     "f": "u4_1.jpg",
+     "w": 590,
+     "h": 432
+    },
+    {
+     "f": "u4_2.jpg",
+     "w": 590,
+     "h": 435
+    },
+    {
+     "f": "u4_3.jpg",
+     "w": 590,
+     "h": 427
+    },
+    {
+     "f": "u4_4.jpg",
+     "w": 590,
+     "h": 432
+    },
+    {
+     "f": "u4_5.jpg",
+     "w": 590,
+     "h": 429
+    }
+   ],
+   "pick": false,
+   "ll": [
+    13.719023,
+    100.530729
+   ],
+   "around": [
+    [
+     "transit",
+     "Chong Nonsi BTS",
+     900,
+     "walk"
+    ],
+    [
+     "supermarket",
+     "Foodland",
+     1977,
+     "road"
+    ],
+    [
+     "school",
+     "Shrewsbury International School Bangkok",
+     3404,
+     "road"
+    ],
+    [
+     "hospital",
+     "Saint Louis Hospital",
+     1169,
+     "road"
+    ],
+    [
+     "park",
+     "Chaloem Phrakiat 80 Phansa Park",
+     1275,
+     "line"
+    ],
+    [
+     "mall",
+     "Silom Complex",
+     1917,
+     "road"
+    ],
+    [
+     "expressway",
+     "Sathon",
+     1847,
+     "road"
+    ]
+   ]
+  }
+ ],
+ "wa": "66949937880",
+ "line": "https://line.me/R/ti/p/@194ecehr",
+ "slots": [
+  {
+   "t": "2026-12-31T18:30",
+   "single": true
+  },
+  {
+   "t": "2027-01-01T10:30",
+   "single": false
+  },
+  {
+   "t": "2027-01-02T10:30",
+   "single": false
+  },
+  {
+   "t": "2027-01-02T14:30",
+   "single": false
+  }
+ ],
+ "brief": [
+  [
+   "budget",
+   "45,000 to 65,000 baht a month"
+  ],
+  [
+   "area",
+   "Ekkamai to Chong Nonsi"
+  ]
+ ],
+ "client_type": "expat_working",
+ "video_option": false,
+ "map": true,
+ "anchors": []
+}

@@ -1,0 +1,167 @@
+{
+ "name": "Tommy",
+ "lang": "en",
+ "units": [
+  {
+   "name": "Noble Remix",
+   "area": "Thonglor",
+   "price": "27,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 45,
+    "floor": 8
+   },
+   "highlights": [
+    "Close to BTS Thong Lo",
+    "Bathroom with a bathtub",
+    "Outdoor pool"
+   ],
+   "photos": [
+    {
+     "f": "u1_1.jpg",
+     "w": 588,
+     "h": 350
+    },
+    {
+     "f": "u1_2.jpg",
+     "w": 447,
+     "h": 590
+    },
+    {
+     "f": "u1_3.jpg",
+     "w": 455,
+     "h": 590
+    },
+    {
+     "f": "u1_4.jpg",
+     "w": 590,
+     "h": 393
+    },
+    {
+     "f": "u1_5.jpg",
+     "w": 811,
+     "h": 540
+    }
+   ],
+   "pick": true
+  },
+  {
+   "name": "Noble Remix",
+   "area": "Thonglor",
+   "price": "28,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 42
+   },
+   "highlights": [
+    "Direct link to BTS Thong Lo",
+    "Bathroom with a bathtub",
+    "Sofa, work desk and dining table"
+   ],
+   "photos": [
+    {
+     "f": "u2_1.jpg",
+     "w": 1440,
+     "h": 960
+    },
+    {
+     "f": "u2_2.jpg",
+     "w": 1600,
+     "h": 1066
+    },
+    {
+     "f": "u2_3.jpg",
+     "w": 1440,
+     "h": 960
+    },
+    {
+     "f": "u2_4.jpg",
+     "w": 1440,
+     "h": 960
+    },
+    {
+     "f": "u2_5.jpg",
+     "w": 1440,
+     "h": 960
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "Noble Remix",
+   "area": "Thonglor",
+   "price": "28,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 45,
+    "floor": 17
+   },
+   "highlights": [
+    "Bright open layout, bed and living in one space",
+    "Fully furnished",
+    "1 year lease"
+   ],
+   "photos": [
+    {
+     "f": "u3_1.jpg",
+     "w": 1000,
+     "h": 750
+    },
+    {
+     "f": "u3_2.jpg",
+     "w": 1000,
+     "h": 750
+    },
+    {
+     "f": "u3_3.jpg",
+     "w": 1000,
+     "h": 750
+    },
+    {
+     "f": "u3_4.jpg",
+     "w": 1000,
+     "h": 750
+    }
+   ],
+   "pick": false
+  }
+ ],
+ "wa": "66949937880",
+ "line": "https://line.me/R/ti/p/@194ecehr",
+ "slots": [
+  {
+   "t": "2026-12-31T18:30",
+   "single": true
+  },
+  {
+   "t": "2027-01-01T10:30",
+   "single": false
+  },
+  {
+   "t": "2027-01-02T10:30",
+   "single": false
+  },
+  {
+   "t": "2027-01-02T14:30",
+   "single": false
+  }
+ ],
+ "brief": [
+  [
+   "budget",
+   "35,000 to 50,000 baht a month"
+  ],
+  [
+   "area",
+   "Noble Remix, Thonglor"
+  ]
+ ],
+ "client_type": "expat_working",
+ "video_option": false
+}

@@ -1,0 +1,215 @@
+{
+ "name": "Garam",
+ "lang": "en",
+ "units": [
+  {
+   "name": "Noble Form Thonglor",
+   "area": "Thonglor",
+   "price": "31,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 1,
+    "sqm": 33,
+    "floor": 14
+   },
+   "highlights": [
+    "Newer building, completed in 2024",
+    "The Commons Thonglor is nearby",
+    "Dining table for four"
+   ],
+   "photos": [
+    {
+     "f": "u1_1.jpg",
+     "w": 1108,
+     "h": 1477
+    },
+    {
+     "f": "u1_2.jpg",
+     "w": 1108,
+     "h": 1477
+    },
+    {
+     "f": "u1_3.jpg",
+     "w": 1108,
+     "h": 1477
+    },
+    {
+     "f": "u1_4.jpg",
+     "w": 1108,
+     "h": 1477
+    },
+    {
+     "f": "u1_5.jpg",
+     "w": 1108,
+     "h": 1477
+    }
+   ],
+   "pick": true
+  },
+  {
+   "name": "Culture Thonglor",
+   "area": "Thonglor, Sukhumvit 59",
+   "price": "30,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 31.5
+   },
+   "highlights": [
+    "Close to BTS Thong Lo",
+    "Separate living area",
+    "Washer and dryer included"
+   ],
+   "photos": [
+    {
+     "f": "u2_1.jpg",
+     "w": 1447,
+     "h": 1087
+    },
+    {
+     "f": "u2_2.jpg",
+     "w": 1448,
+     "h": 1086
+    },
+    {
+     "f": "u2_3.jpg",
+     "w": 1028,
+     "h": 1370
+    },
+    {
+     "f": "u2_4.jpg",
+     "w": 1448,
+     "h": 1086
+    },
+    {
+     "f": "u2_5.jpg",
+     "w": 1448,
+     "h": 1086
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "Siri at Sukhumvit",
+   "area": "By BTS Thong Lo",
+   "price": "35,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 52,
+    "floor": 18
+   },
+   "highlights": [
+    "52 sqm, big for a 1 bed",
+    "Close to BTS Thong Lo",
+    "1 year lease"
+   ],
+   "photos": [
+    {
+     "f": "u3_1.jpg",
+     "w": 1080,
+     "h": 1431
+    },
+    {
+     "f": "u3_2.jpg",
+     "w": 960,
+     "h": 1251
+    },
+    {
+     "f": "u3_3.jpg",
+     "w": 960,
+     "h": 1262
+    },
+    {
+     "f": "u3_4.jpg",
+     "w": 960,
+     "h": 1267
+    },
+    {
+     "f": "u3_5.jpg",
+     "w": 960,
+     "h": 1269
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "Rhythm Ekkamai Estate",
+   "area": "Ekkamai, next to Thonglor",
+   "price": "36,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 35
+   },
+   "highlights": [
+    "Wifi included in the rent",
+    "Pool, onsen and co working space",
+    "Shuttle to BTS Ekkamai and Thong Lo"
+   ],
+   "photos": [
+    {
+     "f": "u4_1.jpg",
+     "w": 1086,
+     "h": 1448
+    },
+    {
+     "f": "u4_2.jpg",
+     "w": 1086,
+     "h": 1448
+    },
+    {
+     "f": "u4_3.jpg",
+     "w": 1086,
+     "h": 1448
+    },
+    {
+     "f": "u4_4.jpg",
+     "w": 1086,
+     "h": 1448
+    },
+    {
+     "f": "u4_5.jpg",
+     "w": 1086,
+     "h": 1448
+    }
+   ],
+   "pick": false
+  }
+ ],
+ "wa": "66949937880",
+ "line": "https://line.me/R/ti/p/@194ecehr",
+ "slots": [
+  {
+   "t": "2026-12-31T18:30",
+   "single": true
+  },
+  {
+   "t": "2027-01-01T10:30",
+   "single": false
+  },
+  {
+   "t": "2027-01-02T10:30",
+   "single": false
+  },
+  {
+   "t": "2027-01-02T14:30",
+   "single": false
+  }
+ ],
+ "brief": [
+  [
+   "budget",
+   "35,000 baht a month"
+  ],
+  [
+   "area",
+   "Thonglor"
+  ]
+ ],
+ "client_type": "expat_working",
+ "video_option": false
+}
