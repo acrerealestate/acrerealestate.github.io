@@ -1,0 +1,268 @@
+{
+ "name": "Alfred",
+ "lang": "en",
+ "units": [
+  {
+   "name": "Ashton Asoke",
+   "area": "Asoke",
+   "price": "50,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 2,
+    "baths": 1,
+    "sqm": 47,
+    "floor": 29
+   },
+   "highlights": [
+    "Next to BTS Asok and MRT Sukhumvit",
+    "Corner home with views on 3 sides",
+    "Bathtub and curved glass windows"
+   ],
+   "photos": [
+    {
+     "f": "u1_1.jpg",
+     "w": 590,
+     "h": 392
+    },
+    {
+     "f": "u1_2.jpg",
+     "w": 590,
+     "h": 392
+    },
+    {
+     "f": "u1_3.jpg",
+     "w": 590,
+     "h": 392
+    },
+    {
+     "f": "u1_4.jpg",
+     "w": 590,
+     "h": 392
+    },
+    {
+     "f": "u1_5.jpg",
+     "w": 590,
+     "h": 392
+    }
+   ],
+   "pick": true,
+   "building": "Ashton Asoke"
+  },
+  {
+   "name": "Sukhumvit Suite",
+   "area": "Sukhumvit 13, between Nana and Asoke",
+   "price": "38,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 52,
+    "floor": 27
+   },
+   "highlights": [
+    "Fully renovated, designer interior",
+    "Work desk by the window with a skyline view",
+    "7 to 8 minute walk to BTS Nana"
+   ],
+   "photos": [
+    {
+     "f": "u2_1.jpg",
+     "w": 960,
+     "h": 720
+    },
+    {
+     "f": "u2_2.jpg",
+     "w": 1500,
+     "h": 1125
+    },
+    {
+     "f": "u2_3.jpg",
+     "w": 960,
+     "h": 720
+    },
+    {
+     "f": "u2_4.jpg",
+     "w": 1500,
+     "h": 1125
+    },
+    {
+     "f": "u2_5.jpg",
+     "w": 1500,
+     "h": 1125
+    }
+   ],
+   "pick": false,
+   "building": "Sukhumvit Suite"
+  },
+  {
+   "name": "Edge by Sansiri Sukhumvit 23",
+   "area": "Asoke",
+   "price": "40,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 48,
+    "floor": 19
+   },
+   "highlights": [
+    "Big corner 1 bed",
+    "Close to BTS Asok and MRT Sukhumvit",
+    "Near Terminal 21"
+   ],
+   "photos": [
+    {
+     "f": "u3_1.jpg",
+     "w": 640,
+     "h": 511
+    },
+    {
+     "f": "u3_2.jpg",
+     "w": 443,
+     "h": 590
+    },
+    {
+     "f": "u3_3.jpg",
+     "w": 590,
+     "h": 437
+    },
+    {
+     "f": "u3_4.jpg",
+     "w": 590,
+     "h": 445
+    },
+    {
+     "f": "u3_5.jpg",
+     "w": 443,
+     "h": 590
+    }
+   ],
+   "pick": false,
+   "building": "Edge by Sansiri Sukhumvit 23"
+  },
+  {
+   "name": "Ashton Asoke",
+   "area": "Asoke",
+   "price": "36,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 36,
+    "floor": 16
+   },
+   "highlights": [
+    "About 230 m to the MRT",
+    "Corner unit with a curved glass window",
+    "Balcony with a garden and city view"
+   ],
+   "photos": [
+    {
+     "f": "u4_1.jpg",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "f": "u4_2.jpg",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "f": "u4_3.jpg",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "f": "u4_4.jpg",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "f": "u4_5.jpg",
+     "w": 1200,
+     "h": 1600
+    }
+   ],
+   "pick": false,
+   "building": "Ashton Asoke"
+  },
+  {
+   "name": "Wind Sukhumvit 23",
+   "area": "Asoke",
+   "price": "50,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 2,
+    "baths": 2,
+    "sqm": 77,
+    "floor": 7
+   },
+   "highlights": [
+    "Newly renovated, new bathrooms and air con",
+    "Walk in closet and a storage room",
+    "Pool, gym, steam and sauna"
+   ],
+   "photos": [
+    {
+     "f": "u5_1.jpg",
+     "w": 1320,
+     "h": 959
+    },
+    {
+     "f": "u5_2.jpg",
+     "w": 1309,
+     "h": 960
+    },
+    {
+     "f": "u5_3.jpg",
+     "w": 1320,
+     "h": 959
+    },
+    {
+     "f": "u5_4.jpg",
+     "w": 1316,
+     "h": 960
+    },
+    {
+     "f": "u5_5.jpg",
+     "w": 1302,
+     "h": 960
+    }
+   ],
+   "pick": false,
+   "building": "Wind Sukhumvit 23"
+  }
+ ],
+ "wa": "66949937880",
+ "line": "https://line.me/R/ti/p/@194ecehr",
+ "slots": [
+  {
+   "t": "2026-12-31T18:30",
+   "single": true
+  },
+  {
+   "t": "2027-01-01T10:30",
+   "single": false
+  },
+  {
+   "t": "2027-01-02T10:30",
+   "single": false
+  },
+  {
+   "t": "2027-01-02T14:30",
+   "single": false
+  }
+ ],
+ "brief": [
+  [
+   "budget",
+   "35,000 to 50,000 baht a month"
+  ],
+  [
+   "area",
+   "Around Asoke"
+  ]
+ ],
+ "client_type": "expat_working",
+ "video_option": false
+}
