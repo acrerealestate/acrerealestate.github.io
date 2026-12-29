@@ -1,0 +1,310 @@
+{
+ "name": "Jameson",
+ "lang": "en",
+ "units": [
+  {
+   "name": "MUNIQ Langsuan",
+   "area": "Langsuan",
+   "price": "110,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 2,
+    "baths": 3,
+    "sqm": 86,
+    "floor": 10
+   },
+   "highlights": [
+    "Sky lounge, pool, gym and garden",
+    "Curved sofa and a full dining set",
+    "About 600 m to Lumpini Park"
+   ],
+   "photos": [
+    {
+     "f": "u1_1.jpg",
+     "w": 590,
+     "h": 443
+    },
+    {
+     "f": "u1_2.jpg",
+     "w": 590,
+     "h": 443
+    },
+    {
+     "f": "u1_3.jpg",
+     "w": 590,
+     "h": 443
+    },
+    {
+     "f": "u1_4.jpg",
+     "w": 590,
+     "h": 443
+    },
+    {
+     "f": "u1_5.jpg",
+     "w": 443,
+     "h": 590
+    }
+   ],
+   "pick": false,
+   "ll": [
+    13.735078,
+    100.544223
+   ],
+   "around": [
+    [
+     "transit",
+     "Ratchadamri BTS",
+     1225,
+     "walk"
+    ],
+    [
+     "supermarket",
+     "Villa Market",
+     747,
+     "road"
+    ],
+    [
+     "school",
+     "Garden International School Bangkok",
+     2973,
+     "road"
+    ],
+    [
+     "hospital",
+     "BNH Hospital",
+     2558,
+     "road"
+    ],
+    [
+     "park",
+     "Lumphini Park",
+     582,
+     "line"
+    ],
+    [
+     "mall",
+     "Gaysorn Amarin",
+     1511,
+     "road"
+    ],
+    [
+     "expressway",
+     "Rama IV",
+     2154,
+     "road"
+    ]
+   ]
+  },
+  {
+   "name": "EI8HTEEN SEVEN One Bangkok",
+   "area": "Wireless Road, Lumpini",
+   "price": "220,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 2,
+    "baths": 3,
+    "sqm": 125
+   },
+   "highlights": [
+    "Wide city and park view",
+    "Direct access to One Bangkok",
+    "Bathtub by the window, kitchen with an island"
+   ],
+   "photos": [
+    {
+     "f": "u2_1.jpg",
+     "w": 1200,
+     "h": 893
+    },
+    {
+     "f": "u2_2.jpg",
+     "w": 1280,
+     "h": 960
+    },
+    {
+     "f": "u2_3.jpg",
+     "w": 1195,
+     "h": 896
+    },
+    {
+     "f": "u2_4.jpg",
+     "w": 960,
+     "h": 1280
+    },
+    {
+     "f": "u2_5.jpg",
+     "w": 1280,
+     "h": 960
+    }
+   ],
+   "pick": false,
+   "ll": [
+    13.7271,
+    100.546766
+   ],
+   "around": [
+    [
+     "transit",
+     "Lumphini MRT",
+     668,
+     "walk"
+    ],
+    [
+     "supermarket",
+     "Tops",
+     1610,
+     "road"
+    ],
+    [
+     "school",
+     "Garden International School Bangkok",
+     2232,
+     "road"
+    ],
+    [
+     "hospital",
+     "BNH Hospital",
+     1818,
+     "road"
+    ],
+    [
+     "park",
+     "Lumphini Park",
+     668,
+     "line"
+    ],
+    [
+     "expressway",
+     "Rama IV",
+     1413,
+     "road"
+    ]
+   ]
+  },
+  {
+   "name": "Sindhorn Residence",
+   "area": "Langsuan",
+   "price": "160,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 2,
+    "sqm": 111
+   },
+   "highlights": [
+    "Private balcony with treetop views",
+    "Freestanding bathtub by the window",
+    "25 m saltwater pool, sauna and steam"
+   ],
+   "photos": [
+    {
+     "f": "u3_1.jpg",
+     "w": 472,
+     "h": 590
+    },
+    {
+     "f": "u3_2.jpg",
+     "w": 472,
+     "h": 590
+    },
+    {
+     "f": "u3_3.jpg",
+     "w": 472,
+     "h": 590
+    },
+    {
+     "f": "u3_4.jpg",
+     "w": 472,
+     "h": 590
+    },
+    {
+     "f": "u3_5.jpg",
+     "w": 472,
+     "h": 590
+    }
+   ],
+   "pick": false,
+   "ll": [
+    13.738656,
+    100.543785
+   ],
+   "around": [
+    [
+     "transit",
+     "Chit Lom BTS",
+     831,
+     "walk"
+    ],
+    [
+     "supermarket",
+     "Villa Market",
+     310,
+     "road"
+    ],
+    [
+     "school",
+     "NIST International School",
+     4806,
+     "road"
+    ],
+    [
+     "hospital",
+     "BNH Hospital",
+     2361,
+     "road"
+    ],
+    [
+     "park",
+     "Lumphini Park",
+     938,
+     "line"
+    ],
+    [
+     "mall",
+     "Gaysorn Amarin",
+     1268,
+     "road"
+    ],
+    [
+     "expressway",
+     "Rama IV",
+     2650,
+     "road"
+    ]
+   ]
+  }
+ ],
+ "wa": "66949937880",
+ "line": "https://line.me/R/ti/p/@194ecehr",
+ "slots": [
+  {
+   "t": "2026-12-31T18:30",
+   "single": true
+  },
+  {
+   "t": "2027-01-01T10:30",
+   "single": false
+  },
+  {
+   "t": "2027-01-02T10:30",
+   "single": false
+  },
+  {
+   "t": "2027-01-02T14:30",
+   "single": false
+  }
+ ],
+ "brief": [
+  [
+   "budget",
+   "100,000 baht a month and up"
+  ],
+  [
+   "area",
+   "Around Langsuan and Lumpini Park"
+  ]
+ ],
+ "client_type": "expat_working",
+ "video_option": false,
+ "map": true,
+ "anchors": []
+}

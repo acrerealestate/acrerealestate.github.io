@@ -1,0 +1,313 @@
+{
+ "name": "Ronel",
+ "lang": "en",
+ "units": [
+  {
+   "name": "PYNN Pridi 20",
+   "area": "Phra Khanong",
+   "price": "42,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 2,
+    "baths": 2,
+    "sqm": 59,
+    "floor": 5
+   },
+   "highlights": [
+    "Pets allowed",
+    "Bathtub, balcony and walk in closet",
+    "About 1.5 km to BTS Phra Khanong"
+   ],
+   "photos": [
+    {
+     "f": "u1_1.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u1_2.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u1_3.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u1_4.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u1_5.jpg",
+     "w": 1200,
+     "h": 1600
+    }
+   ],
+   "pick": false,
+   "ll": [
+    13.723834,
+    100.598331
+   ],
+   "around": [
+    [
+     "transit",
+     "Phra Khanong BTS",
+     2238,
+     "walk"
+    ],
+    [
+     "supermarket",
+     "Tops",
+     1649,
+     "road"
+    ],
+    [
+     "school",
+     "Bangkok Prep Campus",
+     2047,
+     "road"
+    ],
+    [
+     "hospital",
+     "Kluai Nam Thai Hospital",
+     3041,
+     "road"
+    ],
+    [
+     "park",
+     "Benchasiri Park",
+     3435,
+     "line"
+    ],
+    [
+     "mall",
+     "Market Place Thonglor",
+     2792,
+     "road"
+    ],
+    [
+     "expressway",
+     "Phatthanakan",
+     2743,
+     "road"
+    ]
+   ]
+  },
+  {
+   "name": "Up Ekamai",
+   "area": "Ekkamai",
+   "price": "39,500",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 2,
+    "baths": 2,
+    "sqm": 66
+   },
+   "highlights": [
+    "Small pets allowed",
+    "Newly built in, you would be the first tenant",
+    "Pool, gym, sauna and garden"
+   ],
+   "photos": [
+    {
+     "f": "u2_1.jpg",
+     "w": 1280,
+     "h": 960
+    },
+    {
+     "f": "u2_2.jpg",
+     "w": 1280,
+     "h": 960
+    },
+    {
+     "f": "u2_3.jpg",
+     "w": 1280,
+     "h": 960
+    },
+    {
+     "f": "u2_4.jpg",
+     "w": 960,
+     "h": 1280
+    }
+   ],
+   "pick": false,
+   "ll": [
+    13.739283,
+    100.58872
+   ],
+   "around": [
+    [
+     "transit",
+     "Ramkhamhaeng Airport Rail Link",
+     1695,
+     "walk"
+    ],
+    [
+     "supermarket",
+     "Villa Market",
+     1384,
+     "road"
+    ],
+    [
+     "school",
+     "Shrewsbury International School City Campus",
+     3507,
+     "road"
+    ],
+    [
+     "hospital",
+     "Camillian Hospital",
+     1130,
+     "road"
+    ],
+    [
+     "park",
+     "Benchasiri Park",
+     2513,
+     "line"
+    ],
+    [
+     "mall",
+     "Market Place Thonglor",
+     1395,
+     "road"
+    ],
+    [
+     "expressway",
+     "Ramkhamhaeng",
+     2741,
+     "road"
+    ]
+   ]
+  },
+  {
+   "name": "Art@Thonglor 25",
+   "area": "Thonglor",
+   "price": "60,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 2,
+    "baths": 2,
+    "sqm": 72,
+    "floor": 8
+   },
+   "highlights": [
+    "Pet zone, small dogs up to 15 kg",
+    "Internet and pet registration included",
+    "Shuttle service, pool, gym and library"
+   ],
+   "photos": [
+    {
+     "f": "u3_1.jpg",
+     "w": 1600,
+     "h": 900
+    },
+    {
+     "f": "u3_2.jpg",
+     "w": 1600,
+     "h": 900
+    },
+    {
+     "f": "u3_3.jpg",
+     "w": 1600,
+     "h": 900
+    },
+    {
+     "f": "u3_4.jpg",
+     "w": 1600,
+     "h": 900
+    },
+    {
+     "f": "u3_5.jpg",
+     "w": 1600,
+     "h": 900
+    }
+   ],
+   "pick": false,
+   "ll": [
+    13.74,
+    100.580863
+   ],
+   "around": [
+    [
+     "transit",
+     "Phrom Phong BTS",
+     2080,
+     "walk"
+    ],
+    [
+     "supermarket",
+     "Villa Market",
+     1060,
+     "road"
+    ],
+    [
+     "school",
+     "Modern International School, Bangkok",
+     2433,
+     "road"
+    ],
+    [
+     "hospital",
+     "Camillian Hospital",
+     312,
+     "road"
+    ],
+    [
+     "park",
+     "Benchasiri Park",
+     1808,
+     "line"
+    ],
+    [
+     "mall",
+     "Market Place Thonglor",
+     1072,
+     "road"
+    ],
+    [
+     "expressway",
+     "Asok",
+     3705,
+     "road"
+    ]
+   ]
+  }
+ ],
+ "wa": "66949937880",
+ "line": "https://line.me/R/ti/p/@194ecehr",
+ "slots": [
+  {
+   "t": "2027-01-02T10:30",
+   "single": false
+  },
+  {
+   "t": "2027-01-02T14:30",
+   "single": false
+  },
+  {
+   "t": "2027-01-03T10:30",
+   "single": false
+  },
+  {
+   "t": "2027-01-03T14:30",
+   "single": false
+  }
+ ],
+ "brief": [
+  [
+   "budget",
+   "35,000 to 50,000 baht a month"
+  ],
+  [
+   "Your list",
+   "2 bed 2 bath, pet friendly"
+  ]
+ ],
+ "client_type": "family",
+ "video_option": false,
+ "map": true,
+ "anchors": []
+}

@@ -1,0 +1,216 @@
+{
+ "name": "Fredrik",
+ "lang": "en",
+ "units": [
+  {
+   "name": "The Address Sathorn",
+   "area": "Sathorn, near BTS Saint Louis",
+   "price": "50,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 2,
+    "baths": 2,
+    "sqm": 74
+   },
+   "highlights": [
+    "Washing machine in its own cupboard",
+    "Between BTS Saint Louis and BTS Chong Nonsi",
+    "Pool, gym, sauna and garden"
+   ],
+   "photos": [
+    {
+     "f": "u1_1.jpg",
+     "w": 526,
+     "h": 934
+    },
+    {
+     "f": "u1_2.jpg",
+     "w": 332,
+     "h": 590
+    },
+    {
+     "f": "u1_3.jpg",
+     "w": 332,
+     "h": 590
+    },
+    {
+     "f": "u1_4.jpg",
+     "w": 332,
+     "h": 590
+    },
+    {
+     "f": "u1_5.jpg",
+     "w": 332,
+     "h": 590
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "Saint Louis Grand Terrace",
+   "area": "Sathorn, near BTS Saint Louis",
+   "price": "50,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 2,
+    "baths": 2,
+    "sqm": 108,
+    "floor": 12
+   },
+   "highlights": [
+    "About 170 m to BTS Saint Louis",
+    "The most space of the four",
+    "Living and dining in one big room"
+   ],
+   "photos": [
+    {
+     "f": "u2_1.jpg",
+     "w": 1080,
+     "h": 523
+    },
+    {
+     "f": "u2_2.jpg",
+     "w": 588,
+     "h": 260
+    },
+    {
+     "f": "u2_3.jpg",
+     "w": 590,
+     "h": 264
+    },
+    {
+     "f": "u2_4.jpg",
+     "w": 590,
+     "h": 199
+    },
+    {
+     "f": "u2_5.jpg",
+     "w": 590,
+     "h": 205
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "The Room Sathorn St Louis",
+   "area": "Sathorn, near BTS Surasak",
+   "price": "35,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 2,
+    "baths": 2,
+    "sqm": 67,
+    "floor": 16
+   },
+   "highlights": [
+    "Lowest rent of the four",
+    "Separate kitchen with a city view",
+    "Tall windows in the living room and bedroom"
+   ],
+   "photos": [
+    {
+     "f": "u3_1.jpg",
+     "w": 1193,
+     "h": 896
+    },
+    {
+     "f": "u3_2.jpg",
+     "w": 1193,
+     "h": 896
+    },
+    {
+     "f": "u3_3.jpg",
+     "w": 1193,
+     "h": 896
+    },
+    {
+     "f": "u3_4.jpg",
+     "w": 1193,
+     "h": 896
+    },
+    {
+     "f": "u3_5.jpg",
+     "w": 896,
+     "h": 1200
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "ANIL Sathorn 12",
+   "area": "Sathorn, near BTS Saint Louis",
+   "price": "40,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 46
+   },
+   "highlights": [
+    "High floor, above the 20th",
+    "Washing machine in the kitchen",
+    "Built in shelves and a work desk"
+   ],
+   "photos": [
+    {
+     "f": "u4_1.jpg",
+     "w": 1200,
+     "h": 896
+    },
+    {
+     "f": "u4_2.jpg",
+     "w": 1194,
+     "h": 896
+    },
+    {
+     "f": "u4_3.jpg",
+     "w": 896,
+     "h": 1194
+    },
+    {
+     "f": "u4_4.jpg",
+     "w": 896,
+     "h": 1194
+    },
+    {
+     "f": "u4_5.jpg",
+     "w": 1194,
+     "h": 896
+    }
+   ],
+   "pick": false
+  }
+ ],
+ "wa": "66949937880",
+ "line": "https://line.me/R/ti/p/@194ecehr",
+ "slots": [
+  {
+   "t": "2026-12-31T18:30",
+   "single": true
+  },
+  {
+   "t": "2027-01-01T10:30",
+   "single": false
+  },
+  {
+   "t": "2027-01-02T10:30",
+   "single": false
+  },
+  {
+   "t": "2027-01-02T14:30",
+   "single": false
+  }
+ ],
+ "brief": [
+  [
+   "budget",
+   "35,000 to 50,000 baht a month"
+  ],
+  [
+   "Your list",
+   "Washer and dryer, TVs, open pool"
+  ]
+ ],
+ "client_type": "expat_working",
+ "video_option": false
+}
