@@ -1,0 +1,83 @@
+{
+ "name": "Jerny",
+ "lang": "en",
+ "units": [
+  {
+   "name": "Maestro Sukhumvit 39",
+   "area": "Phrom Phong",
+   "price": "47,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 2,
+    "baths": 1,
+    "sqm": 55
+   },
+   "highlights": [
+    "Second room for a walk in closet or utility room",
+    "Bathroom with a bathtub",
+    "Built in closets, 3 air cons, shuttle bus"
+   ],
+   "photos": [
+    {
+     "f": "u1_1.jpg",
+     "w": 1000,
+     "h": 671
+    },
+    {
+     "f": "u1_2.jpg",
+     "w": 1000,
+     "h": 667
+    },
+    {
+     "f": "u1_3.jpg",
+     "w": 1000,
+     "h": 667
+    },
+    {
+     "f": "u1_4.jpg",
+     "w": 1000,
+     "h": 667
+    },
+    {
+     "f": "u1_5.jpg",
+     "w": 1000,
+     "h": 667
+    }
+   ],
+   "pick": true,
+   "building": "Maestro Sukhumvit 39"
+  }
+ ],
+ "wa": "66949937880",
+ "line": "https://line.me/R/ti/p/@194ecehr",
+ "slots": [
+  {
+   "t": "2026-12-31T18:30",
+   "single": true
+  },
+  {
+   "t": "2027-01-01T10:30",
+   "single": false
+  },
+  {
+   "t": "2027-01-02T10:30",
+   "single": false
+  },
+  {
+   "t": "2027-01-02T14:30",
+   "single": false
+  }
+ ],
+ "brief": [
+  [
+   "budget",
+   "Around 50,000 baht a month"
+  ],
+  [
+   "area",
+   "Phrom Phong, Asoke, Rama 4 and nearby"
+  ]
+ ],
+ "client_type": "expat_working",
+ "video_option": false
+}

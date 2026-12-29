@@ -1,0 +1,261 @@
+{
+ "name": "Jose",
+ "lang": "en",
+ "units": [
+  {
+   "name": "MUNIQ Sukhumvit 23",
+   "area": "Asoke",
+   "price": "42,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 43,
+    "floor": 9
+   },
+   "highlights": [
+    "About 400 m to MRT Sukhumvit",
+    "Room cleaning twice a month included",
+    "Washer dryer and free Wi-Fi"
+   ],
+   "photos": [
+    {
+     "f": "u1_1.jpg",
+     "w": 526,
+     "h": 701
+    },
+    {
+     "f": "u1_2.jpg",
+     "w": 443,
+     "h": 590
+    },
+    {
+     "f": "u1_3.jpg",
+     "w": 443,
+     "h": 590
+    },
+    {
+     "f": "u1_4.jpg",
+     "w": 443,
+     "h": 590
+    },
+    {
+     "f": "u1_5.jpg",
+     "w": 443,
+     "h": 590
+    }
+   ],
+   "pick": true,
+   "building": "MUNIQ Sukhumvit 23"
+  },
+  {
+   "name": "The Esse Asoke",
+   "area": "Asoke",
+   "price": "37,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 45
+   },
+   "highlights": [
+    "High floor, above the 30th",
+    "City view from the living room and bedroom",
+    "Open kitchen with a dining counter"
+   ],
+   "photos": [
+    {
+     "f": "u2_1.jpg",
+     "w": 843,
+     "h": 1218
+    },
+    {
+     "f": "u2_2.jpg",
+     "w": 843,
+     "h": 1258
+    },
+    {
+     "f": "u2_3.jpg",
+     "w": 851,
+     "h": 1167
+    },
+    {
+     "f": "u2_4.jpg",
+     "w": 843,
+     "h": 1197
+    },
+    {
+     "f": "u2_5.jpg",
+     "w": 1014,
+     "h": 1383
+    }
+   ],
+   "pick": false,
+   "building": "The Esse Asoke"
+  },
+  {
+   "name": "The Bangkok Sathorn",
+   "area": "Sathorn",
+   "price": "45,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 60
+   },
+   "highlights": [
+    "Private lift to the unit",
+    "Next to BTS Surasak",
+    "2 large pools, gym and lounge"
+   ],
+   "photos": [
+    {
+     "f": "u3_1.jpg",
+     "w": 1600,
+     "h": 1067
+    },
+    {
+     "f": "u3_2.jpg",
+     "w": 1600,
+     "h": 1067
+    },
+    {
+     "f": "u3_3.jpg",
+     "w": 1067,
+     "h": 1600
+    },
+    {
+     "f": "u3_4.jpg",
+     "w": 1477,
+     "h": 1108
+    }
+   ],
+   "pick": false,
+   "building": "The Bangkok Sathorn"
+  },
+  {
+   "name": "Wind Sukhumvit 23",
+   "area": "Asoke",
+   "price": "50,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 2,
+    "baths": 2,
+    "sqm": 77,
+    "floor": 7
+   },
+   "highlights": [
+    "Newly renovated, new bathrooms and air con",
+    "Walk in closet and a storage room",
+    "Pool, gym, steam and sauna"
+   ],
+   "photos": [
+    {
+     "f": "u4_1.jpg",
+     "w": 590,
+     "h": 430
+    },
+    {
+     "f": "u4_2.jpg",
+     "w": 590,
+     "h": 433
+    },
+    {
+     "f": "u4_3.jpg",
+     "w": 590,
+     "h": 429
+    },
+    {
+     "f": "u4_4.jpg",
+     "w": 590,
+     "h": 429
+    },
+    {
+     "f": "u4_5.jpg",
+     "w": 590,
+     "h": 435
+    }
+   ],
+   "pick": false,
+   "building": "Wind Sukhumvit 23"
+  },
+  {
+   "name": "Rhythm Sukhumvit 36-38",
+   "area": "Thonglor",
+   "price": "38,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 50,
+    "floor": 24
+   },
+   "highlights": [
+    "Corner unit on the top floor",
+    "Bathroom with a bathtub",
+    "Fully furnished, contemporary style"
+   ],
+   "photos": [
+    {
+     "f": "u5_1.jpg",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "f": "u5_2.jpg",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "f": "u5_3.jpg",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "f": "u5_4.jpg",
+     "w": 1280,
+     "h": 720
+    },
+    {
+     "f": "u5_5.jpg",
+     "w": 1280,
+     "h": 720
+    }
+   ],
+   "pick": false,
+   "building": "Rhythm Sukhumvit 36-38"
+  }
+ ],
+ "wa": "66949937880",
+ "line": "https://line.me/R/ti/p/@194ecehr",
+ "slots": [
+  {
+   "t": "2026-12-31T18:30",
+   "single": true
+  },
+  {
+   "t": "2027-01-01T10:30",
+   "single": false
+  },
+  {
+   "t": "2027-01-02T10:30",
+   "single": false
+  },
+  {
+   "t": "2027-01-02T14:30",
+   "single": false
+  }
+ ],
+ "brief": [
+  [
+   "budget",
+   "35,000 to 50,000 baht a month"
+  ],
+  [
+   "area",
+   "A mix of Thonglor, Asoke and Sathorn"
+  ]
+ ],
+ "client_type": "expat_working",
+ "video_option": false
+}
