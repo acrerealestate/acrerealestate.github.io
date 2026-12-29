@@ -1,0 +1,61 @@
+{
+ "name": "",
+ "lang": "en",
+ "units": [
+  {
+   "name": "Noble Form Thonglor",
+   "area": "Thonglor, Sukhumvit 55",
+   "price": "58,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 1,
+    "sqm": 48
+   },
+   "highlights": [
+    "4.85 metre double height ceiling",
+    "Brand new, never lived in",
+    "High floor with an open city view"
+   ],
+   "photos": [
+    {
+     "f": "u1_1.jpg",
+     "w": 960,
+     "h": 1280
+    },
+    {
+     "f": "u1_2.jpg",
+     "w": 1280,
+     "h": 960
+    },
+    {
+     "f": "u1_3.jpg",
+     "w": 960,
+     "h": 1280
+    },
+    {
+     "f": "u1_4.jpg",
+     "w": 960,
+     "h": 1280
+    },
+    {
+     "f": "u1_5.jpg",
+     "w": 960,
+     "h": 1280
+    }
+   ],
+   "pick": false
+  }
+ ],
+ "wa": "66949937880",
+ "line": "https://line.me/R/ti/p/@194ecehr",
+ "slots": [
+  "2027-01-01T14:30",
+  "2027-01-08T15:00",
+  "2027-01-09T12:00",
+  "2027-01-10T14:30"
+ ],
+ "brief": [],
+ "client_type": "expat_working",
+ "video_option": false,
+ "h1": "I saw this one\nand thought of you"
+}
