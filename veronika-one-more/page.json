@@ -1,0 +1,83 @@
+{
+ "name": "Veronika",
+ "lang": "en",
+ "units": [
+  {
+   "name": "Maru Ekkamai 2",
+   "area": "Ekkamai",
+   "price": "35,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 42,
+    "floor": 29
+   },
+   "highlights": [
+    "Loft with stairs and a double height living room",
+    "High floor with a city view",
+    "540 m to BTS Ekkamai"
+   ],
+   "photos": [
+    {
+     "f": "u1_1.jpg",
+     "w": 843,
+     "h": 538
+    },
+    {
+     "f": "u1_2.jpg",
+     "w": 590,
+     "h": 379
+    },
+    {
+     "f": "u1_3.jpg",
+     "w": 590,
+     "h": 376
+    },
+    {
+     "f": "u1_4.jpg",
+     "w": 590,
+     "h": 580
+    },
+    {
+     "f": "u1_5.jpg",
+     "w": 590,
+     "h": 393
+    }
+   ],
+   "pick": true
+  }
+ ],
+ "wa": "66949937880",
+ "line": "https://line.me/R/ti/p/@194ecehr",
+ "slots": [
+  {
+   "t": "2027-01-01T18:30",
+   "single": true
+  },
+  {
+   "t": "2027-01-02T10:30",
+   "single": false
+  },
+  {
+   "t": "2027-01-02T14:30",
+   "single": false
+  },
+  {
+   "t": "2027-01-04T10:30",
+   "single": false
+  }
+ ],
+ "brief": [
+  [
+   "budget",
+   "35,000 baht a month"
+  ],
+  [
+   "area",
+   "Thonglor and nearby"
+  ]
+ ],
+ "client_type": "expat_working",
+ "video_option": false
+}

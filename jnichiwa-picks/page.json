@@ -1,0 +1,446 @@
+{
+ "name": "",
+ "lang": "en",
+ "units": [
+  {
+   "name": "Via 34",
+   "area": "Sukhumvit 34, near BTS Thong Lo",
+   "price": "180,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 2,
+    "baths": 3,
+    "sqm": 125,
+    "floor": 4
+   },
+   "highlights": [
+    "125 sqm, 2 bedrooms and 3 bathrooms",
+    "Open kitchen with a stone island",
+    "Fully furnished"
+   ],
+   "photos": [
+    {
+     "f": "u1_1.jpg",
+     "w": 1200,
+     "h": 800
+    },
+    {
+     "f": "u1_2.jpg",
+     "w": 1200,
+     "h": 800
+    },
+    {
+     "f": "u1_3.jpg",
+     "w": 1200,
+     "h": 800
+    },
+    {
+     "f": "u1_4.jpg",
+     "w": 1200,
+     "h": 800
+    },
+    {
+     "f": "u1_5.jpg",
+     "w": 1200,
+     "h": 800
+    }
+   ],
+   "pick": false,
+   "ll": [
+    13.7247,
+    100.5751
+   ],
+   "around": [
+    [
+     "transit",
+     "Thong Lo BTS",
+     527,
+     "walk"
+    ],
+    [
+     "supermarket",
+     "UFM Fuji",
+     928,
+     "road"
+    ],
+    [
+     "school",
+     "Wells International School",
+     671,
+     "road"
+    ],
+    [
+     "hospital",
+     "Samitivej Sukhumvit Hospital",
+     1370,
+     "road"
+    ],
+    [
+     "park",
+     "Benchasiri Park",
+     1063,
+     "line"
+    ],
+    [
+     "mall",
+     "Emporium Bangkok",
+     1184,
+     "road"
+    ],
+    [
+     "expressway",
+     "Port",
+     3562,
+     "road"
+    ]
+   ]
+  },
+  {
+   "name": "Ashton Residence 41",
+   "area": "Phrom Phong, Sukhumvit 41",
+   "price": "135,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 3,
+    "baths": 3,
+    "sqm": 124
+   },
+   "highlights": [
+    "Opens straight onto the pool, over 2 floors",
+    "Only 79 homes in the building",
+    "Shuttle service on call"
+   ],
+   "photos": [
+    {
+     "f": "u2_1.jpg",
+     "w": 526,
+     "h": 701
+    },
+    {
+     "f": "u2_2.jpg",
+     "w": 590,
+     "h": 332
+    },
+    {
+     "f": "u2_3.jpg",
+     "w": 590,
+     "h": 443
+    },
+    {
+     "f": "u2_4.jpg",
+     "w": 443,
+     "h": 590
+    },
+    {
+     "f": "u2_5.jpg",
+     "w": 443,
+     "h": 590
+    }
+   ],
+   "pick": false,
+   "ll": [
+    13.7318,
+    100.5745
+   ],
+   "around": [
+    [
+     "transit",
+     "Phrom Phong BTS",
+     1110,
+     "walk"
+    ],
+    [
+     "supermarket",
+     "UFM Fuji",
+     1207,
+     "road"
+    ],
+    [
+     "school",
+     "Wells International School",
+     950,
+     "road"
+    ],
+    [
+     "hospital",
+     "Samitivej Sukhumvit Hospital",
+     1649,
+     "road"
+    ],
+    [
+     "park",
+     "Benchasiri Park",
+     793,
+     "line"
+    ],
+    [
+     "mall",
+     "Emporium Bangkok",
+     1492,
+     "road"
+    ],
+    [
+     "expressway",
+     "At Narong",
+     3947,
+     "road"
+    ]
+   ]
+  },
+  {
+   "name": "Hyde Heritage Thonglor",
+   "area": "Thonglor",
+   "price": "125,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 2,
+    "baths": 2,
+    "sqm": 68,
+    "floor": 32
+   },
+   "highlights": [
+    "High floor with floor to ceiling windows",
+    "Kitchen with an island",
+    "Marble bathroom with a bathtub"
+   ],
+   "photos": [
+    {
+     "f": "u3_1.jpg",
+     "w": 1567,
+     "h": 1045
+    },
+    {
+     "f": "u3_2.jpg",
+     "w": 1440,
+     "h": 960
+    },
+    {
+     "f": "u3_3.jpg",
+     "w": 1440,
+     "h": 960
+    },
+    {
+     "f": "u3_4.jpg",
+     "w": 1440,
+     "h": 960
+    },
+    {
+     "f": "u3_5.jpg",
+     "w": 1440,
+     "h": 960
+    }
+   ],
+   "pick": false,
+   "ll": [
+    13.72276,
+    100.581489
+   ],
+   "around": [
+    [
+     "transit",
+     "Thong Lo BTS",
+     488,
+     "walk"
+    ],
+    [
+     "supermarket",
+     "Foodland",
+     1713,
+     "road"
+    ],
+    [
+     "school",
+     "Wells International School",
+     1614,
+     "road"
+    ],
+    [
+     "hospital",
+     "Kluai Nam Thai Hospital",
+     2118,
+     "road"
+    ],
+    [
+     "park",
+     "Benchasiri Park",
+     1760,
+     "line"
+    ],
+    [
+     "mall",
+     "Gateway Ekamai",
+     1681,
+     "road"
+    ],
+    [
+     "expressway",
+     "Phra Khanong",
+     2897,
+     "road"
+    ]
+   ]
+  },
+  {
+   "name": "KHUN by YOO",
+   "area": "Thonglor Soi 12",
+   "price": "100,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 2,
+    "baths": 2,
+    "sqm": 82,
+    "floor": 14
+   },
+   "highlights": [
+    "Only 8 homes on the floor",
+    "City view over Thonglor",
+    "Limousine service and auto parking"
+   ],
+   "photos": [
+    {
+     "f": "u4_1.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u4_2.jpg",
+     "w": 1108,
+     "h": 1477
+    },
+    {
+     "f": "u4_3.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u4_4.jpg",
+     "w": 1108,
+     "h": 1477
+    },
+    {
+     "f": "u4_5.jpg",
+     "w": 1600,
+     "h": 1105
+    },
+    {
+     "f": "u4_6.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u4_7.jpg",
+     "w": 1568,
+     "h": 1046
+    },
+    {
+     "f": "u4_8.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u4_9.jpg",
+     "w": 1600,
+     "h": 1067
+    },
+    {
+     "f": "u4_10.jpg",
+     "w": 1600,
+     "h": 1067
+    },
+    {
+     "f": "u4_11.jpg",
+     "w": 1600,
+     "h": 1067
+    },
+    {
+     "f": "u4_12.jpg",
+     "w": 668,
+     "h": 544
+    }
+   ],
+   "pick": false,
+   "ll": [
+    13.732757,
+    100.582696
+   ],
+   "around": [
+    [
+     "transit",
+     "Thong Lo BTS",
+     1298,
+     "walk"
+    ],
+    [
+     "supermarket",
+     "Foodland",
+     319,
+     "road"
+    ],
+    [
+     "school",
+     "Wells International School",
+     2032,
+     "road"
+    ],
+    [
+     "hospital",
+     "Samitivej Sukhumvit Hospital",
+     898,
+     "road"
+    ],
+    [
+     "park",
+     "Benchasiri Park",
+     1684,
+     "line"
+    ],
+    [
+     "mall",
+     "Market Place Thonglor",
+     429,
+     "road"
+    ],
+    [
+     "expressway",
+     "Phatthanakan",
+     3928,
+     "road"
+    ]
+   ]
+  }
+ ],
+ "wa": "66949937880",
+ "line": "https://line.me/R/ti/p/@194ecehr",
+ "slots": [
+  {
+   "t": "2027-01-01T18:30",
+   "single": true
+  },
+  {
+   "t": "2027-01-02T10:30",
+   "single": false
+  },
+  {
+   "t": "2027-01-02T14:30",
+   "single": false
+  },
+  {
+   "t": "2027-01-04T10:30",
+   "single": false
+  }
+ ],
+ "brief": [
+  [
+   "budget",
+   "100,000 baht and up"
+  ],
+  [
+   "area",
+   "Thonglor or Phrom Phong"
+  ]
+ ],
+ "client_type": "expat_working",
+ "video_option": false,
+ "map": true,
+ "anchors": []
+}

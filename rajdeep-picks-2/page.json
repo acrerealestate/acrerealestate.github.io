@@ -1,0 +1,128 @@
+{
+ "name": "Rajdeep",
+ "lang": "en",
+ "units": [
+  {
+   "name": "IDEO MOBI Rama 9",
+   "area": "Rama 9",
+   "price": "28,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 2,
+    "baths": 2,
+    "sqm": 53,
+    "floor": 9
+   },
+   "highlights": [
+    "Corner unit, just renovated",
+    "Walk to Central Rama 9",
+    "Washer dryer and two large TVs"
+   ],
+   "photos": [
+    {
+     "f": "u1_1.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u1_2.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u1_3.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u1_4.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u1_5.jpg",
+     "w": 1600,
+     "h": 1200
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "Artisan Ratchada",
+   "area": "Ratchadaphisek",
+   "price": "39,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 2,
+    "baths": 2,
+    "sqm": 72,
+    "floor": 18
+   },
+   "highlights": [
+    "72 sqm with an open view",
+    "Work desk next to the living room",
+    "Common fee and parking included"
+   ],
+   "photos": [
+    {
+     "f": "u2_1.jpg",
+     "w": 590,
+     "h": 443
+    },
+    {
+     "f": "u2_2.jpg",
+     "w": 590,
+     "h": 443
+    },
+    {
+     "f": "u2_3.jpg",
+     "w": 590,
+     "h": 443
+    },
+    {
+     "f": "u2_4.jpg",
+     "w": 590,
+     "h": 443
+    },
+    {
+     "f": "u2_5.jpg",
+     "w": 417,
+     "h": 584
+    }
+   ],
+   "pick": false
+  }
+ ],
+ "wa": "66949937880",
+ "line": "https://line.me/R/ti/p/@194ecehr",
+ "slots": [
+  {
+   "t": "2027-01-01T18:30",
+   "single": true
+  },
+  {
+   "t": "2027-01-02T10:30",
+   "single": false
+  },
+  {
+   "t": "2027-01-02T14:30",
+   "single": false
+  },
+  {
+   "t": "2027-01-04T10:30",
+   "single": false
+  }
+ ],
+ "brief": [
+  [
+   "Your list",
+   "2 bedrooms, lower rent than NUE District"
+  ],
+  [
+   "area",
+   "Rama 9 and Ratchadaphisek"
+  ]
+ ],
+ "client_type": "expat_working",
+ "video_option": false
+}

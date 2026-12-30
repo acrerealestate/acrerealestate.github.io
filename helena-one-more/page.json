@@ -1,0 +1,83 @@
+{
+ "name": "Helena",
+ "lang": "en",
+ "units": [
+  {
+   "name": "XT Phayathai",
+   "area": "Phaya Thai",
+   "price": "52,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 2,
+    "baths": 2,
+    "sqm": 82.5,
+    "floor": 35
+   },
+   "highlights": [
+    "82.5 sqm, 2 bedrooms and 2 bathrooms",
+    "High floor with a city view",
+    "Near BTS Phaya Thai"
+   ],
+   "photos": [
+    {
+     "f": "u1_1.jpg",
+     "w": 1280,
+     "h": 960
+    },
+    {
+     "f": "u1_2.jpg",
+     "w": 1280,
+     "h": 960
+    },
+    {
+     "f": "u1_3.jpg",
+     "w": 1280,
+     "h": 960
+    },
+    {
+     "f": "u1_4.jpg",
+     "w": 1280,
+     "h": 960
+    },
+    {
+     "f": "u1_5.jpg",
+     "w": 1280,
+     "h": 960
+    }
+   ],
+   "pick": true
+  }
+ ],
+ "wa": "66949937880",
+ "line": "https://line.me/R/ti/p/@194ecehr",
+ "slots": [
+  {
+   "t": "2027-01-16T10:30",
+   "single": false
+  },
+  {
+   "t": "2027-01-16T14:30",
+   "single": false
+  },
+  {
+   "t": "2027-01-17T10:30",
+   "single": false
+  },
+  {
+   "t": "2027-01-17T14:30",
+   "single": false
+  }
+ ],
+ "brief": [
+  [
+   "budget",
+   "35,000 to 50,000 baht a month"
+  ],
+  [
+   "area",
+   "Phaya Thai, Ari and nearby"
+  ]
+ ],
+ "client_type": "relocating",
+ "video_option": true
+}

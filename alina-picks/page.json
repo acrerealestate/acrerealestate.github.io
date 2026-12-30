@@ -1,0 +1,502 @@
+{
+ "name": "Alina",
+ "lang": "en",
+ "units": [
+  {
+   "name": "Saladaeng One",
+   "area": "Lumphini",
+   "price": "65,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 57
+   },
+   "highlights": [
+    "Open view over Lumphini Park",
+    "400 m to One Bangkok",
+    "Balcony, fully furnished"
+   ],
+   "photos": [
+    {
+     "f": "u1_1.jpg",
+     "w": 1080,
+     "h": 1438
+    },
+    {
+     "f": "u1_2.jpg",
+     "w": 960,
+     "h": 1270
+    },
+    {
+     "f": "u1_3.jpg",
+     "w": 1206,
+     "h": 882
+    },
+    {
+     "f": "u1_4.jpg",
+     "w": 1206,
+     "h": 892
+    },
+    {
+     "f": "u1_5.jpg",
+     "w": 960,
+     "h": 1258
+    }
+   ],
+   "pick": true,
+   "ll": [
+    13.726339,
+    100.541198
+   ],
+   "around": [
+    [
+     "transit",
+     "Lumphini MRT",
+     670,
+     "walk"
+    ],
+    [
+     "supermarket",
+     "Tops",
+     983,
+     "road"
+    ],
+    [
+     "school",
+     "Garden International School Bangkok",
+     2230,
+     "road"
+    ],
+    [
+     "hospital",
+     "BNH Hospital",
+     1608,
+     "road"
+    ],
+    [
+     "park",
+     "Lumphini Park",
+     463,
+     "line"
+    ],
+    [
+     "mall",
+     "Central Park Bangkok",
+     672,
+     "road"
+    ],
+    [
+     "expressway",
+     "Rama IV",
+     1559,
+     "road"
+    ]
+   ]
+  },
+  {
+   "name": "Tait Sathorn 12",
+   "area": "Sathorn 12",
+   "price": "60,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 52
+   },
+   "highlights": [
+    "Sky pool, sky gym and rooftop garden",
+    "About 500 m to BTS Chong Nonsi",
+    "Bright living room with a dining table"
+   ],
+   "photos": [
+    {
+     "f": "u2_1.jpg",
+     "w": 1566,
+     "h": 1044
+    },
+    {
+     "f": "u2_2.jpg",
+     "w": 1440,
+     "h": 960
+    },
+    {
+     "f": "u2_3.jpg",
+     "w": 1440,
+     "h": 960
+    },
+    {
+     "f": "u2_4.jpg",
+     "w": 1440,
+     "h": 960
+    },
+    {
+     "f": "u2_5.jpg",
+     "w": 1440,
+     "h": 960
+    }
+   ],
+   "pick": false,
+   "ll": [
+    13.722638,
+    100.526326
+   ],
+   "around": [
+    [
+     "transit",
+     "Saint Louis BTS",
+     307,
+     "walk"
+    ],
+    [
+     "supermarket",
+     "Tops",
+     2022,
+     "road"
+    ],
+    [
+     "school",
+     "Shrewsbury International School Bangkok",
+     3113,
+     "road"
+    ],
+    [
+     "hospital",
+     "Saint Louis Hospital",
+     878,
+     "road"
+    ],
+    [
+     "park",
+     "Chaloem Phrakiat 80 Phansa Park",
+     1808,
+     "line"
+    ],
+    [
+     "mall",
+     "Silom Complex",
+     2098,
+     "road"
+    ],
+    [
+     "expressway",
+     "Sathon",
+     1556,
+     "road"
+    ]
+   ]
+  },
+  {
+   "name": "The Empire Place Sathorn",
+   "area": "Sathorn, near BTS Chong Nonsi",
+   "price": "55,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 2,
+    "baths": 2,
+    "sqm": 96,
+    "floor": 11
+   },
+   "highlights": [
+    "96 sqm with a separate dining area",
+    "City view from the living room",
+    "1 year lease"
+   ],
+   "photos": [
+    {
+     "f": "u3_1.jpg",
+     "w": 590,
+     "h": 432
+    },
+    {
+     "f": "u3_2.jpg",
+     "w": 590,
+     "h": 435
+    },
+    {
+     "f": "u3_3.jpg",
+     "w": 590,
+     "h": 432
+    },
+    {
+     "f": "u3_4.jpg",
+     "w": 590,
+     "h": 429
+    },
+    {
+     "f": "u3_5.jpg",
+     "w": 590,
+     "h": 427
+    }
+   ],
+   "pick": false,
+   "ll": [
+    13.719023,
+    100.530729
+   ],
+   "around": [
+    [
+     "transit",
+     "Chong Nonsi BTS",
+     900,
+     "walk"
+    ],
+    [
+     "supermarket",
+     "Foodland",
+     1977,
+     "road"
+    ],
+    [
+     "school",
+     "Shrewsbury International School Bangkok",
+     3404,
+     "road"
+    ],
+    [
+     "hospital",
+     "Saint Louis Hospital",
+     1169,
+     "road"
+    ],
+    [
+     "park",
+     "Chaloem Phrakiat 80 Phansa Park",
+     1275,
+     "line"
+    ],
+    [
+     "mall",
+     "Silom Complex",
+     1917,
+     "road"
+    ],
+    [
+     "expressway",
+     "Sathon",
+     1847,
+     "road"
+    ]
+   ]
+  },
+  {
+   "name": "Ashton Silom",
+   "area": "Silom, near Mahanakhon",
+   "price": "80,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 2,
+    "baths": 2,
+    "sqm": 72,
+    "floor": 21
+   },
+   "highlights": [
+    "Corner living room with a city view",
+    "New, done by an interior designer",
+    "Pool, gym and sky garden"
+   ],
+   "photos": [
+    {
+     "f": "u4_1.jpg",
+     "w": 588,
+     "h": 403
+    },
+    {
+     "f": "u4_2.jpg",
+     "w": 590,
+     "h": 548
+    },
+    {
+     "f": "u4_3.jpg",
+     "w": 810,
+     "h": 540
+    },
+    {
+     "f": "u4_4.jpg",
+     "w": 393,
+     "h": 590
+    },
+    {
+     "f": "u4_5.jpg",
+     "w": 393,
+     "h": 590
+    }
+   ],
+   "pick": false,
+   "ll": [
+    13.726507,
+    100.526773
+   ],
+   "around": [
+    [
+     "transit",
+     "Chong Nonsi BTS",
+     523,
+     "walk"
+    ],
+    [
+     "supermarket",
+     "Foodland",
+     851,
+     "road"
+    ],
+    [
+     "school",
+     "Shrewsbury International School Bangkok",
+     3236,
+     "road"
+    ],
+    [
+     "hospital",
+     "Saint Louis Hospital",
+     1515,
+     "road"
+    ],
+    [
+     "park",
+     "Lumphini Park",
+     1667,
+     "line"
+    ],
+    [
+     "mall",
+     "Samyan Mitrtown",
+     1660,
+     "road"
+    ],
+    [
+     "expressway",
+     "Surawong",
+     1859,
+     "road"
+    ]
+   ]
+  },
+  {
+   "name": "Sindhorn Residence",
+   "area": "Langsuan, next to Lumphini Park",
+   "price": "80,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 75
+   },
+   "highlights": [
+    "75 sqm, a big 1 bed",
+    "Next to Lumphini Park",
+    "25 m pool, gym, sauna and steam"
+   ],
+   "photos": [
+    {
+     "f": "u5_1.jpg",
+     "w": 1477,
+     "h": 1108
+    },
+    {
+     "f": "u5_2.jpg",
+     "w": 1280,
+     "h": 960
+    },
+    {
+     "f": "u5_3.jpg",
+     "w": 1280,
+     "h": 960
+    },
+    {
+     "f": "u5_4.jpg",
+     "w": 1280,
+     "h": 960
+    },
+    {
+     "f": "u5_5.jpg",
+     "w": 960,
+     "h": 1280
+    }
+   ],
+   "pick": false,
+   "ll": [
+    13.738656,
+    100.543785
+   ],
+   "around": [
+    [
+     "transit",
+     "Chit Lom BTS",
+     831,
+     "walk"
+    ],
+    [
+     "supermarket",
+     "Villa Market",
+     310,
+     "road"
+    ],
+    [
+     "school",
+     "NIST International School",
+     4806,
+     "road"
+    ],
+    [
+     "hospital",
+     "BNH Hospital",
+     2361,
+     "road"
+    ],
+    [
+     "park",
+     "Lumphini Park",
+     938,
+     "line"
+    ],
+    [
+     "mall",
+     "Gaysorn Amarin",
+     1268,
+     "road"
+    ],
+    [
+     "expressway",
+     "Rama IV",
+     2650,
+     "road"
+    ]
+   ]
+  }
+ ],
+ "wa": "66949937880",
+ "line": "https://line.me/R/ti/p/@194ecehr",
+ "slots": [
+  {
+   "t": "2027-01-01T18:30",
+   "single": true
+  },
+  {
+   "t": "2027-01-02T10:30",
+   "single": false
+  },
+  {
+   "t": "2027-01-02T14:30",
+   "single": false
+  },
+  {
+   "t": "2027-01-04T10:30",
+   "single": false
+  }
+ ],
+ "brief": [
+  [
+   "budget",
+   "50,000 to 100,000 baht a month"
+  ],
+  [
+   "area",
+   "Sathorn, around Mahanakhon and Lumphini"
+  ]
+ ],
+ "client_type": "expat_working",
+ "video_option": false,
+ "map": true,
+ "anchors": []
+}

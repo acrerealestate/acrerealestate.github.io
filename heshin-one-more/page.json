@@ -1,0 +1,82 @@
+{
+ "name": "Heshin",
+ "lang": "en",
+ "units": [
+  {
+   "name": "VIA 61",
+   "area": "Sukhumvit 61, between Thonglor and Ekkamai",
+   "price": "120,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 2,
+    "baths": 3,
+    "sqm": 98.5
+   },
+   "highlights": [
+    "Quiet low rise with green views",
+    "Kitchen with a stone island",
+    "Pool, gym and garden"
+   ],
+   "photos": [
+    {
+     "f": "u1_1.jpg",
+     "w": 590,
+     "h": 443
+    },
+    {
+     "f": "u1_2.jpg",
+     "w": 590,
+     "h": 443
+    },
+    {
+     "f": "u1_3.jpg",
+     "w": 590,
+     "h": 442
+    },
+    {
+     "f": "u1_4.jpg",
+     "w": 590,
+     "h": 443
+    },
+    {
+     "f": "u1_5.jpg",
+     "w": 590,
+     "h": 443
+    }
+   ],
+   "pick": false
+  }
+ ],
+ "wa": "66949937880",
+ "line": "https://line.me/R/ti/p/@194ecehr",
+ "slots": [
+  {
+   "t": "2027-01-01T18:30",
+   "single": true
+  },
+  {
+   "t": "2027-01-02T10:30",
+   "single": false
+  },
+  {
+   "t": "2027-01-02T14:30",
+   "single": false
+  },
+  {
+   "t": "2027-01-04T10:30",
+   "single": false
+  }
+ ],
+ "brief": [
+  [
+   "budget",
+   "100,000 baht and up"
+  ],
+  [
+   "area",
+   "Thonglor"
+  ]
+ ],
+ "client_type": "expat_working",
+ "video_option": false
+}

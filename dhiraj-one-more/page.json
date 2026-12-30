@@ -1,0 +1,82 @@
+{
+ "name": "Dhiraj",
+ "lang": "en",
+ "units": [
+  {
+   "name": "Noble Ploenchit",
+   "area": "Ploenchit, next to Langsuan",
+   "price": "32,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 48
+   },
+   "highlights": [
+    "Direct skywalk to BTS Phloen Chit",
+    "Private lift",
+    "Big pool, gym, sauna and sky garden"
+   ],
+   "photos": [
+    {
+     "f": "u1_1.jpg",
+     "w": 946,
+     "h": 708
+    },
+    {
+     "f": "u1_2.jpg",
+     "w": 946,
+     "h": 702
+    },
+    {
+     "f": "u1_3.jpg",
+     "w": 946,
+     "h": 701
+    },
+    {
+     "f": "u1_4.jpg",
+     "w": 946,
+     "h": 1253
+    },
+    {
+     "f": "u1_5.jpg",
+     "w": 946,
+     "h": 1253
+    }
+   ],
+   "pick": true
+  }
+ ],
+ "wa": "66949937880",
+ "line": "https://line.me/R/ti/p/@194ecehr",
+ "slots": [
+  {
+   "t": "2027-01-01T18:30",
+   "single": true
+  },
+  {
+   "t": "2027-01-02T10:30",
+   "single": false
+  },
+  {
+   "t": "2027-01-02T14:30",
+   "single": false
+  },
+  {
+   "t": "2027-01-04T10:30",
+   "single": false
+  }
+ ],
+ "brief": [
+  [
+   "budget",
+   "30,000 to 35,000 baht a month"
+  ],
+  [
+   "area",
+   "Thonglor, Sukhumvit 11 and Langsuan"
+  ]
+ ],
+ "client_type": "expat_working",
+ "video_option": false
+}
