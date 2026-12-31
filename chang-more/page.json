@@ -1,0 +1,128 @@
+{
+ "name": "",
+ "lang": "zh",
+ "units": [
+  {
+   "name": "IDEO MOBI Rama 9",
+   "area": "拉玛九",
+   "price": "28,000",
+   "unit": "泰铢/月",
+   "spec": {
+    "beds": 2,
+    "baths": 2,
+    "sqm": 53,
+    "floor": 9
+   },
+   "highlights": [
+    "走路就到 Central 拉玛九",
+    "转角户型 两房两卫",
+    "刚翻新 家具家电齐全"
+   ],
+   "photos": [
+    {
+     "f": "u1_1.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u1_2.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u1_3.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u1_4.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u1_5.jpg",
+     "w": 1600,
+     "h": 1200
+    }
+   ],
+   "pick": true
+  },
+  {
+   "name": "Ratchada City Condo",
+   "area": "拉差达 汇权",
+   "price": "25,000",
+   "unit": "泰铢/月",
+   "spec": {
+    "beds": 2,
+    "baths": 2,
+    "sqm": 68,
+    "floor": 9
+   },
+   "highlights": [
+    "68 平 空间更大",
+    "离 MRT 汇权站 490 米",
+    "客厅餐厅分开 有泳池"
+   ],
+   "photos": [
+    {
+     "f": "u2_1.jpg",
+     "w": 590,
+     "h": 443
+    },
+    {
+     "f": "u2_2.jpg",
+     "w": 590,
+     "h": 443
+    },
+    {
+     "f": "u2_3.jpg",
+     "w": 590,
+     "h": 443
+    },
+    {
+     "f": "u2_4.jpg",
+     "w": 590,
+     "h": 443
+    },
+    {
+     "f": "u2_5.jpg",
+     "w": 590,
+     "h": 393
+    }
+   ],
+   "pick": false
+  }
+ ],
+ "wa": "66949937880",
+ "line": "https://line.me/R/ti/p/@194ecehr",
+ "slots": [
+  {
+   "t": "2027-01-02T10:30",
+   "single": false
+  },
+  {
+   "t": "2027-01-02T14:30",
+   "single": false
+  },
+  {
+   "t": "2027-01-03T10:30",
+   "single": false
+  },
+  {
+   "t": "2027-01-03T14:30",
+   "single": false
+  }
+ ],
+ "brief": [
+  [
+   "budget",
+   "月租 2 到 3 万泰铢"
+  ],
+  [
+   "area",
+   "曼谷市中心"
+  ]
+ ],
+ "client_type": "relocating",
+ "video_option": true
+}

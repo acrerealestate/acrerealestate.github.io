@@ -1,0 +1,83 @@
+{
+ "name": "Brad",
+ "lang": "en",
+ "units": [
+  {
+   "name": "Chapter Thonglor 25",
+   "area": "Thonglor",
+   "price": "48,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 2,
+    "baths": 2,
+    "sqm": 58,
+    "floor": 3
+   },
+   "highlights": [
+    "Corner unit with a pool view",
+    "Free shuttle to BTS Thong Lo",
+    "Pool, gym and a co working space"
+   ],
+   "photos": [
+    {
+     "f": "u1_1.jpg",
+     "w": 1152,
+     "h": 863
+    },
+    {
+     "f": "u1_2.jpg",
+     "w": 863,
+     "h": 1152
+    },
+    {
+     "f": "u1_3.jpg",
+     "w": 863,
+     "h": 1152
+    },
+    {
+     "f": "u1_4.jpg",
+     "w": 863,
+     "h": 1152
+    },
+    {
+     "f": "u1_5.jpg",
+     "w": 863,
+     "h": 1152
+    }
+   ],
+   "pick": true
+  }
+ ],
+ "wa": "66949937880",
+ "line": "https://line.me/R/ti/p/@194ecehr",
+ "slots": [
+  {
+   "t": "2027-01-02T10:30",
+   "single": false
+  },
+  {
+   "t": "2027-01-02T14:30",
+   "single": false
+  },
+  {
+   "t": "2027-01-04T18:30",
+   "single": true
+  },
+  {
+   "t": "2027-01-05T10:30",
+   "single": false
+  }
+ ],
+ "brief": [
+  [
+   "budget",
+   "35,000 to 50,000 baht a month"
+  ],
+  [
+   "area",
+   "Thonglor and Asoke"
+  ]
+ ],
+ "client_type": "expat_working",
+ "video_option": false
+}
