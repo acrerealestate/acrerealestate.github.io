@@ -1,0 +1,217 @@
+{
+ "name": "Dulguun",
+ "lang": "en",
+ "units": [
+  {
+   "name": "Chapter Thonglor 25",
+   "area": "Thonglor",
+   "price": "48,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 2,
+    "baths": 2,
+    "sqm": 58,
+    "floor": 3
+   },
+   "highlights": [
+    "Corner unit with a pool view",
+    "Free shuttle to BTS Thong Lo",
+    "Pool, gym and a co working space"
+   ],
+   "photos": [
+    {
+     "f": "u1_1.jpg",
+     "w": 1152,
+     "h": 863
+    },
+    {
+     "f": "u1_2.jpg",
+     "w": 863,
+     "h": 1152
+    },
+    {
+     "f": "u1_3.jpg",
+     "w": 863,
+     "h": 1152
+    },
+    {
+     "f": "u1_4.jpg",
+     "w": 863,
+     "h": 1152
+    },
+    {
+     "f": "u1_5.jpg",
+     "w": 863,
+     "h": 1152
+    }
+   ],
+   "pick": true
+  },
+  {
+   "name": "Park Origin Thonglor",
+   "area": "Thonglor",
+   "price": "37,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 32
+   },
+   "highlights": [
+    "Near BTS Thong Lo",
+    "Fully furnished, move in ready",
+    "1 year lease"
+   ],
+   "photos": [
+    {
+     "f": "u2_1.jpg",
+     "w": 1108,
+     "h": 1477
+    },
+    {
+     "f": "u2_2.jpg",
+     "w": 1108,
+     "h": 1477
+    },
+    {
+     "f": "u2_3.jpg",
+     "w": 1108,
+     "h": 1477
+    },
+    {
+     "f": "u2_4.jpg",
+     "w": 1108,
+     "h": 1477
+    },
+    {
+     "f": "u2_5.jpg",
+     "w": 1108,
+     "h": 1477
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "Noble Form Thonglor",
+   "area": "Thonglor",
+   "price": "49,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 53,
+    "floor": 28
+   },
+   "highlights": [
+    "1 bed plus an extra room that can hold a desk",
+    "Brand new, first time rented",
+    "Open view from every room, Wi-Fi included"
+   ],
+   "photos": [
+    {
+     "f": "u3_1.jpg",
+     "w": 1200,
+     "h": 900
+    },
+    {
+     "f": "u3_2.jpg",
+     "w": 900,
+     "h": 1200
+    },
+    {
+     "f": "u3_3.jpg",
+     "w": 1600,
+     "h": 1201
+    },
+    {
+     "f": "u3_4.jpg",
+     "w": 1600,
+     "h": 1201
+    },
+    {
+     "f": "u3_5.jpg",
+     "w": 1200,
+     "h": 1600
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "Keyne by Sansiri",
+   "area": "Near BTS Thong Lo",
+   "price": "50,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 2,
+    "baths": 2,
+    "sqm": 81,
+    "floor": "24 to 25"
+   },
+   "highlights": [
+    "Duplex over 2 floors",
+    "Double height living room",
+    "1 year lease"
+   ],
+   "photos": [
+    {
+     "f": "u4_1.jpg",
+     "w": 453,
+     "h": 590
+    },
+    {
+     "f": "u4_2.jpg",
+     "w": 590,
+     "h": 430
+    },
+    {
+     "f": "u4_3.jpg",
+     "w": 590,
+     "h": 431
+    },
+    {
+     "f": "u4_4.jpg",
+     "w": 590,
+     "h": 432
+    },
+    {
+     "f": "u4_5.jpg",
+     "w": 590,
+     "h": 435
+    }
+   ],
+   "pick": false
+  }
+ ],
+ "wa": "66949937880",
+ "line": "https://line.me/R/ti/p/@194ecehr",
+ "slots": [
+  {
+   "t": "2027-01-02T10:30",
+   "single": false
+  },
+  {
+   "t": "2027-01-02T14:30",
+   "single": false
+  },
+  {
+   "t": "2027-01-04T18:30",
+   "single": true
+  },
+  {
+   "t": "2027-01-05T10:30",
+   "single": false
+  }
+ ],
+ "brief": [
+  [
+   "budget",
+   "35,000 to 50,000 baht a month"
+  ],
+  [
+   "area",
+   "Thonglor"
+  ]
+ ],
+ "client_type": "expat_working",
+ "video_option": false
+}
