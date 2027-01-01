@@ -1,0 +1,130 @@
+{
+ "name": "Liam",
+ "lang": "en",
+ "units": [
+  {
+   "name": "Capital Residence",
+   "area": "Thonglor",
+   "price": "70,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 2,
+    "baths": 2,
+    "sqm": 93
+   },
+   "highlights": [
+    "93 sqm with a separate dining area",
+    "Pets up to 10 kg allowed",
+    "Pool, gym and a shuttle service"
+   ],
+   "photos": [
+    {
+     "f": "u1_1.jpg",
+     "w": 960,
+     "h": 540
+    },
+    {
+     "f": "u1_2.jpg",
+     "w": 960,
+     "h": 540
+    },
+    {
+     "f": "u1_3.jpg",
+     "w": 1500,
+     "h": 844
+    },
+    {
+     "f": "u1_4.jpg",
+     "w": 1500,
+     "h": 844
+    },
+    {
+     "f": "u1_5.jpg",
+     "w": 960,
+     "h": 540
+    }
+   ],
+   "pick": true,
+   "ll": [
+    13.739733,
+    100.584963
+   ],
+   "around": [
+    [
+     "transit",
+     "Thong Lo BTS",
+     2092,
+     "walk"
+    ],
+    [
+     "supermarket",
+     "Villa Market",
+     893,
+     "road"
+    ],
+    [
+     "school",
+     "Wells International School",
+     2890,
+     "road"
+    ],
+    [
+     "hospital",
+     "Camillian Hospital",
+     639,
+     "road"
+    ],
+    [
+     "park",
+     "Benchasiri Park",
+     2168,
+     "line"
+    ],
+    [
+     "mall",
+     "Market Place Thonglor",
+     904,
+     "road"
+    ],
+    [
+     "expressway",
+     "Ramkhamhaeng",
+     3014,
+     "road"
+    ]
+   ]
+  }
+ ],
+ "wa": "66949937880",
+ "line": "https://line.me/R/ti/p/@194ecehr",
+ "slots": [
+  {
+   "t": "2027-01-09T10:30",
+   "single": false
+  },
+  {
+   "t": "2027-01-09T14:30",
+   "single": false
+  },
+  {
+   "t": "2027-01-11T10:30",
+   "single": false
+  },
+  {
+   "t": "2027-01-11T14:30",
+   "single": false
+  }
+ ],
+ "brief": [
+  [
+   "budget",
+   "50,000 to 75,000 baht a month"
+  ],
+  [
+   "area",
+   "Ekkamai, Thonglor"
+  ]
+ ],
+ "client_type": "relocating",
+ "video_option": true
+}
