@@ -1,0 +1,216 @@
+{
+ "name": "James",
+ "lang": "en",
+ "units": [
+  {
+   "name": "Rhythm Ekkamai Estate",
+   "area": "Ekkamai, next to Thonglor",
+   "price": "45,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": "1+1",
+    "baths": 1,
+    "sqm": 40,
+    "floor": 24
+   },
+   "highlights": [
+    "Separate work room with a long desk by the window",
+    "Open city view from a high floor",
+    "Herman Miller chair, washer and dryer included"
+   ],
+   "photos": [
+    {
+     "f": "u1_1.jpg",
+     "w": 1440,
+     "h": 1080
+    },
+    {
+     "f": "u1_2.jpg",
+     "w": 1440,
+     "h": 1080
+    },
+    {
+     "f": "u1_3.jpg",
+     "w": 1440,
+     "h": 1080
+    },
+    {
+     "f": "u1_4.jpg",
+     "w": 1440,
+     "h": 1080
+    },
+    {
+     "f": "u1_5.jpg",
+     "w": 1080,
+     "h": 1440
+    }
+   ],
+   "pick": true
+  },
+  {
+   "name": "C Ekkamai",
+   "area": "Ekkamai, Sukhumvit 63",
+   "price": "30,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 42,
+    "floor": 40
+   },
+   "highlights": [
+    "Loft on a very high floor",
+    "Open view with no tower in front",
+    "Built in furniture, bedroom upstairs"
+   ],
+   "photos": [
+    {
+     "f": "u2_1.jpg",
+     "w": 1132,
+     "h": 1390
+    },
+    {
+     "f": "u2_2.jpg",
+     "w": 1119,
+     "h": 1406
+    },
+    {
+     "f": "u2_3.jpg",
+     "w": 1095,
+     "h": 1437
+    },
+    {
+     "f": "u2_4.jpg",
+     "w": 1107,
+     "h": 1421
+    },
+    {
+     "f": "u2_5.jpg",
+     "w": 1144,
+     "h": 1375
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "Ideo Q Sukhumvit 36",
+   "area": "Sukhumvit 36, near Thonglor",
+   "price": "49,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 46,
+    "floor": 38
+   },
+   "highlights": [
+    "Corner unit with curved glass and an open view",
+    "Desk in the living room",
+    "Closed kitchen and a bathtub"
+   ],
+   "photos": [
+    {
+     "f": "u3_1.jpg",
+     "w": 1079,
+     "h": 720
+    },
+    {
+     "f": "u3_2.jpg",
+     "w": 1079,
+     "h": 720
+    },
+    {
+     "f": "u3_3.jpg",
+     "w": 1079,
+     "h": 720
+    },
+    {
+     "f": "u3_4.jpg",
+     "w": 1079,
+     "h": 720
+    },
+    {
+     "f": "u3_5.jpg",
+     "w": 1045,
+     "h": 1567
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "Noble Form Thonglor",
+   "area": "Thonglor",
+   "price": "49,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": "1+1",
+    "baths": 1,
+    "sqm": 53,
+    "floor": 28
+   },
+   "highlights": [
+    "Open view from every room",
+    "Extra room that can hold a desk",
+    "Brand new, Wi-Fi included"
+   ],
+   "photos": [
+    {
+     "f": "u4_1.jpg",
+     "w": 1200,
+     "h": 901
+    },
+    {
+     "f": "u4_2.jpg",
+     "w": 1200,
+     "h": 900
+    },
+    {
+     "f": "u4_3.jpg",
+     "w": 1200,
+     "h": 900
+    },
+    {
+     "f": "u4_4.jpg",
+     "w": 1200,
+     "h": 901
+    },
+    {
+     "f": "u4_5.jpg",
+     "w": 1200,
+     "h": 900
+    },
+    {
+     "f": "u4_6.jpg",
+     "w": 1600,
+     "h": 1201
+    },
+    {
+     "f": "u4_7.jpg",
+     "w": 1600,
+     "h": 1201
+    }
+   ],
+   "pick": false
+  }
+ ],
+ "wa": "66949937880",
+ "line": "https://line.me/R/ti/p/@194ecehr",
+ "slots": [
+  "2027-01-09T10:30",
+  "2027-01-09T14:30",
+  "2027-01-11T10:30",
+  "2027-01-11T14:30"
+ ],
+ "brief": [
+  [
+   "budget",
+   "35,000 to 50,000 baht a month"
+  ],
+  [
+   "area",
+   "Thonglor and Ekkamai"
+  ]
+ ],
+ "client_type": "expat_working",
+ "video_option": false
+}

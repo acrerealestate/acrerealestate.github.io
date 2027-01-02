@@ -1,0 +1,398 @@
+{
+ "name": "Dips",
+ "lang": "en",
+ "units": [
+  {
+   "name": "Ashton Residence 41",
+   "area": "Phrom Phong, Sukhumvit 41",
+   "price": "125,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 3,
+    "baths": 3,
+    "sqm": 131
+   },
+   "highlights": [
+    "Duplex that opens onto the pool",
+    "Double height living room",
+    "Fully furnished"
+   ],
+   "photos": [
+    {
+     "f": "u1_1.jpg",
+     "w": 1600,
+     "h": 1067
+    },
+    {
+     "f": "u1_2.jpg",
+     "w": 1600,
+     "h": 1067
+    },
+    {
+     "f": "u1_3.jpg",
+     "w": 1600,
+     "h": 1067
+    },
+    {
+     "f": "u1_4.jpg",
+     "w": 1600,
+     "h": 1067
+    },
+    {
+     "f": "u1_5.jpg",
+     "w": 1067,
+     "h": 1600
+    }
+   ],
+   "pick": true,
+   "ll": [
+    13.7318,
+    100.5745
+   ],
+   "around": [
+    [
+     "transit",
+     "Phrom Phong BTS",
+     1110,
+     "walk"
+    ],
+    [
+     "supermarket",
+     "UFM Fuji",
+     1207,
+     "road"
+    ],
+    [
+     "school",
+     "Wells International School",
+     950,
+     "road"
+    ],
+    [
+     "hospital",
+     "Samitivej Sukhumvit Hospital",
+     1649,
+     "road"
+    ],
+    [
+     "park",
+     "Benchasiri Park",
+     793,
+     "line"
+    ],
+    [
+     "mall",
+     "Emporium Bangkok",
+     1492,
+     "road"
+    ],
+    [
+     "expressway",
+     "At Narong",
+     3947,
+     "road"
+    ]
+   ]
+  },
+  {
+   "name": "Laviq Sukhumvit 57",
+   "area": "Sukhumvit 57, near BTS Thong Lo",
+   "price": "140,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 2,
+    "baths": 2,
+    "sqm": 97.5,
+    "floor": 27
+   },
+   "highlights": [
+    "Duplex with a double height living room",
+    "High floor with a city view",
+    "Close to BTS Thong Lo"
+   ],
+   "photos": [
+    {
+     "f": "u2_1.jpg",
+     "w": 1479,
+     "h": 1109
+    },
+    {
+     "f": "u2_2.jpg",
+     "w": 1479,
+     "h": 1109
+    },
+    {
+     "f": "u2_3.jpg",
+     "w": 1108,
+     "h": 1478
+    },
+    {
+     "f": "u2_4.jpg",
+     "w": 1109,
+     "h": 1479
+    },
+    {
+     "f": "u2_5.jpg",
+     "w": 1479,
+     "h": 1109
+    }
+   ],
+   "pick": false,
+   "ll": [
+    13.724398,
+    100.580666
+   ],
+   "around": [
+    [
+     "transit",
+     "Thong Lo BTS",
+     421,
+     "walk"
+    ],
+    [
+     "supermarket",
+     "Foodland",
+     1446,
+     "road"
+    ],
+    [
+     "school",
+     "Wells International School",
+     1347,
+     "road"
+    ],
+    [
+     "hospital",
+     "Kluai Nam Thai Hospital",
+     1850,
+     "road"
+    ],
+    [
+     "park",
+     "Benchasiri Park",
+     1597,
+     "line"
+    ],
+    [
+     "mall",
+     "Market Place Thonglor",
+     1840,
+     "road"
+    ],
+    [
+     "expressway",
+     "At Narong",
+     2842,
+     "road"
+    ]
+   ]
+  },
+  {
+   "name": "VIA 61",
+   "area": "Sukhumvit 61, between Thonglor and Ekkamai",
+   "price": "120,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 2,
+    "baths": 3,
+    "sqm": 98.5
+   },
+   "highlights": [
+    "Quiet low rise with green views",
+    "Kitchen with a stone island",
+    "Pool, gym and garden"
+   ],
+   "photos": [
+    {
+     "f": "u3_1.jpg",
+     "w": 1448,
+     "h": 1086
+    },
+    {
+     "f": "u3_2.jpg",
+     "w": 1448,
+     "h": 1086
+    },
+    {
+     "f": "u3_3.jpg",
+     "w": 1448,
+     "h": 1086
+    },
+    {
+     "f": "u3_4.jpg",
+     "w": 1449,
+     "h": 1086
+    },
+    {
+     "f": "u3_5.jpg",
+     "w": 1448,
+     "h": 1086
+    }
+   ],
+   "pick": false,
+   "ll": [
+    13.7265,
+    100.5838
+   ],
+   "around": [
+    [
+     "transit",
+     "Ekkamai BTS",
+     939,
+     "walk"
+    ],
+    [
+     "supermarket",
+     "Foodland",
+     2038,
+     "road"
+    ],
+    [
+     "school",
+     "Wells International School",
+     1939,
+     "road"
+    ],
+    [
+     "hospital",
+     "Kluai Nam Thai Hospital",
+     2442,
+     "road"
+    ],
+    [
+     "park",
+     "Benchasiri Park",
+     1839,
+     "line"
+    ],
+    [
+     "mall",
+     "Gateway Ekamai",
+     2005,
+     "road"
+    ],
+    [
+     "expressway",
+     "Phra Khanong",
+     3222,
+     "road"
+    ]
+   ]
+  },
+  {
+   "name": "Rhythm Ekkamai Estate",
+   "area": "Ekkamai, next to Thonglor",
+   "price": "115,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 2,
+    "baths": 2,
+    "sqm": 85.5,
+    "floor": 17
+   },
+   "highlights": [
+    "Corner unit with glass on two sides",
+    "Open city view",
+    "Storage room and 2 parking spaces"
+   ],
+   "photos": [
+    {
+     "f": "u4_1.jpg",
+     "w": 1600,
+     "h": 747
+    },
+    {
+     "f": "u4_2.jpg",
+     "w": 1600,
+     "h": 900
+    },
+    {
+     "f": "u4_3.jpg",
+     "w": 1448,
+     "h": 1086
+    },
+    {
+     "f": "u4_4.jpg",
+     "w": 1600,
+     "h": 900
+    },
+    {
+     "f": "u4_5.jpg",
+     "w": 747,
+     "h": 1600
+    }
+   ],
+   "pick": false,
+   "ll": [
+    13.72945,
+    100.5857
+   ],
+   "around": [
+    [
+     "transit",
+     "Ekkamai BTS",
+     1180,
+     "walk"
+    ],
+    [
+     "supermarket",
+     "Foodland",
+     927,
+     "road"
+    ],
+    [
+     "school",
+     "Wells International School",
+     2599,
+     "road"
+    ],
+    [
+     "hospital",
+     "Samitivej Sukhumvit Hospital",
+     1505,
+     "road"
+    ],
+    [
+     "park",
+     "Benchasiri Park",
+     1993,
+     "line"
+    ],
+    [
+     "mall",
+     "Market Place Thonglor",
+     1037,
+     "road"
+    ],
+    [
+     "expressway",
+     "Phra Khanong",
+     3481,
+     "road"
+    ]
+   ]
+  }
+ ],
+ "wa": "66949937880",
+ "line": "https://line.me/R/ti/p/@194ecehr",
+ "slots": [
+  "2027-01-09T10:30",
+  "2027-01-09T14:30",
+  "2027-01-11T10:30",
+  "2027-01-11T14:30"
+ ],
+ "brief": [
+  [
+   "budget",
+   "100,000 baht a month and up"
+  ],
+  [
+   "area",
+   "Phrom Phong, Thonglor and Sathorn"
+  ]
+ ],
+ "client_type": "expat_working",
+ "video_option": false,
+ "map": true,
+ "anchors": []
+}

@@ -1,0 +1,205 @@
+{
+ "name": "Nishant",
+ "lang": "en",
+ "units": [
+  {
+   "name": "Chapter Thonglor 25",
+   "area": "Thonglor",
+   "price": "48,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 2,
+    "baths": 2,
+    "sqm": 58,
+    "floor": 3
+   },
+   "highlights": [
+    "Corner unit with a pool view",
+    "Free shuttle to the BTS",
+    "Pool, gym and a co working space"
+   ],
+   "photos": [
+    {
+     "f": "u1_1.jpg",
+     "w": 1477,
+     "h": 1108
+    },
+    {
+     "f": "u1_2.jpg",
+     "w": 1108,
+     "h": 1477
+    },
+    {
+     "f": "u1_3.jpg",
+     "w": 1108,
+     "h": 1477
+    },
+    {
+     "f": "u1_4.jpg",
+     "w": 1108,
+     "h": 1477
+    },
+    {
+     "f": "u1_5.jpg",
+     "w": 1477,
+     "h": 1108
+    }
+   ],
+   "pick": true
+  },
+  {
+   "name": "The Address Sukhumvit 28",
+   "area": "Phrom Phong",
+   "price": "45,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 2,
+    "baths": 2,
+    "sqm": 68
+   },
+   "highlights": [
+    "Open city view from the living room and bedrooms",
+    "Separate kitchen counter and dining area",
+    "Desk in the bedroom"
+   ],
+   "photos": [
+    {
+     "f": "u2_1.jpg",
+     "w": 1600,
+     "h": 900
+    },
+    {
+     "f": "u2_2.jpg",
+     "w": 1600,
+     "h": 900
+    },
+    {
+     "f": "u2_3.jpg",
+     "w": 1600,
+     "h": 900
+    },
+    {
+     "f": "u2_4.jpg",
+     "w": 1600,
+     "h": 900
+    },
+    {
+     "f": "u2_5.jpg",
+     "w": 1600,
+     "h": 900
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "Siamese39",
+   "area": "Phrom Phong, Sukhumvit 39",
+   "price": "37,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 2,
+    "baths": 2,
+    "sqm": 67,
+    "floor": 3
+   },
+   "highlights": [
+    "Bathtub in the main bathroom",
+    "Boutique building on Sukhumvit 39",
+    "Near EmQuartier and Emporium"
+   ],
+   "photos": [
+    {
+     "f": "u3_1.jpg",
+     "w": 1447,
+     "h": 1087
+    },
+    {
+     "f": "u3_2.jpg",
+     "w": 1448,
+     "h": 1086
+    },
+    {
+     "f": "u3_3.jpg",
+     "w": 1448,
+     "h": 1086
+    },
+    {
+     "f": "u3_4.jpg",
+     "w": 1448,
+     "h": 1086
+    },
+    {
+     "f": "u3_5.jpg",
+     "w": 1448,
+     "h": 1086
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "Keyne by Sansiri",
+   "area": "Near BTS Thong Lo",
+   "price": "50,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 2,
+    "baths": 2,
+    "sqm": 81,
+    "floor": 24
+   },
+   "highlights": [
+    "Duplex over 2 floors",
+    "Double height living room with a 6.24 m ceiling",
+    "Bathtub and a parking space"
+   ],
+   "photos": [
+    {
+     "f": "u4_1.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u4_2.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u4_3.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u4_4.jpg",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "f": "u4_5.jpg",
+     "w": 1600,
+     "h": 1200
+    }
+   ],
+   "pick": false
+  }
+ ],
+ "wa": "66949937880",
+ "line": "https://line.me/R/ti/p/@194ecehr",
+ "slots": [
+  "2027-01-09T10:30",
+  "2027-01-09T14:30",
+  "2027-01-11T10:30",
+  "2027-01-11T14:30"
+ ],
+ "brief": [
+  [
+   "budget",
+   "Around 50,000 baht a month"
+  ],
+  [
+   "area",
+   "Thonglor or Phrom Phong"
+  ]
+ ],
+ "client_type": "expat_working",
+ "video_option": false
+}

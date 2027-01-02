@@ -1,0 +1,390 @@
+{
+ "name": "Jameson",
+ "lang": "en",
+ "units": [
+  {
+   "name": "Ekkamai House",
+   "area": "Ekkamai Soi 10",
+   "price": "220,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 3,
+    "baths": 4,
+    "sqm": 580
+   },
+   "highlights": [
+    "Over 360 sqm of living space inside the 580 total",
+    "Lift to every floor and a roof terrace",
+    "Maid room and 3 parking spaces"
+   ],
+   "photos": [
+    {
+     "f": "u1_1.jpg",
+     "w": 1600,
+     "h": 1066
+    },
+    {
+     "f": "u1_2.jpg",
+     "w": 1600,
+     "h": 1066
+    },
+    {
+     "f": "u1_3.jpg",
+     "w": 1600,
+     "h": 1066
+    },
+    {
+     "f": "u1_4.jpg",
+     "w": 1600,
+     "h": 1066
+    },
+    {
+     "f": "u1_5.jpg",
+     "w": 1600,
+     "h": 1066
+    }
+   ],
+   "pick": true,
+   "ll": [
+    13.7291,
+    100.59
+   ],
+   "around": [
+    [
+     "transit",
+     "Ekkamai BTS",
+     1591,
+     "walk"
+    ],
+    [
+     "supermarket",
+     "Foodland",
+     1338,
+     "road"
+    ],
+    [
+     "school",
+     "Bangkok Prep Campus",
+     2872,
+     "road"
+    ],
+    [
+     "hospital",
+     "Samitivej Sukhumvit Hospital",
+     1916,
+     "road"
+    ],
+    [
+     "park",
+     "Benchasiri Park",
+     2459,
+     "line"
+    ],
+    [
+     "mall",
+     "Market Place Thonglor",
+     1448,
+     "road"
+    ],
+    [
+     "expressway",
+     "Phatthanakan",
+     2680,
+     "road"
+    ]
+   ]
+  },
+  {
+   "name": "The Waterford Thonglor 11",
+   "area": "Thonglor Soi 11",
+   "price": "100,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 3,
+    "baths": 3,
+    "sqm": 400,
+    "floor": 12
+   },
+   "highlights": [
+    "Top floor penthouse",
+    "Wide living room with a city view",
+    "Maid room with its own bathroom"
+   ],
+   "photos": [
+    {
+     "f": "u2_1.jpg",
+     "w": 1477,
+     "h": 1108
+    },
+    {
+     "f": "u2_2.jpg",
+     "w": 1477,
+     "h": 1108
+    },
+    {
+     "f": "u2_3.jpg",
+     "w": 1477,
+     "h": 1108
+    },
+    {
+     "f": "u2_4.jpg",
+     "w": 1477,
+     "h": 1108
+    },
+    {
+     "f": "u2_5.jpg",
+     "w": 1477,
+     "h": 1108
+    }
+   ],
+   "pick": false,
+   "ll": [
+    13.730741,
+    100.578724
+   ],
+   "around": [
+    [
+     "transit",
+     "Thong Lo BTS",
+     1096,
+     "walk"
+    ],
+    [
+     "supermarket",
+     "Foodland",
+     562,
+     "road"
+    ],
+    [
+     "school",
+     "Wells International School",
+     2088,
+     "road"
+    ],
+    [
+     "hospital",
+     "Samitivej Sukhumvit Hospital",
+     831,
+     "road"
+    ],
+    [
+     "park",
+     "Benchasiri Park",
+     1236,
+     "line"
+    ],
+    [
+     "mall",
+     "Market Place Thonglor",
+     767,
+     "road"
+    ],
+    [
+     "expressway",
+     "Asok",
+     4399,
+     "road"
+    ]
+   ]
+  },
+  {
+   "name": "Baan Klang Krung Thonglor",
+   "area": "Thonglor Soi 14, opposite J Avenue",
+   "price": "120,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 4,
+    "baths": 6
+   },
+   "highlights": [
+    "300 to 400 sqm over 4 floors, high ceiling living room",
+    "Quiet lane with security all day",
+    "Maid room, 2 parking spaces and a playground"
+   ],
+   "photos": [
+    {
+     "f": "u3_1.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u3_2.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u3_3.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u3_4.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u3_5.jpg",
+     "w": 1600,
+     "h": 1200
+    }
+   ],
+   "pick": false,
+   "ll": [
+    13.733476,
+    100.582916
+   ],
+   "around": [
+    [
+     "transit",
+     "Thong Lo BTS",
+     1362,
+     "walk"
+    ],
+    [
+     "supermarket",
+     "Villa Market",
+     290,
+     "road"
+    ],
+    [
+     "school",
+     "Wells International School",
+     2100,
+     "road"
+    ],
+    [
+     "hospital",
+     "Samitivej Sukhumvit Hospital",
+     770,
+     "road"
+    ],
+    [
+     "park",
+     "Benchasiri Park",
+     1721,
+     "line"
+    ],
+    [
+     "mall",
+     "Market Place Thonglor",
+     302,
+     "road"
+    ],
+    [
+     "expressway",
+     "Ramkhamhaeng",
+     3581,
+     "road"
+    ]
+   ]
+  },
+  {
+   "name": "Townhome next to Royce",
+   "area": "Sukhumvit 31",
+   "price": "120,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 4,
+    "sqm": 450
+   },
+   "highlights": [
+    "450 sqm of living space",
+    "Large kitchen with an island",
+    "18 month minimum lease"
+   ],
+   "photos": [
+    {
+     "f": "u4_1.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u4_2.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u4_3.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u4_4.jpg",
+     "w": 1600,
+     "h": 1200
+    }
+   ],
+   "pick": false,
+   "ll": [
+    13.740273,
+    100.566009
+   ],
+   "around": [
+    [
+     "transit",
+     "Sukhumvit MRT",
+     865,
+     "walk"
+    ],
+    [
+     "supermarket",
+     "UFM Fuji",
+     1043,
+     "road"
+    ],
+    [
+     "school",
+     "Anglo Singapore International School",
+     899,
+     "road"
+    ],
+    [
+     "hospital",
+     "Praram 9 Hospital",
+     2972,
+     "road"
+    ],
+    [
+     "park",
+     "Benchasiri Park",
+     1095,
+     "line"
+    ],
+    [
+     "mall",
+     "EMSPHERE",
+     1435,
+     "road"
+    ],
+    [
+     "expressway",
+     "Asok",
+     2718,
+     "road"
+    ]
+   ]
+  }
+ ],
+ "wa": "66949937880",
+ "line": "https://line.me/R/ti/p/@194ecehr",
+ "slots": [
+  "2027-01-09T10:30",
+  "2027-01-09T14:30",
+  "2027-01-11T10:30",
+  "2027-01-11T14:30"
+ ],
+ "brief": [
+  [
+   "budget",
+   "100,000 baht a month and up"
+  ],
+  [
+   "area",
+   "Thonglor and close by"
+  ]
+ ],
+ "client_type": "expat_working",
+ "video_option": false,
+ "map": true,
+ "anchors": []
+}

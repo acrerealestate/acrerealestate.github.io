@@ -1,0 +1,206 @@
+{
+ "name": "Luis",
+ "lang": "en",
+ "units": [
+  {
+   "name": "Keyne by Sansiri",
+   "area": "Near BTS Thong Lo",
+   "price": "50,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 2,
+    "baths": 2,
+    "sqm": 81,
+    "floor": 24
+   },
+   "highlights": [
+    "Duplex over 2 floors",
+    "Double height living room with a 6.24 m ceiling",
+    "Bathtub and a parking space"
+   ],
+   "photos": [
+    {
+     "f": "u1_1.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u1_2.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u1_3.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u1_4.jpg",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "f": "u1_5.jpg",
+     "w": 1600,
+     "h": 1200
+    }
+   ],
+   "pick": true
+  },
+  {
+   "name": "KnightsBridge Space Sukhumvit Rama 4",
+   "area": "Near BTS Phra Khanong",
+   "price": "38,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 2,
+    "baths": 1,
+    "sqm": 35,
+    "floor": 25
+   },
+   "highlights": [
+    "2 bedroom duplex with tall windows",
+    "High floor with an open view",
+    "1 year lease"
+   ],
+   "photos": [
+    {
+     "f": "u2_1.jpg",
+     "w": 1108,
+     "h": 1477
+    },
+    {
+     "f": "u2_2.jpg",
+     "w": 1280,
+     "h": 721
+    },
+    {
+     "f": "u2_3.jpg",
+     "w": 721,
+     "h": 1280
+    },
+    {
+     "f": "u2_4.jpg",
+     "w": 541,
+     "h": 960
+    },
+    {
+     "f": "u2_5.jpg",
+     "w": 541,
+     "h": 960
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "Culture Thonglor",
+   "area": "Sukhumvit 59, near BTS Thong Lo",
+   "price": "33,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 36,
+    "floor": 21
+   },
+   "highlights": [
+    "1 bedroom duplex with a 4.3 m ceiling",
+    "250 m to BTS Thong Lo",
+    "Pool, onsen and a co working space"
+   ],
+   "photos": [
+    {
+     "f": "u3_1.jpg",
+     "w": 864,
+     "h": 1152
+    },
+    {
+     "f": "u3_2.jpg",
+     "w": 863,
+     "h": 1152
+    },
+    {
+     "f": "u3_3.jpg",
+     "w": 863,
+     "h": 1152
+    },
+    {
+     "f": "u3_4.jpg",
+     "w": 863,
+     "h": 1152
+    },
+    {
+     "f": "u3_5.jpg",
+     "w": 863,
+     "h": 1152
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "Ideo Rama 9 Asoke",
+   "area": "Rama 9, near MRT Phra Ram 9",
+   "price": "45,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 2,
+    "baths": 1,
+    "sqm": 52,
+    "floor": 33
+   },
+   "highlights": [
+    "2 bedroom duplex on a high floor",
+    "4.25 m ceiling",
+    "Newly furnished, ready from February"
+   ],
+   "photos": [
+    {
+     "f": "u4_1.jpg",
+     "w": 1597,
+     "h": 1600
+    },
+    {
+     "f": "u4_2.jpg",
+     "w": 1600,
+     "h": 1589
+    },
+    {
+     "f": "u4_3.jpg",
+     "w": 1600,
+     "h": 1592
+    },
+    {
+     "f": "u4_4.jpg",
+     "w": 1600,
+     "h": 1423
+    },
+    {
+     "f": "u4_5.jpg",
+     "w": 1587,
+     "h": 1600
+    }
+   ],
+   "pick": false
+  }
+ ],
+ "wa": "66949937880",
+ "line": "https://line.me/R/ti/p/@194ecehr",
+ "slots": [
+  "2027-01-09T10:30",
+  "2027-01-09T14:30",
+  "2027-01-11T10:30",
+  "2027-01-11T14:30"
+ ],
+ "brief": [
+  [
+   "budget",
+   "35,000 to 50,000 baht a month"
+  ],
+  [
+   "area",
+   "On or near Sukhumvit"
+  ]
+ ],
+ "client_type": "expat_working",
+ "video_option": false
+}
