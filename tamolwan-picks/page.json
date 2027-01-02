@@ -1,0 +1,256 @@
+{
+ "name": "Tamolwan",
+ "lang": "en",
+ "units": [
+  {
+   "name": "Noble Ploenchit",
+   "area": "Joined to BTS Phloen Chit",
+   "price": "40,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 49,
+    "floor": 28
+   },
+   "highlights": [
+    "Custom built interior with a work desk",
+    "Skywalk to BTS Phloen Chit",
+    "Private lift, pool, gym and sauna"
+   ],
+   "photos": [
+    {
+     "f": "u1_1.jpg",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "f": "u1_2.jpg",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "f": "u1_3.jpg",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "f": "u1_4.jpg",
+     "w": 1086,
+     "h": 1448
+    },
+    {
+     "f": "u1_5.jpg",
+     "w": 1200,
+     "h": 1600
+    }
+   ],
+   "pick": true,
+   "building": "Noble Ploenchit"
+  },
+  {
+   "name": "Life One Wireless",
+   "area": "Wireless Road, near BTS Phloen Chit",
+   "price": "38,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": "1+1",
+    "baths": 1,
+    "sqm": 45,
+    "floor": 27
+   },
+   "highlights": [
+    "Bright corner unit",
+    "Extra room for work or a second bed",
+    "Rooftop pool, gym and sauna"
+   ],
+   "photos": [
+    {
+     "f": "u2_1.jpg",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "f": "u2_2.jpg",
+     "w": 1280,
+     "h": 1600
+    },
+    {
+     "f": "u2_3.jpg",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "f": "u2_4.jpg",
+     "w": 1165,
+     "h": 1600
+    },
+    {
+     "f": "u2_5.jpg",
+     "w": 1200,
+     "h": 1600
+    }
+   ],
+   "pick": false,
+   "building": "Life One Wireless"
+  },
+  {
+   "name": "Life One Wireless",
+   "area": "Wireless Road, near BTS Phloen Chit",
+   "price": "50,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 2,
+    "baths": 2,
+    "sqm": 63,
+    "floor": 11
+   },
+   "highlights": [
+    "The bigger one, 63 sqm with 2 bathrooms",
+    "Separate dining area and a city view",
+    "Desk in the bedroom"
+   ],
+   "photos": [
+    {
+     "f": "u3_1.jpg",
+     "w": 1280,
+     "h": 960
+    },
+    {
+     "f": "u3_2.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u3_3.jpg",
+     "w": 1280,
+     "h": 960
+    },
+    {
+     "f": "u3_4.jpg",
+     "w": 960,
+     "h": 1280
+    },
+    {
+     "f": "u3_5.jpg",
+     "w": 1280,
+     "h": 960
+    }
+   ],
+   "pick": false,
+   "building": "Life One Wireless"
+  },
+  {
+   "name": "The Address Chidlom",
+   "area": "Chidlom",
+   "price": "36,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 58,
+    "floor": 18
+   },
+   "highlights": [
+    "58 sqm, big for a 1 bed",
+    "Bathtub next to the bedroom",
+    "Bright bedroom with a city view"
+   ],
+   "photos": [
+    {
+     "f": "u4_1.jpg",
+     "w": 900,
+     "h": 1600
+    },
+    {
+     "f": "u4_2.jpg",
+     "w": 900,
+     "h": 1600
+    },
+    {
+     "f": "u4_3.jpg",
+     "w": 900,
+     "h": 1600
+    },
+    {
+     "f": "u4_4.jpg",
+     "w": 900,
+     "h": 1600
+    },
+    {
+     "f": "u4_5.jpg",
+     "w": 900,
+     "h": 1600
+    }
+   ],
+   "pick": false,
+   "building": "The Address Chidlom"
+  },
+  {
+   "name": "28 Chidlom",
+   "area": "Chidlom",
+   "price": "37,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 35,
+    "floor": 8
+   },
+   "highlights": [
+    "5 minutes on foot to BTS Chit Lom",
+    "Across the road from Central Chidlom",
+    "Garden view and a dressing room"
+   ],
+   "photos": [
+    {
+     "f": "u5_1.jpg",
+     "w": 1109,
+     "h": 1479
+    },
+    {
+     "f": "u5_2.jpg",
+     "w": 1109,
+     "h": 1479
+    },
+    {
+     "f": "u5_3.jpg",
+     "w": 1109,
+     "h": 1479
+    },
+    {
+     "f": "u5_4.jpg",
+     "w": 1109,
+     "h": 1479
+    },
+    {
+     "f": "u5_5.jpg",
+     "w": 1109,
+     "h": 1479
+    }
+   ],
+   "pick": false,
+   "building": "28 Chidlom"
+  }
+ ],
+ "wa": "66949937880",
+ "line": "https://line.me/R/ti/p/@194ecehr",
+ "slots": [
+  "2027-01-09T10:30",
+  "2027-01-09T14:30",
+  "2027-01-11T10:30",
+  "2027-01-11T14:30"
+ ],
+ "brief": [
+  [
+   "budget",
+   "35,000 to 50,000 baht a month"
+  ],
+  [
+   "area",
+   "Phloen Chit and Chidlom"
+  ]
+ ],
+ "client_type": "expat_working",
+ "video_option": false
+}

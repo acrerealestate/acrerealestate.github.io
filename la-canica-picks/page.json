@@ -1,0 +1,164 @@
+{
+ "name": "",
+ "lang": "en",
+ "units": [
+  {
+   "name": "Ceil by Sansiri",
+   "area": "Ekkamai Soi 12",
+   "price": "28,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 47,
+    "floor": 8
+   },
+   "highlights": [
+    "Low rise corner unit with a pool view",
+    "Separate living, dining and bedroom",
+    "200 m to Donki Mall"
+   ],
+   "photos": [
+    {
+     "f": "u1_1.jpg",
+     "w": 1280,
+     "h": 960
+    },
+    {
+     "f": "u1_2.jpg",
+     "w": 1280,
+     "h": 960
+    },
+    {
+     "f": "u1_3.jpg",
+     "w": 1280,
+     "h": 960
+    },
+    {
+     "f": "u1_4.jpg",
+     "w": 1280,
+     "h": 960
+    },
+    {
+     "f": "u1_5.jpg",
+     "w": 1280,
+     "h": 960
+    }
+   ],
+   "pick": true,
+   "building": "Ceil by Sansiri"
+  },
+  {
+   "name": "Quintara Treehaus Sukhumvit 42",
+   "area": "Ekkamai, 400 m to BTS Ekkamai",
+   "price": "25,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 41,
+    "floor": 6
+   },
+   "highlights": [
+    "Low rise, 400 m to BTS Ekkamai and Gateway",
+    "Pool view and a work desk",
+    "Washer, 55 inch TV and a fitted kitchen"
+   ],
+   "photos": [
+    {
+     "f": "u2_1.jpg",
+     "w": 1440,
+     "h": 1080
+    },
+    {
+     "f": "u2_2.jpg",
+     "w": 1440,
+     "h": 1080
+    },
+    {
+     "f": "u2_3.jpg",
+     "w": 1440,
+     "h": 1080
+    },
+    {
+     "f": "u2_4.jpg",
+     "w": 1440,
+     "h": 1080
+    },
+    {
+     "f": "u2_5.jpg",
+     "w": 1440,
+     "h": 1080
+    }
+   ],
+   "pick": false,
+   "building": "Quintara Treehaus Sukhumvit 42"
+  },
+  {
+   "name": "Hasu Haus",
+   "area": "T77, On Nut",
+   "price": "25,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 38,
+    "floor": 4
+   },
+   "highlights": [
+    "Low rise set around gardens and a canal",
+    "Shuttle to BTS On Nut, 1.5 km",
+    "Pool, gym, co working space and parking"
+   ],
+   "photos": [
+    {
+     "f": "u3_1.jpg",
+     "w": 1000,
+     "h": 750
+    },
+    {
+     "f": "u3_2.jpg",
+     "w": 1280,
+     "h": 960
+    },
+    {
+     "f": "u3_3.jpg",
+     "w": 1000,
+     "h": 750
+    },
+    {
+     "f": "u3_4.jpg",
+     "w": 1000,
+     "h": 750
+    },
+    {
+     "f": "u3_5.jpg",
+     "w": 1000,
+     "h": 750
+    }
+   ],
+   "pick": false,
+   "building": "Hasu Haus"
+  }
+ ],
+ "wa": "66949937880",
+ "line": "https://line.me/R/ti/p/@194ecehr",
+ "slots": [
+  "2027-01-09T10:30",
+  "2027-01-09T14:30",
+  "2027-01-11T10:30",
+  "2027-01-11T14:30"
+ ],
+ "brief": [
+  [
+   "budget",
+   "30,000 baht a month"
+  ],
+  [
+   "area",
+   "Thonglor, Ekkamai and Sukhumvit, low rise"
+  ]
+ ],
+ "client_type": "expat_working",
+ "video_option": false
+}

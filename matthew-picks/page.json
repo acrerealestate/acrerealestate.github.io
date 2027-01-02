@@ -1,0 +1,526 @@
+{
+ "name": "Matthew",
+ "lang": "en",
+ "units": [
+  {
+   "name": "The Estelle Phrom Phong",
+   "area": "Phrom Phong, Sukhumvit 26",
+   "price": "75,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 58,
+    "floor": 19
+   },
+   "highlights": [
+    "Hotel style interior with a balcony",
+    "Near BTS Phrom Phong",
+    "Comes with 1 parking space"
+   ],
+   "photos": [
+    {
+     "f": "u1_1.jpg",
+     "w": 1477,
+     "h": 1108
+    },
+    {
+     "f": "u1_2.jpg",
+     "w": 1477,
+     "h": 1108
+    },
+    {
+     "f": "u1_3.jpg",
+     "w": 1477,
+     "h": 1108
+    },
+    {
+     "f": "u1_4.jpg",
+     "w": 1477,
+     "h": 1108
+    },
+    {
+     "f": "u1_5.jpg",
+     "w": 1477,
+     "h": 1108
+    }
+   ],
+   "pick": true,
+   "ll": [
+    13.728563,
+    100.57123
+   ],
+   "around": [
+    [
+     "transit",
+     "Phrom Phong BTS",
+     302,
+     "walk"
+    ],
+    [
+     "supermarket",
+     "Villa Market",
+     1037,
+     "road"
+    ],
+    [
+     "school",
+     "Wells International School",
+     1003,
+     "road"
+    ],
+    [
+     "hospital",
+     "Samitivej Sukhumvit Hospital",
+     1702,
+     "road"
+    ],
+    [
+     "park",
+     "Benchasiri Park",
+     478,
+     "line"
+    ],
+    [
+     "mall",
+     "Emporium Bangkok",
+     388,
+     "road"
+    ],
+    [
+     "expressway",
+     "Port",
+     2766,
+     "road"
+    ]
+   ]
+  },
+  {
+   "name": "39 by Sansiri",
+   "area": "Phrom Phong, Sukhumvit 39",
+   "price": "58,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 2,
+    "baths": 2,
+    "sqm": 81
+   },
+   "highlights": [
+    "Bathtub by the window",
+    "Second room set up as a study",
+    "Living room open to the kitchen"
+   ],
+   "photos": [
+    {
+     "f": "u2_1.jpg",
+     "w": 1479,
+     "h": 1109
+    },
+    {
+     "f": "u2_2.jpg",
+     "w": 1479,
+     "h": 1109
+    },
+    {
+     "f": "u2_3.jpg",
+     "w": 1479,
+     "h": 1109
+    },
+    {
+     "f": "u2_4.jpg",
+     "w": 1479,
+     "h": 1109
+    },
+    {
+     "f": "u2_5.jpg",
+     "w": 1479,
+     "h": 1109
+    },
+    {
+     "f": "u2_6.jpg",
+     "w": 1109,
+     "h": 1479
+    },
+    {
+     "f": "u2_7.jpg",
+     "w": 1479,
+     "h": 1109
+    },
+    {
+     "f": "u2_8.jpg",
+     "w": 1109,
+     "h": 1479
+    },
+    {
+     "f": "u2_9.jpg",
+     "w": 1479,
+     "h": 1109
+    },
+    {
+     "f": "u2_10.jpg",
+     "w": 1479,
+     "h": 1109
+    },
+    {
+     "f": "u2_11.jpg",
+     "w": 1479,
+     "h": 1109
+    },
+    {
+     "f": "u2_12.jpg",
+     "w": 1479,
+     "h": 1109
+    }
+   ],
+   "pick": false,
+   "ll": [
+    13.731766,
+    100.570231
+   ],
+   "around": [
+    [
+     "transit",
+     "Phrom Phong BTS",
+     343,
+     "walk"
+    ],
+    [
+     "supermarket",
+     "UFM Fuji",
+     1049,
+     "road"
+    ],
+    [
+     "school",
+     "Wells International School",
+     1223,
+     "road"
+    ],
+    [
+     "hospital",
+     "Samitivej Sukhumvit Hospital",
+     1312,
+     "road"
+    ],
+    [
+     "park",
+     "Benchasiri Park",
+     348,
+     "line"
+    ],
+    [
+     "mall",
+     "Emporium Bangkok",
+     1048,
+     "road"
+    ],
+    [
+     "expressway",
+     "At Narong",
+     4369,
+     "road"
+    ]
+   ]
+  },
+  {
+   "name": "Noble State 39",
+   "area": "Phrom Phong, Sukhumvit 39",
+   "price": "66,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 2,
+    "baths": 2,
+    "sqm": 60,
+    "floor": 35
+   },
+   "highlights": [
+    "High floor with a warm wood interior",
+    "Free shuttle to BTS Phrom Phong, 550 m",
+    "Pool, gym and sky lounge on top"
+   ],
+   "photos": [
+    {
+     "f": "u3_1.jpg",
+     "w": 1600,
+     "h": 1066
+    },
+    {
+     "f": "u3_2.jpg",
+     "w": 1600,
+     "h": 1066
+    },
+    {
+     "f": "u3_3.jpg",
+     "w": 1600,
+     "h": 1066
+    },
+    {
+     "f": "u3_4.jpg",
+     "w": 1066,
+     "h": 1600
+    },
+    {
+     "f": "u3_5.jpg",
+     "w": 1066,
+     "h": 1600
+    }
+   ],
+   "pick": false,
+   "ll": [
+    13.734296,
+    100.570718
+   ],
+   "around": [
+    [
+     "transit",
+     "Phrom Phong BTS",
+     614,
+     "walk"
+    ],
+    [
+     "supermarket",
+     "Villa Market",
+     840,
+     "road"
+    ],
+    [
+     "school",
+     "Wells International School",
+     1494,
+     "road"
+    ],
+    [
+     "hospital",
+     "Samitivej Sukhumvit Hospital",
+     1119,
+     "road"
+    ],
+    [
+     "park",
+     "Benchasiri Park",
+     562,
+     "line"
+    ],
+    [
+     "mall",
+     "EmQuartier",
+     888,
+     "road"
+    ],
+    [
+     "expressway",
+     "Asok",
+     4914,
+     "road"
+    ]
+   ]
+  },
+  {
+   "name": "The XXXIX by Sansiri",
+   "area": "Phrom Phong, Sukhumvit 39",
+   "price": "65,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 2,
+    "baths": 2,
+    "sqm": 82
+   },
+   "highlights": [
+    "82 sqm on a high floor",
+    "Balcony with a city view",
+    "Walk to BTS Phrom Phong"
+   ],
+   "photos": [
+    {
+     "f": "u4_1.jpg",
+     "w": 960,
+     "h": 639
+    },
+    {
+     "f": "u4_2.jpg",
+     "w": 960,
+     "h": 639
+    },
+    {
+     "f": "u4_3.jpg",
+     "w": 960,
+     "h": 639
+    },
+    {
+     "f": "u4_4.jpg",
+     "w": 960,
+     "h": 639
+    },
+    {
+     "f": "u4_5.jpg",
+     "w": 960,
+     "h": 639
+    }
+   ],
+   "pick": false,
+   "ll": [
+    13.732305,
+    100.570539
+   ],
+   "around": [
+    [
+     "transit",
+     "Phrom Phong BTS",
+     396,
+     "walk"
+    ],
+    [
+     "supermarket",
+     "UFM Fuji",
+     971,
+     "road"
+    ],
+    [
+     "school",
+     "Wells International School",
+     1276,
+     "road"
+    ],
+    [
+     "hospital",
+     "Samitivej Sukhumvit Hospital",
+     1234,
+     "road"
+    ],
+    [
+     "park",
+     "Benchasiri Park",
+     405,
+     "line"
+    ],
+    [
+     "mall",
+     "EmQuartier",
+     1022,
+     "road"
+    ],
+    [
+     "expressway",
+     "Asok",
+     4696,
+     "road"
+    ]
+   ]
+  },
+  {
+   "name": "VIA Botani Sukhumvit 47",
+   "area": "Sukhumvit 47, Phrom Phong side",
+   "price": "55,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 2,
+    "baths": 2,
+    "sqm": 75,
+    "floor": 3
+   },
+   "highlights": [
+    "Quiet low rise, newly redecorated",
+    "Leafy courtyard with a pool and gym",
+    "75 sqm with a separate dining area"
+   ],
+   "photos": [
+    {
+     "f": "u5_1.jpg",
+     "w": 1280,
+     "h": 721
+    },
+    {
+     "f": "u5_2.jpg",
+     "w": 721,
+     "h": 1280
+    },
+    {
+     "f": "u5_3.jpg",
+     "w": 721,
+     "h": 1280
+    },
+    {
+     "f": "u5_4.jpg",
+     "w": 721,
+     "h": 1280
+    },
+    {
+     "f": "u5_5.jpg",
+     "w": 721,
+     "h": 1280
+    }
+   ],
+   "pick": false,
+   "ll": [
+    13.731491,
+    100.574876
+   ],
+   "around": [
+    [
+     "transit",
+     "Phrom Phong BTS",
+     1086,
+     "walk"
+    ],
+    [
+     "supermarket",
+     "UFM Fuji",
+     1182,
+     "road"
+    ],
+    [
+     "school",
+     "Wells International School",
+     925,
+     "road"
+    ],
+    [
+     "hospital",
+     "Samitivej Sukhumvit Hospital",
+     1624,
+     "road"
+    ],
+    [
+     "park",
+     "Benchasiri Park",
+     828,
+     "line"
+    ],
+    [
+     "mall",
+     "Emporium Bangkok",
+     1467,
+     "road"
+    ],
+    [
+     "expressway",
+     "Port",
+     3846,
+     "road"
+    ]
+   ]
+  }
+ ],
+ "wa": "66949937880",
+ "line": "https://line.me/R/ti/p/@194ecehr",
+ "slots": [
+  "2027-01-09T10:30",
+  "2027-01-09T14:30",
+  "2027-01-11T10:30",
+  "2027-01-11T14:30"
+ ],
+ "brief": [
+  [
+   "budget",
+   "50,000 to 75,000 baht a month"
+  ],
+  [
+   "area",
+   "Phrom Phong"
+  ]
+ ],
+ "client_type": "expat_working",
+ "video_option": false,
+ "map": true,
+ "anchors": []
+}

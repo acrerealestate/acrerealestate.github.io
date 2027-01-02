@@ -1,0 +1,407 @@
+{
+ "name": "SeiGuaiLo",
+ "lang": "en",
+ "units": [
+  {
+   "name": "Art Thonglor",
+   "area": "Thonglor 25",
+   "price": "62,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 2,
+    "baths": 2,
+    "sqm": 80,
+    "floor": 5
+   },
+   "highlights": [
+    "Freshly refurbished",
+    "Large living and dining room",
+    "Bathtub in the bathroom"
+   ],
+   "photos": [
+    {
+     "f": "u1_1.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u1_2.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u1_3.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u1_4.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u1_5.jpg",
+     "w": 1600,
+     "h": 1200
+    }
+   ],
+   "pick": true,
+   "ll": [
+    13.74,
+    100.580863
+   ],
+   "around": [
+    [
+     "transit",
+     "Phrom Phong BTS",
+     2080,
+     "walk"
+    ],
+    [
+     "supermarket",
+     "Villa Market",
+     1060,
+     "road"
+    ],
+    [
+     "school",
+     "Modern International School, Bangkok",
+     2433,
+     "road"
+    ],
+    [
+     "hospital",
+     "Camillian Hospital",
+     312,
+     "road"
+    ],
+    [
+     "park",
+     "Benchasiri Park",
+     1808,
+     "line"
+    ],
+    [
+     "mall",
+     "Market Place Thonglor",
+     1072,
+     "road"
+    ],
+    [
+     "expressway",
+     "Asok",
+     3705,
+     "road"
+    ]
+   ]
+  },
+  {
+   "name": "Ideo Q Sukhumvit 36",
+   "area": "Sukhumvit 36, near Thonglor",
+   "price": "62,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 2,
+    "baths": 2,
+    "sqm": 63,
+    "floor": 31
+   },
+   "highlights": [
+    "Corner unit with curved glass and an open view",
+    "Second bed folds away, so it can be a work room",
+    "450 m to BTS Thong Lo, bathtub"
+   ],
+   "photos": [
+    {
+     "f": "u2_1.jpg",
+     "w": 1600,
+     "h": 1066
+    },
+    {
+     "f": "u2_2.jpg",
+     "w": 1600,
+     "h": 1066
+    },
+    {
+     "f": "u2_3.jpg",
+     "w": 1600,
+     "h": 1066
+    },
+    {
+     "f": "u2_4.jpg",
+     "w": 1600,
+     "h": 1066
+    },
+    {
+     "f": "u2_5.jpg",
+     "w": 1600,
+     "h": 1066
+    }
+   ],
+   "pick": false,
+   "ll": [
+    13.720967,
+    100.575674
+   ],
+   "around": [
+    [
+     "transit",
+     "Thong Lo BTS",
+     657,
+     "walk"
+    ],
+    [
+     "supermarket",
+     "UFM Fuji",
+     1406,
+     "road"
+    ],
+    [
+     "school",
+     "Wells International School",
+     1149,
+     "road"
+    ],
+    [
+     "hospital",
+     "Samitivej Sukhumvit Hospital",
+     1848,
+     "road"
+    ],
+    [
+     "park",
+     "Benchasiri Park",
+     1395,
+     "line"
+    ],
+    [
+     "mall",
+     "Emporium Bangkok",
+     1661,
+     "road"
+    ],
+    [
+     "expressway",
+     "At Narong",
+     2750,
+     "road"
+    ]
+   ]
+  },
+  {
+   "name": "Villa Sikhara Thonglor 25",
+   "area": "Thonglor 25",
+   "price": "57,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 2,
+    "baths": 2,
+    "sqm": 122,
+    "floor": 5
+   },
+   "highlights": [
+    "The biggest here, 122 sqm",
+    "Full separate kitchen",
+    "Bathtub, pool, gym and parking"
+   ],
+   "photos": [
+    {
+     "f": "u3_1.jpg",
+     "w": 1448,
+     "h": 1086
+    },
+    {
+     "f": "u3_2.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u3_3.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u3_4.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u3_5.jpg",
+     "w": 1600,
+     "h": 1200
+    }
+   ],
+   "pick": false,
+   "ll": [
+    13.73848,
+    100.58328
+   ],
+   "around": []
+  },
+  {
+   "name": "Keyne by Sansiri",
+   "area": "Near BTS Thong Lo",
+   "price": "50,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 2,
+    "baths": 2,
+    "sqm": 81,
+    "floor": 24
+   },
+   "highlights": [
+    "Duplex over 2 floors",
+    "Double height living room with a 6.24 m ceiling",
+    "Bathtub and a parking space"
+   ],
+   "photos": [
+    {
+     "f": "u4_1.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u4_2.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u4_3.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u4_4.jpg",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "f": "u4_5.jpg",
+     "w": 1600,
+     "h": 1200
+    }
+   ],
+   "pick": false,
+   "ll": [
+    13.724813,
+    100.576869
+   ],
+   "around": [
+    [
+     "transit",
+     "Thong Lo BTS",
+     503,
+     "walk"
+    ],
+    [
+     "supermarket",
+     "UFM Fuji",
+     872,
+     "road"
+    ],
+    [
+     "school",
+     "Wells International School",
+     615,
+     "road"
+    ],
+    [
+     "hospital",
+     "Samitivej Sukhumvit Hospital",
+     1314,
+     "road"
+    ],
+    [
+     "park",
+     "Benchasiri Park",
+     1214,
+     "line"
+    ],
+    [
+     "mall",
+     "Emporium Bangkok",
+     1127,
+     "road"
+    ],
+    [
+     "expressway",
+     "Port",
+     3506,
+     "road"
+    ]
+   ]
+  },
+  {
+   "name": "Park Origin Thonglor",
+   "area": "Thonglor 10, toward Ekkamai",
+   "price": "69,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 2,
+    "baths": 2,
+    "sqm": 66.6,
+    "floor": 38
+   },
+   "highlights": [
+    "The highest floor here",
+    "Kitchen with an island",
+    "On the Ekkamai side of Thonglor"
+   ],
+   "photos": [
+    {
+     "f": "u5_1.jpg",
+     "w": 1477,
+     "h": 1108
+    },
+    {
+     "f": "u5_2.jpg",
+     "w": 1477,
+     "h": 1108
+    },
+    {
+     "f": "u5_3.jpg",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "f": "u5_4.jpg",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "f": "u5_5.jpg",
+     "w": 1200,
+     "h": 1600
+    }
+   ],
+   "pick": false,
+   "ll": [
+    13.7318,
+    100.586
+   ],
+   "around": []
+  }
+ ],
+ "wa": "66949937880",
+ "line": "https://line.me/R/ti/p/@194ecehr",
+ "slots": [
+  "2027-01-09T10:30",
+  "2027-01-09T14:30",
+  "2027-01-11T10:30",
+  "2027-01-11T14:30"
+ ],
+ "brief": [
+  [
+   "budget",
+   "50,000 to 75,000 baht a month"
+  ],
+  [
+   "area",
+   "Ekkamai or Thonglor, 2 bedrooms"
+  ]
+ ],
+ "client_type": "expat_working",
+ "video_option": false,
+ "map": true,
+ "anchors": []
+}

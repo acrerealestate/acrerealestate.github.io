@@ -1,0 +1,265 @@
+{
+ "name": "Vishnu",
+ "lang": "en",
+ "units": [
+  {
+   "name": "Noble State 39",
+   "area": "Phrom Phong, Sukhumvit 39",
+   "price": "40,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 42,
+    "floor": 25
+   },
+   "highlights": [
+    "Brand new corner unit on a high floor",
+    "450 m to BTS Phrom Phong",
+    "Pool, gym and sky lounge"
+   ],
+   "photos": [
+    {
+     "f": "u1_1.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u1_2.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u1_3.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u1_4.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u1_5.jpg",
+     "w": 1600,
+     "h": 1200
+    }
+   ],
+   "pick": true,
+   "building": "Noble State 39"
+  },
+  {
+   "name": "Noble Form Thonglor",
+   "area": "Thonglor",
+   "price": "49,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": "1+1",
+    "baths": 1,
+    "sqm": 53,
+    "floor": 28
+   },
+   "highlights": [
+    "Open view from every room",
+    "Extra room that can hold a desk",
+    "Brand new, Wi-Fi included"
+   ],
+   "photos": [
+    {
+     "f": "u2_1.jpg",
+     "w": 1200,
+     "h": 901
+    },
+    {
+     "f": "u2_2.jpg",
+     "w": 1200,
+     "h": 900
+    },
+    {
+     "f": "u2_3.jpg",
+     "w": 1200,
+     "h": 900
+    },
+    {
+     "f": "u2_4.jpg",
+     "w": 1200,
+     "h": 901
+    },
+    {
+     "f": "u2_5.jpg",
+     "w": 1200,
+     "h": 900
+    },
+    {
+     "f": "u2_6.jpg",
+     "w": 1600,
+     "h": 1201
+    },
+    {
+     "f": "u2_7.jpg",
+     "w": 1600,
+     "h": 1201
+    }
+   ],
+   "pick": false,
+   "building": "Noble Form Thonglor"
+  },
+  {
+   "name": "Ideo Q Sukhumvit 36",
+   "area": "Sukhumvit 36, near Thonglor",
+   "price": "49,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 46,
+    "floor": 38
+   },
+   "highlights": [
+    "Corner unit with curved glass and an open view",
+    "Desk in the living room",
+    "Closed kitchen and a bathtub"
+   ],
+   "photos": [
+    {
+     "f": "u3_1.jpg",
+     "w": 1079,
+     "h": 720
+    },
+    {
+     "f": "u3_2.jpg",
+     "w": 1079,
+     "h": 720
+    },
+    {
+     "f": "u3_3.jpg",
+     "w": 1079,
+     "h": 720
+    },
+    {
+     "f": "u3_4.jpg",
+     "w": 1079,
+     "h": 720
+    },
+    {
+     "f": "u3_5.jpg",
+     "w": 1045,
+     "h": 1567
+    }
+   ],
+   "pick": false,
+   "building": "Ideo Q Sukhumvit 36"
+  },
+  {
+   "name": "Keyne by Sansiri",
+   "area": "Near BTS Thong Lo",
+   "price": "50,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 2,
+    "baths": 2,
+    "sqm": 81,
+    "floor": 24
+   },
+   "highlights": [
+    "Duplex over 2 floors",
+    "Double height living room with a 6.24 m ceiling",
+    "Bathtub and a parking space"
+   ],
+   "photos": [
+    {
+     "f": "u4_1.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u4_2.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u4_3.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u4_4.jpg",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "f": "u4_5.jpg",
+     "w": 1600,
+     "h": 1200
+    }
+   ],
+   "pick": false,
+   "building": "Keyne by Sansiri"
+  },
+  {
+   "name": "Park 24",
+   "area": "Phrom Phong, Sukhumvit 24",
+   "price": "42,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 2,
+    "baths": 1,
+    "sqm": 55
+   },
+   "highlights": [
+    "Two bedrooms with an open city view",
+    "Rooftop pool, sauna and co working space",
+    "Fitted kitchen with a washer"
+   ],
+   "photos": [
+    {
+     "f": "u5_1.jpg",
+     "w": 1200,
+     "h": 900
+    },
+    {
+     "f": "u5_2.jpg",
+     "w": 1200,
+     "h": 900
+    },
+    {
+     "f": "u5_3.jpg",
+     "w": 960,
+     "h": 1280
+    },
+    {
+     "f": "u5_4.jpg",
+     "w": 960,
+     "h": 1280
+    },
+    {
+     "f": "u5_5.jpg",
+     "w": 960,
+     "h": 1280
+    }
+   ],
+   "pick": false,
+   "building": "Park 24"
+  }
+ ],
+ "wa": "66949937880",
+ "line": "https://line.me/R/ti/p/@194ecehr",
+ "slots": [
+  "2027-01-09T10:30",
+  "2027-01-09T14:30",
+  "2027-01-11T10:30",
+  "2027-01-11T14:30"
+ ],
+ "brief": [
+  [
+   "budget",
+   "35,000 to 50,000 baht a month"
+  ],
+  [
+   "area",
+   "Thonglor or Phrom Phong"
+  ]
+ ],
+ "client_type": "expat_working",
+ "video_option": false
+}

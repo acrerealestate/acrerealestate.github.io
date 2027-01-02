@@ -1,0 +1,210 @@
+{
+ "name": "Max",
+ "lang": "en",
+ "units": [
+  {
+   "name": "C Ekkamai",
+   "area": "Ekkamai, Sukhumvit 63",
+   "price": "30,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 42,
+    "floor": 40
+   },
+   "highlights": [
+    "Loft on a very high floor",
+    "Open view with no tower in front",
+    "Built in furniture, bedroom upstairs"
+   ],
+   "photos": [
+    {
+     "f": "u1_1.jpg",
+     "w": 1132,
+     "h": 1390
+    },
+    {
+     "f": "u1_2.jpg",
+     "w": 1119,
+     "h": 1406
+    },
+    {
+     "f": "u1_3.jpg",
+     "w": 1095,
+     "h": 1437
+    },
+    {
+     "f": "u1_4.jpg",
+     "w": 1107,
+     "h": 1421
+    },
+    {
+     "f": "u1_5.jpg",
+     "w": 1144,
+     "h": 1375
+    }
+   ],
+   "pick": true,
+   "building": "C Ekkamai"
+  },
+  {
+   "name": "The Crest Sukhumvit 34",
+   "area": "Sukhumvit 34, near Thonglor",
+   "price": "28,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 35.78,
+    "floor": 11
+   },
+   "highlights": [
+    "Designer interior with a kitchen island",
+    "South side with an open view",
+    "Fully furnished"
+   ],
+   "photos": [
+    {
+     "f": "u2_1.jpg",
+     "w": 1440,
+     "h": 960
+    },
+    {
+     "f": "u2_2.jpg",
+     "w": 1440,
+     "h": 960
+    },
+    {
+     "f": "u2_3.jpg",
+     "w": 1440,
+     "h": 960
+    },
+    {
+     "f": "u2_4.jpg",
+     "w": 1440,
+     "h": 960
+    },
+    {
+     "f": "u2_5.jpg",
+     "w": 843,
+     "h": 1265
+    }
+   ],
+   "pick": false,
+   "building": "The Crest Sukhumvit 34"
+  },
+  {
+   "name": "The Fine Bangkok Ekkamai 12",
+   "area": "Ekkamai 12, Thonglor side",
+   "price": "28,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 35,
+    "floor": 16
+   },
+   "highlights": [
+    "Washer, dryer and a bathtub",
+    "140 m to Donki Mall",
+    "Free shuttle to BTS Thong Lo and Ekkamai"
+   ],
+   "photos": [
+    {
+     "f": "u3_1.jpg",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "f": "u3_2.jpg",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "f": "u3_3.jpg",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "f": "u3_4.jpg",
+     "w": 1311,
+     "h": 1600
+    },
+    {
+     "f": "u3_5.jpg",
+     "w": 1200,
+     "h": 1600
+    }
+   ],
+   "pick": false,
+   "building": "The Fine Bangkok Ekkamai 12"
+  },
+  {
+   "name": "Via 49",
+   "area": "Sukhumvit 49, between Phrom Phong and Thonglor",
+   "price": "29,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 46,
+    "floor": 8
+   },
+   "highlights": [
+    "Newly renovated, 46 sqm",
+    "Bathtub and an open view",
+    "Living room opens to a balcony"
+   ],
+   "photos": [
+    {
+     "f": "u4_1.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u4_2.jpg",
+     "w": 1280,
+     "h": 960
+    },
+    {
+     "f": "u4_3.jpg",
+     "w": 960,
+     "h": 1280
+    },
+    {
+     "f": "u4_4.jpg",
+     "w": 1280,
+     "h": 960
+    },
+    {
+     "f": "u4_5.jpg",
+     "w": 960,
+     "h": 1280
+    }
+   ],
+   "pick": false,
+   "building": "Via 49"
+  }
+ ],
+ "wa": "66949937880",
+ "line": "https://line.me/R/ti/p/@194ecehr",
+ "slots": [
+  "2027-01-09T10:30",
+  "2027-01-09T14:30",
+  "2027-01-11T10:30",
+  "2027-01-11T14:30"
+ ],
+ "brief": [
+  [
+   "budget",
+   "Up to 30,000 baht a month"
+  ],
+  [
+   "area",
+   "Thonglor and the Sukhumvit line"
+  ]
+ ],
+ "client_type": "expat_working",
+ "video_option": false
+}

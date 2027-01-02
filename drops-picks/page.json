@@ -1,0 +1,255 @@
+{
+ "name": "",
+ "lang": "en",
+ "units": [
+  {
+   "name": "Edge by Sansiri Sukhumvit 23",
+   "area": "Asoke",
+   "price": "40,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 48,
+    "floor": 19
+   },
+   "highlights": [
+    "Big corner 1 bed",
+    "Next to BTS Asok and MRT Sukhumvit",
+    "Near Terminal 21"
+   ],
+   "photos": [
+    {
+     "f": "u1_1.jpg",
+     "w": 1170,
+     "h": 867
+    },
+    {
+     "f": "u1_2.jpg",
+     "w": 1170,
+     "h": 934
+    },
+    {
+     "f": "u1_3.jpg",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "f": "u1_4.jpg",
+     "w": 1170,
+     "h": 1539
+    },
+    {
+     "f": "u1_5.jpg",
+     "w": 1200,
+     "h": 1600
+    }
+   ],
+   "pick": true,
+   "building": "Edge by Sansiri Sukhumvit 23"
+  },
+  {
+   "name": "Ashton Silom",
+   "area": "Silom, 350 m to BTS Chong Nonsi",
+   "price": "38,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 36.4,
+    "floor": 37
+   },
+   "highlights": [
+    "Very high floor with a wide city view",
+    "350 m to BTS Chong Nonsi",
+    "Fully furnished with a washer"
+   ],
+   "photos": [
+    {
+     "f": "u2_1.jpg",
+     "w": 1108,
+     "h": 1478
+    },
+    {
+     "f": "u2_2.jpg",
+     "w": 1108,
+     "h": 1478
+    },
+    {
+     "f": "u2_3.jpg",
+     "w": 1108,
+     "h": 1478
+    },
+    {
+     "f": "u2_4.jpg",
+     "w": 1108,
+     "h": 1478
+    },
+    {
+     "f": "u2_5.jpg",
+     "w": 1108,
+     "h": 1478
+    }
+   ],
+   "pick": false,
+   "building": "Ashton Silom"
+  },
+  {
+   "name": "Noble Remix",
+   "area": "Thonglor, by BTS Thong Lo",
+   "price": "39,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 63,
+    "floor": 29
+   },
+   "highlights": [
+    "63 sqm, big for a 1 bed",
+    "Large living and dining room",
+    "Direct link to BTS Thong Lo"
+   ],
+   "photos": [
+    {
+     "f": "u3_1.jpg",
+     "w": 720,
+     "h": 960
+    },
+    {
+     "f": "u3_2.jpg",
+     "w": 720,
+     "h": 960
+    },
+    {
+     "f": "u3_3.jpg",
+     "w": 720,
+     "h": 960
+    },
+    {
+     "f": "u3_4.jpg",
+     "w": 720,
+     "h": 960
+    },
+    {
+     "f": "u3_5.jpg",
+     "w": 720,
+     "h": 960
+    }
+   ],
+   "pick": false,
+   "building": "Noble Remix"
+  },
+  {
+   "name": "Chapter Thonglor 25",
+   "area": "Thonglor",
+   "price": "48,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 2,
+    "baths": 2,
+    "sqm": 58,
+    "floor": 3
+   },
+   "highlights": [
+    "Corner unit with a pool view",
+    "Free shuttle to the BTS",
+    "Pool, gym and a co working space"
+   ],
+   "photos": [
+    {
+     "f": "u4_1.jpg",
+     "w": 1477,
+     "h": 1108
+    },
+    {
+     "f": "u4_2.jpg",
+     "w": 1108,
+     "h": 1477
+    },
+    {
+     "f": "u4_3.jpg",
+     "w": 1108,
+     "h": 1477
+    },
+    {
+     "f": "u4_4.jpg",
+     "w": 1108,
+     "h": 1477
+    },
+    {
+     "f": "u4_5.jpg",
+     "w": 1477,
+     "h": 1108
+    }
+   ],
+   "pick": false,
+   "building": "Chapter Thonglor 25"
+  },
+  {
+   "name": "ANIL Sathorn 12",
+   "area": "Sathorn, near BTS Saint Louis",
+   "price": "40,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 46
+   },
+   "highlights": [
+    "High floor, above the 20th",
+    "Built in shelves and a work desk",
+    "Close to BTS Saint Louis"
+   ],
+   "photos": [
+    {
+     "f": "u5_1.jpg",
+     "w": 1200,
+     "h": 896
+    },
+    {
+     "f": "u5_2.jpg",
+     "w": 896,
+     "h": 1194
+    },
+    {
+     "f": "u5_3.jpg",
+     "w": 1194,
+     "h": 896
+    },
+    {
+     "f": "u5_4.jpg",
+     "w": 1194,
+     "h": 896
+    },
+    {
+     "f": "u5_5.jpg",
+     "w": 896,
+     "h": 1194
+    }
+   ],
+   "pick": false,
+   "building": "ANIL Sathorn 12"
+  }
+ ],
+ "wa": "66949937880",
+ "line": "https://line.me/R/ti/p/@194ecehr",
+ "slots": [
+  "2027-01-09T10:30",
+  "2027-01-09T14:30",
+  "2027-01-11T10:30",
+  "2027-01-11T14:30"
+ ],
+ "brief": [
+  [
+   "budget",
+   "35,000 to 50,000 baht a month"
+  ],
+  [
+   "area",
+   "A mix of Thonglor, Asoke and Sathorn"
+  ]
+ ],
+ "client_type": "expat_working",
+ "video_option": false
+}

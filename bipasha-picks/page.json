@@ -1,0 +1,255 @@
+{
+ "name": "Bipasha",
+ "lang": "en",
+ "units": [
+  {
+   "name": "Maestro 03 Ratchada Rama 9",
+   "area": "Rama 9",
+   "price": "30,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 41,
+    "floor": 1
+   },
+   "highlights": [
+    "Pet friendly building with a pet zone",
+    "Own 10 sqm garden on top of the 41 sqm",
+    "Shuttle to MRT Phra Ram 9"
+   ],
+   "photos": [
+    {
+     "f": "u1_1.jpg",
+     "w": 900,
+     "h": 1600
+    },
+    {
+     "f": "u1_2.jpg",
+     "w": 900,
+     "h": 1600
+    },
+    {
+     "f": "u1_3.jpg",
+     "w": 900,
+     "h": 1600
+    },
+    {
+     "f": "u1_4.jpg",
+     "w": 900,
+     "h": 1600
+    },
+    {
+     "f": "u1_5.jpg",
+     "w": 945,
+     "h": 1600
+    }
+   ],
+   "pick": true,
+   "building": "Maestro 03 Ratchada Rama 9"
+  },
+  {
+   "name": "Valles Haus",
+   "area": "T77, On Nut",
+   "price": "33,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": "1+1",
+    "baths": 1,
+    "sqm": 48,
+    "floor": 4
+   },
+   "highlights": [
+    "Price shown is the rent with a pet",
+    "Extra room and a walk in closet",
+    "Low rise with filtered fresh air"
+   ],
+   "photos": [
+    {
+     "f": "u2_1.jpg",
+     "w": 1108,
+     "h": 1304
+    },
+    {
+     "f": "u2_2.jpg",
+     "w": 1108,
+     "h": 1477
+    },
+    {
+     "f": "u2_3.jpg",
+     "w": 1066,
+     "h": 1241
+    },
+    {
+     "f": "u2_4.jpg",
+     "w": 1107,
+     "h": 1224
+    },
+    {
+     "f": "u2_5.jpg",
+     "w": 1014,
+     "h": 1350
+    }
+   ],
+   "pick": false,
+   "building": "Valles Haus"
+  },
+  {
+   "name": "Maestro 02 Ruamrudee",
+   "area": "Ruamrudee, near BTS Phloen Chit",
+   "price": "38,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 2,
+    "baths": 2,
+    "sqm": 58
+   },
+   "highlights": [
+    "Pet friendly low rise",
+    "5 minutes walk to BTS Phloen Chit",
+    "Close to Lumpini Park, 1 parking space"
+   ],
+   "photos": [
+    {
+     "f": "u3_1.jpg",
+     "w": 960,
+     "h": 720
+    },
+    {
+     "f": "u3_2.jpg",
+     "w": 960,
+     "h": 720
+    },
+    {
+     "f": "u3_3.jpg",
+     "w": 960,
+     "h": 720
+    },
+    {
+     "f": "u3_4.jpg",
+     "w": 960,
+     "h": 720
+    },
+    {
+     "f": "u3_5.jpg",
+     "w": 720,
+     "h": 960
+    }
+   ],
+   "pick": false,
+   "building": "Maestro 02 Ruamrudee"
+  },
+  {
+   "name": "Metris Pattanakarn Ekkamai",
+   "area": "Phatthanakan, 5 minutes drive to Ekkamai",
+   "price": "32,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 2,
+    "baths": 2,
+    "sqm": 57,
+    "floor": 15
+   },
+   "highlights": [
+    "Pet friendly corner unit with a balcony",
+    "King and queen beds",
+    "Internet included, 1 parking space"
+   ],
+   "photos": [
+    {
+     "f": "u4_1.jpg",
+     "w": 900,
+     "h": 1600
+    },
+    {
+     "f": "u4_2.jpg",
+     "w": 1440,
+     "h": 1518
+    },
+    {
+     "f": "u4_3.jpg",
+     "w": 900,
+     "h": 1600
+    },
+    {
+     "f": "u4_4.jpg",
+     "w": 1020,
+     "h": 1600
+    },
+    {
+     "f": "u4_5.jpg",
+     "w": 1108,
+     "h": 1477
+    }
+   ],
+   "pick": false,
+   "building": "Metris Pattanakarn Ekkamai"
+  },
+  {
+   "name": "Maru Ekkamai 2",
+   "area": "Ekkamai",
+   "price": "35,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 42,
+    "floor": 29
+   },
+   "highlights": [
+    "Pet friendly duplex with a high ceiling",
+    "Open view from the 29th floor",
+    "400 m to BTS Ekkamai"
+   ],
+   "photos": [
+    {
+     "f": "u5_1.jpg",
+     "w": 1080,
+     "h": 688
+    },
+    {
+     "f": "u5_2.jpg",
+     "w": 1080,
+     "h": 689
+    },
+    {
+     "f": "u5_3.jpg",
+     "w": 1080,
+     "h": 1062
+    },
+    {
+     "f": "u5_4.jpg",
+     "w": 1080,
+     "h": 693
+    },
+    {
+     "f": "u5_5.jpg",
+     "w": 678,
+     "h": 452
+    }
+   ],
+   "pick": false,
+   "building": "Maru Ekkamai 2"
+  }
+ ],
+ "wa": "66949937880",
+ "line": "https://line.me/R/ti/p/@194ecehr",
+ "slots": [
+  "2027-01-09T10:30",
+  "2027-01-09T14:30",
+  "2027-01-11T10:30",
+  "2027-01-11T14:30"
+ ],
+ "brief": [
+  [
+   "budget",
+   "35,000 baht a month"
+  ],
+  [
+   "area",
+   "Rama 9 first, pet friendly and spacious"
+  ]
+ ],
+ "client_type": "expat_working",
+ "video_option": false
+}
