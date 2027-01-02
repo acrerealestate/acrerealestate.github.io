@@ -1,0 +1,160 @@
+{
+ "name": "",
+ "lang": "en",
+ "units": [
+  {
+   "name": "Noble Remix",
+   "area": "Thonglor, by BTS Thong Lo",
+   "price": "39,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 63,
+    "floor": 29
+   },
+   "highlights": [
+    "63 sqm, big for a 1 bed",
+    "Large living and dining room",
+    "Direct link to BTS Thong Lo"
+   ],
+   "photos": [
+    {
+     "f": "u1_1.jpg",
+     "w": 720,
+     "h": 960
+    },
+    {
+     "f": "u1_2.jpg",
+     "w": 720,
+     "h": 960
+    },
+    {
+     "f": "u1_3.jpg",
+     "w": 720,
+     "h": 960
+    },
+    {
+     "f": "u1_4.jpg",
+     "w": 720,
+     "h": 960
+    },
+    {
+     "f": "u1_5.jpg",
+     "w": 720,
+     "h": 960
+    }
+   ],
+   "pick": true
+  },
+  {
+   "name": "The Crest Sukhumvit 34",
+   "area": "By BTS Thong Lo",
+   "price": "33,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 45,
+    "floor": 6
+   },
+   "highlights": [
+    "Next to BTS Thong Lo",
+    "Separate kitchen and a bathtub",
+    "Quiet garden view"
+   ],
+   "photos": [
+    {
+     "f": "u2_1.jpg",
+     "w": 1600,
+     "h": 900
+    },
+    {
+     "f": "u2_2.jpg",
+     "w": 1061,
+     "h": 1483
+    },
+    {
+     "f": "u2_3.jpg",
+     "w": 1514,
+     "h": 1082
+    },
+    {
+     "f": "u2_4.jpg",
+     "w": 1081,
+     "h": 1513
+    },
+    {
+     "f": "u2_5.jpg",
+     "w": 1081,
+     "h": 1513
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "The Esse Asoke",
+   "area": "Asoke",
+   "price": "37,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 45
+   },
+   "highlights": [
+    "High floor, above the 30th",
+    "City view from the living room and bedroom",
+    "Open kitchen with a dining counter"
+   ],
+   "photos": [
+    {
+     "f": "u3_1.jpg",
+     "w": 977,
+     "h": 1412
+    },
+    {
+     "f": "u3_2.jpg",
+     "w": 927,
+     "h": 1383
+    },
+    {
+     "f": "u3_3.jpg",
+     "w": 985,
+     "h": 1351
+    },
+    {
+     "f": "u3_4.jpg",
+     "w": 948,
+     "h": 1346
+    },
+    {
+     "f": "u3_5.jpg",
+     "w": 1014,
+     "h": 1383
+    }
+   ],
+   "pick": false
+  }
+ ],
+ "wa": "66949937880",
+ "line": "https://line.me/R/ti/p/@194ecehr",
+ "slots": [
+  "2027-01-09T10:30",
+  "2027-01-09T14:30",
+  "2027-01-11T10:30",
+  "2027-01-11T14:30"
+ ],
+ "brief": [
+  [
+   "budget",
+   "40,000 baht a month and lower"
+  ],
+  [
+   "area",
+   "Thonglor and Asoke"
+  ]
+ ],
+ "client_type": "expat_working",
+ "video_option": false
+}

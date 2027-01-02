@@ -1,0 +1,251 @@
+{
+ "name": "Anastasiia",
+ "lang": "en",
+ "units": [
+  {
+   "name": "Q Asoke",
+   "area": "Asoke, near MRT Phetchaburi",
+   "price": "45,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 2,
+    "baths": 1,
+    "sqm": 48.5,
+    "floor": 35
+   },
+   "highlights": [
+    "Second bedroom can be your office",
+    "High floor, free from 11 January",
+    "About 100 m to MRT Phetchaburi"
+   ],
+   "photos": [
+    {
+     "f": "u1_1.jpg",
+     "w": 1290,
+     "h": 954
+    },
+    {
+     "f": "u1_2.jpg",
+     "w": 1290,
+     "h": 941
+    },
+    {
+     "f": "u1_3.jpg",
+     "w": 1290,
+     "h": 951
+    },
+    {
+     "f": "u1_4.jpg",
+     "w": 1290,
+     "h": 940
+    },
+    {
+     "f": "u1_5.jpg",
+     "w": 1290,
+     "h": 934
+    }
+   ],
+   "pick": true
+  },
+  {
+   "name": "Noble Remix",
+   "area": "Thonglor, by BTS Thong Lo",
+   "price": "39,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 63,
+    "floor": 29
+   },
+   "highlights": [
+    "Large living room with space for a desk",
+    "63 sqm, big for a 1 bed",
+    "Direct link to BTS Thong Lo"
+   ],
+   "photos": [
+    {
+     "f": "u2_1.jpg",
+     "w": 720,
+     "h": 960
+    },
+    {
+     "f": "u2_2.jpg",
+     "w": 720,
+     "h": 960
+    },
+    {
+     "f": "u2_3.jpg",
+     "w": 720,
+     "h": 960
+    },
+    {
+     "f": "u2_4.jpg",
+     "w": 720,
+     "h": 960
+    },
+    {
+     "f": "u2_5.jpg",
+     "w": 720,
+     "h": 960
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "Ideo Q Sukhumvit 36",
+   "area": "Thonglor side, Sukhumvit 36",
+   "price": "49,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 46,
+    "floor": 38
+   },
+   "highlights": [
+    "Work desk in the living room",
+    "High corner unit with an open view",
+    "Bathroom with a bathtub"
+   ],
+   "photos": [
+    {
+     "f": "u3_1.jpg",
+     "w": 1079,
+     "h": 720
+    },
+    {
+     "f": "u3_2.jpg",
+     "w": 1079,
+     "h": 720
+    },
+    {
+     "f": "u3_3.jpg",
+     "w": 1079,
+     "h": 720
+    },
+    {
+     "f": "u3_4.jpg",
+     "w": 1045,
+     "h": 1567
+    },
+    {
+     "f": "u3_5.jpg",
+     "w": 1079,
+     "h": 720
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "Rhythm Sukhumvit 36-38",
+   "area": "Near BTS Thong Lo",
+   "price": "40,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 2,
+    "baths": 2,
+    "sqm": 55,
+    "floor": 8
+   },
+   "highlights": [
+    "Desk already in the second room",
+    "Corner unit with a pool view",
+    "Ready to move in"
+   ],
+   "photos": [
+    {
+     "f": "u4_1.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u4_2.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u4_3.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u4_4.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u4_5.jpg",
+     "w": 1600,
+     "h": 1200
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "MUNIQ Sukhumvit 23",
+   "area": "Asoke",
+   "price": "42,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 43,
+    "floor": 9
+   },
+   "highlights": [
+    "Counter with 2 chairs, works as a desk",
+    "About 400 m to MRT Sukhumvit",
+    "Washer dryer and free Wi-Fi"
+   ],
+   "photos": [
+    {
+     "f": "u5_1.jpg",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "f": "u5_2.jpg",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "f": "u5_3.jpg",
+     "w": 1201,
+     "h": 1600
+    },
+    {
+     "f": "u5_4.jpg",
+     "w": 1201,
+     "h": 1600
+    },
+    {
+     "f": "u5_5.jpg",
+     "w": 1201,
+     "h": 1600
+    }
+   ],
+   "pick": false
+  }
+ ],
+ "wa": "66949937880",
+ "line": "https://line.me/R/ti/p/@194ecehr",
+ "slots": [
+  "2027-01-09T10:30",
+  "2027-01-09T14:30",
+  "2027-01-11T10:30",
+  "2027-01-11T14:30"
+ ],
+ "brief": [
+  [
+   "budget",
+   "35,000 to 50,000 baht a month"
+  ],
+  [
+   "area",
+   "Thonglor or Asoke"
+  ]
+ ],
+ "client_type": "expat_working",
+ "video_option": false
+}

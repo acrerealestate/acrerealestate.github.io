@@ -1,0 +1,213 @@
+{
+ "name": "Liam",
+ "lang": "en",
+ "units": [
+  {
+   "name": "M Thonglor 10",
+   "area": "Between Thonglor and Ekkamai",
+   "price": "47,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 2,
+    "baths": 2,
+    "sqm": 56,
+    "floor": 19
+   },
+   "highlights": [
+    "High floor corner unit",
+    "Dogs and cats allowed",
+    "Balconies on two sides"
+   ],
+   "photos": [
+    {
+     "f": "u1_1.jpg",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "f": "u1_2.jpg",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "f": "u1_3.jpg",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "f": "u1_4.jpg",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "f": "u1_5.jpg",
+     "w": 1200,
+     "h": 1600
+    }
+   ],
+   "pick": true,
+   "ll": [
+    13.7306348,
+    100.5868749
+   ],
+   "around": [
+    [
+     "transit",
+     "Ekkamai BTS",
+     1383,
+     "walk"
+    ],
+    [
+     "supermarket",
+     "Foodland",
+     760,
+     "road"
+    ],
+    [
+     "school",
+     "Wells International School",
+     2473,
+     "road"
+    ],
+    [
+     "hospital",
+     "Samitivej Sukhumvit Hospital",
+     1338,
+     "road"
+    ],
+    [
+     "park",
+     "Benchasiri Park",
+     2117,
+     "line"
+    ],
+    [
+     "mall",
+     "Market Place Thonglor",
+     870,
+     "road"
+    ],
+    [
+     "expressway",
+     "Phatthanakan",
+     2912,
+     "road"
+    ]
+   ]
+  },
+  {
+   "name": "Capital Residence",
+   "area": "Thonglor",
+   "price": "70,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 2,
+    "baths": 2,
+    "sqm": 93
+   },
+   "highlights": [
+    "93 sqm with a separate dining area",
+    "Pets up to 10 kg allowed",
+    "Pool, gym and a shuttle service"
+   ],
+   "photos": [
+    {
+     "f": "u2_1.jpg",
+     "w": 960,
+     "h": 540
+    },
+    {
+     "f": "u2_2.jpg",
+     "w": 1500,
+     "h": 844
+    },
+    {
+     "f": "u2_3.jpg",
+     "w": 1500,
+     "h": 844
+    },
+    {
+     "f": "u2_4.jpg",
+     "w": 960,
+     "h": 540
+    },
+    {
+     "f": "u2_5.jpg",
+     "w": 960,
+     "h": 540
+    }
+   ],
+   "pick": false,
+   "ll": [
+    13.739733,
+    100.584963
+   ],
+   "around": [
+    [
+     "transit",
+     "Thong Lo BTS",
+     2092,
+     "walk"
+    ],
+    [
+     "supermarket",
+     "Villa Market",
+     893,
+     "road"
+    ],
+    [
+     "school",
+     "Wells International School",
+     2890,
+     "road"
+    ],
+    [
+     "hospital",
+     "Camillian Hospital",
+     639,
+     "road"
+    ],
+    [
+     "park",
+     "Benchasiri Park",
+     2168,
+     "line"
+    ],
+    [
+     "mall",
+     "Market Place Thonglor",
+     904,
+     "road"
+    ],
+    [
+     "expressway",
+     "Ramkhamhaeng",
+     3014,
+     "road"
+    ]
+   ]
+  }
+ ],
+ "wa": "66949937880",
+ "line": "https://line.me/R/ti/p/@194ecehr",
+ "slots": [
+  "2027-01-09T10:30",
+  "2027-01-09T14:30",
+  "2027-01-11T10:30",
+  "2027-01-11T14:30"
+ ],
+ "brief": [
+  [
+   "budget",
+   "50,000 to 75,000 baht a month"
+  ],
+  [
+   "area",
+   "Ekkamai, Thonglor"
+  ]
+ ],
+ "client_type": "relocating",
+ "video_option": true,
+ "map": true,
+ "anchors": []
+}

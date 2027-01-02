@@ -1,0 +1,245 @@
+{
+ "name": "Jonty",
+ "lang": "en",
+ "units": [
+  {
+   "name": "Ideo Q Sukhumvit 36",
+   "area": "Thonglor side, Sukhumvit 36",
+   "price": "49,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 46,
+    "floor": 38
+   },
+   "highlights": [
+    "Work desk in the living room",
+    "High corner unit with an open view",
+    "Bathroom with a bathtub"
+   ],
+   "photos": [
+    {
+     "f": "u1_1.jpg",
+     "w": 1079,
+     "h": 720
+    },
+    {
+     "f": "u1_2.jpg",
+     "w": 1079,
+     "h": 720
+    },
+    {
+     "f": "u1_3.jpg",
+     "w": 1079,
+     "h": 720
+    },
+    {
+     "f": "u1_4.jpg",
+     "w": 1045,
+     "h": 1567
+    },
+    {
+     "f": "u1_5.jpg",
+     "w": 1079,
+     "h": 720
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "Maru Ekkamai 2",
+   "area": "Ekkamai",
+   "price": "35,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 42,
+    "floor": 29
+   },
+   "highlights": [
+    "Loft with a double height living room",
+    "High floor with a city view",
+    "540 m to BTS Ekkamai"
+   ],
+   "photos": [
+    {
+     "f": "u2_1.jpg",
+     "w": 1080,
+     "h": 688
+    },
+    {
+     "f": "u2_2.jpg",
+     "w": 1080,
+     "h": 689
+    },
+    {
+     "f": "u2_3.jpg",
+     "w": 1080,
+     "h": 1062
+    },
+    {
+     "f": "u2_4.jpg",
+     "w": 1080,
+     "h": 693
+    },
+    {
+     "f": "u2_5.jpg",
+     "w": 678,
+     "h": 452
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "Noble Form Thonglor",
+   "area": "Thonglor",
+   "price": "49,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": "1+1",
+    "baths": 1,
+    "sqm": 53,
+    "floor": 28
+   },
+   "highlights": [
+    "1 bed plus an extra room",
+    "Brand new, first time rented",
+    "Open view from every room, Wi-Fi included"
+   ],
+   "photos": [
+    {
+     "f": "u3_1.jpg",
+     "w": 1200,
+     "h": 900
+    },
+    {
+     "f": "u3_2.jpg",
+     "w": 900,
+     "h": 1200
+    },
+    {
+     "f": "u3_3.jpg",
+     "w": 1600,
+     "h": 1201
+    },
+    {
+     "f": "u3_4.jpg",
+     "w": 1600,
+     "h": 1201
+    },
+    {
+     "f": "u3_5.jpg",
+     "w": 1200,
+     "h": 1600
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "Siri at Sukhumvit",
+   "area": "By BTS Thong Lo",
+   "price": "38,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 52,
+    "floor": 25
+   },
+   "highlights": [
+    "At the steps of BTS Thong Lo",
+    "52 sqm on a high floor",
+    "Cleaning once a month included"
+   ],
+   "photos": [
+    {
+     "f": "u4_1.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u4_2.jpg",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "f": "u4_3.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u4_4.jpg",
+     "w": 960,
+     "h": 954
+    }
+   ],
+   "pick": false
+  },
+  {
+   "name": "ANIL Sathorn 12",
+   "area": "Sathorn, near BTS Saint Louis",
+   "price": "40,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 1,
+    "baths": 1,
+    "sqm": 46
+   },
+   "highlights": [
+    "High floor, above the 20th",
+    "Built in shelves and a work desk",
+    "Close to BTS Saint Louis"
+   ],
+   "photos": [
+    {
+     "f": "u5_1.jpg",
+     "w": 1200,
+     "h": 896
+    },
+    {
+     "f": "u5_2.jpg",
+     "w": 896,
+     "h": 1194
+    },
+    {
+     "f": "u5_3.jpg",
+     "w": 1194,
+     "h": 896
+    },
+    {
+     "f": "u5_4.jpg",
+     "w": 1194,
+     "h": 896
+    },
+    {
+     "f": "u5_5.jpg",
+     "w": 896,
+     "h": 1194
+    }
+   ],
+   "pick": false
+  }
+ ],
+ "wa": "66949937880",
+ "line": "https://line.me/R/ti/p/@194ecehr",
+ "slots": [
+  "2027-01-09T10:30",
+  "2027-01-09T14:30",
+  "2027-01-11T10:30",
+  "2027-01-11T14:30"
+ ],
+ "brief": [
+  [
+   "budget",
+   "35,000 to 50,000 baht a month"
+  ],
+  [
+   "area",
+   "Ekkamai, Thonglor and Sathorn"
+  ]
+ ],
+ "client_type": "expat_working",
+ "video_option": false
+}
