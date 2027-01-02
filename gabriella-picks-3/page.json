@@ -1,0 +1,626 @@
+{
+ "name": "Gabriella",
+ "lang": "en",
+ "units": [
+  {
+   "name": "President Park",
+   "area": "Sukhumvit 24, Phrom Phong",
+   "price": "120,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 3,
+    "baths": 3,
+    "sqm": 225,
+    "floor": 21
+   },
+   "highlights": [
+    "Just renovated, with all new furniture",
+    "Pool, tennis court, gym and play areas",
+    "Maid room"
+   ],
+   "photos": [
+    {
+     "f": "u1_1.jpg",
+     "w": 1280,
+     "h": 960
+    },
+    {
+     "f": "u1_2.jpg",
+     "w": 1211,
+     "h": 908
+    },
+    {
+     "f": "u1_3.jpg",
+     "w": 1211,
+     "h": 908
+    },
+    {
+     "f": "u1_4.jpg",
+     "w": 1280,
+     "h": 960
+    },
+    {
+     "f": "u1_5.jpg",
+     "w": 1280,
+     "h": 960
+    },
+    {
+     "f": "u1_6.jpg",
+     "w": 1280,
+     "h": 960
+    },
+    {
+     "f": "u1_7.jpg",
+     "w": 760,
+     "h": 506
+    },
+    {
+     "f": "u1_8.jpg",
+     "w": 760,
+     "h": 506
+    },
+    {
+     "f": "u1_9.jpg",
+     "w": 760,
+     "h": 506
+    },
+    {
+     "f": "u1_10.jpg",
+     "w": 760,
+     "h": 506
+    },
+    {
+     "f": "u1_11.jpg",
+     "w": 760,
+     "h": 506
+    }
+   ],
+   "pick": true,
+   "ll": [
+    13.722065,
+    100.5652
+   ],
+   "around": [
+    [
+     "transit",
+     "Queen Sirikit National Convention Centre MRT",
+     1105,
+     "walk"
+    ],
+    [
+     "supermarket",
+     "Villa Market",
+     1123,
+     "road"
+    ],
+    [
+     "school",
+     "Australian International School",
+     1016,
+     "road"
+    ],
+    [
+     "hospital",
+     "MedPark Hospital",
+     2255,
+     "road"
+    ],
+    [
+     "park",
+     "Benchasiri Park",
+     964,
+     "line"
+    ],
+    [
+     "mall",
+     "Emporium Bangkok",
+     1107,
+     "road"
+    ],
+    [
+     "expressway",
+     "Port",
+     1506,
+     "road"
+    ]
+   ]
+  },
+  {
+   "name": "DH Grand Tower",
+   "area": "Sukhumvit 39, Phrom Phong",
+   "price": "100,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 3,
+    "baths": 4,
+    "sqm": 280,
+    "floor": 14
+   },
+   "highlights": [
+    "Penthouse with the pool right in front of it",
+    "Garden, gym and sauna in the building",
+    "Maid room and a shuttle service"
+   ],
+   "photos": [
+    {
+     "f": "u2_1.jpg",
+     "w": 1080,
+     "h": 823
+    },
+    {
+     "f": "u2_2.jpg",
+     "w": 1080,
+     "h": 816
+    },
+    {
+     "f": "u2_3.jpg",
+     "w": 1080,
+     "h": 821
+    },
+    {
+     "f": "u2_4.jpg",
+     "w": 1080,
+     "h": 818
+    },
+    {
+     "f": "u2_5.jpg",
+     "w": 1080,
+     "h": 800
+    },
+    {
+     "f": "u2_6.jpg",
+     "w": 760,
+     "h": 506
+    },
+    {
+     "f": "u2_7.jpg",
+     "w": 760,
+     "h": 506
+    },
+    {
+     "f": "u2_8.jpg",
+     "w": 760,
+     "h": 506
+    },
+    {
+     "f": "u2_9.jpg",
+     "w": 760,
+     "h": 506
+    },
+    {
+     "f": "u2_10.jpg",
+     "w": 760,
+     "h": 506
+    }
+   ],
+   "pick": false,
+   "ll": [
+    13.733019,
+    100.574813
+   ],
+   "around": [
+    [
+     "transit",
+     "Phrom Phong BTS",
+     906,
+     "walk"
+    ],
+    [
+     "supermarket",
+     "Villa Market",
+     393,
+     "road"
+    ],
+    [
+     "school",
+     "Wells International School",
+     905,
+     "road"
+    ],
+    [
+     "hospital",
+     "Samitivej Sukhumvit Hospital",
+     673,
+     "road"
+    ],
+    [
+     "park",
+     "Benchasiri Park",
+     861,
+     "line"
+    ],
+    [
+     "mall",
+     "EmQuartier",
+     1199,
+     "road"
+    ],
+    [
+     "expressway",
+     "At Narong",
+     4243,
+     "road"
+    ]
+   ]
+  },
+  {
+   "name": "Jasmine 59",
+   "area": "Sukhumvit 59, Thonglor",
+   "price": "180,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 3,
+    "baths": 3,
+    "sqm": 195,
+    "floor": 27
+   },
+   "highlights": [
+    "Duplex with a double height living room",
+    "Pool, gym, garden and a large lobby",
+    "Move in from 25 January"
+   ],
+   "photos": [
+    {
+     "f": "u3_1.jpg",
+     "w": 1600,
+     "h": 1411
+    },
+    {
+     "f": "u3_2.jpg",
+     "w": 1600,
+     "h": 1429
+    },
+    {
+     "f": "u3_3.jpg",
+     "w": 1440,
+     "h": 960
+    },
+    {
+     "f": "u3_4.jpg",
+     "w": 1440,
+     "h": 960
+    },
+    {
+     "f": "u3_5.jpg",
+     "w": 1440,
+     "h": 960
+    },
+    {
+     "f": "u3_6.jpg",
+     "w": 1280,
+     "h": 853
+    },
+    {
+     "f": "u3_7.jpg",
+     "w": 1280,
+     "h": 853
+    },
+    {
+     "f": "u3_8.jpg",
+     "w": 1280,
+     "h": 853
+    },
+    {
+     "f": "u3_9.jpg",
+     "w": 1280,
+     "h": 853
+    },
+    {
+     "f": "u3_10.jpg",
+     "w": 1280,
+     "h": 853
+    }
+   ],
+   "pick": false,
+   "ll": [
+    13.725049,
+    100.581421
+   ],
+   "around": [
+    [
+     "transit",
+     "Thong Lo BTS",
+     669,
+     "walk"
+    ],
+    [
+     "supermarket",
+     "Foodland",
+     1976,
+     "road"
+    ],
+    [
+     "school",
+     "Wells International School",
+     1877,
+     "road"
+    ],
+    [
+     "hospital",
+     "Kluai Nam Thai Hospital",
+     2380,
+     "road"
+    ],
+    [
+     "park",
+     "Benchasiri Park",
+     1643,
+     "line"
+    ],
+    [
+     "mall",
+     "Gateway Ekamai",
+     1944,
+     "road"
+    ],
+    [
+     "expressway",
+     "Phra Khanong",
+     3160,
+     "road"
+    ]
+   ]
+  },
+  {
+   "name": "DS Tower 1",
+   "area": "Between Sukhumvit 33 and 39, Phrom Phong",
+   "price": "120,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 3,
+    "baths": 3,
+    "sqm": 250,
+    "floor": 19
+   },
+   "highlights": [
+    "Newly renovated, bright and open plan",
+    "Pool, tennis court and gym",
+    "Maid room and 2 parking spaces"
+   ],
+   "photos": [
+    {
+     "f": "u4_1.jpg",
+     "w": 1568,
+     "h": 1046
+    },
+    {
+     "f": "u4_2.jpg",
+     "w": 1533,
+     "h": 1069
+    },
+    {
+     "f": "u4_3.jpg",
+     "w": 1561,
+     "h": 1050
+    },
+    {
+     "f": "u4_4.jpg",
+     "w": 1280,
+     "h": 688
+    },
+    {
+     "f": "u4_5.jpg",
+     "w": 1280,
+     "h": 949
+    },
+    {
+     "f": "u4_6.jpg",
+     "w": 1280,
+     "h": 872
+    },
+    {
+     "f": "u4_7.jpg",
+     "w": 1091,
+     "h": 1600
+    },
+    {
+     "f": "u4_8.jpg",
+     "w": 1280,
+     "h": 831
+    },
+    {
+     "f": "u4_9.jpg",
+     "w": 760,
+     "h": 506
+    },
+    {
+     "f": "u4_10.jpg",
+     "w": 760,
+     "h": 506
+    },
+    {
+     "f": "u4_11.jpg",
+     "w": 760,
+     "h": 506
+    }
+   ],
+   "pick": false,
+   "ll": [
+    13.73741,
+    100.56866
+   ],
+   "around": [
+    [
+     "transit",
+     "Phrom Phong BTS",
+     1037,
+     "walk"
+    ],
+    [
+     "supermarket",
+     "Villa Market",
+     760,
+     "road"
+    ],
+    [
+     "school",
+     "Anglo Singapore International School",
+     1292,
+     "road"
+    ],
+    [
+     "hospital",
+     "Samitivej Sukhumvit Hospital",
+     2781,
+     "road"
+    ],
+    [
+     "park",
+     "Benchasiri Park",
+     783,
+     "line"
+    ],
+    [
+     "mall",
+     "Emporium Bangkok",
+     1129,
+     "road"
+    ],
+    [
+     "expressway",
+     "Asok",
+     3111,
+     "road"
+    ]
+   ]
+  },
+  {
+   "name": "Park Court Sukhumvit 77",
+   "area": "Sukhumvit 77, On Nut",
+   "price": "170,000",
+   "unit": "baht a month",
+   "spec": {
+    "beds": 3,
+    "baths": 5,
+    "sqm": 287
+   },
+   "highlights": [
+    "The most space, plus one extra room and a maid room",
+    "Large living room and a separate dining area",
+    "Pool, gym, garden and lounges"
+   ],
+   "photos": [
+    {
+     "f": "u5_1.jpg",
+     "w": 1600,
+     "h": 1200
+    },
+    {
+     "f": "u5_2.jpg",
+     "w": 1280,
+     "h": 960
+    },
+    {
+     "f": "u5_3.jpg",
+     "w": 1280,
+     "h": 960
+    },
+    {
+     "f": "u5_4.jpg",
+     "w": 1280,
+     "h": 960
+    },
+    {
+     "f": "u5_5.jpg",
+     "w": 1280,
+     "h": 960
+    },
+    {
+     "f": "u5_6.jpg",
+     "w": 760,
+     "h": 506
+    },
+    {
+     "f": "u5_7.jpg",
+     "w": 760,
+     "h": 506
+    },
+    {
+     "f": "u5_8.jpg",
+     "w": 760,
+     "h": 506
+    },
+    {
+     "f": "u5_9.jpg",
+     "w": 760,
+     "h": 506
+    },
+    {
+     "f": "u5_10.jpg",
+     "w": 760,
+     "h": 506
+    },
+    {
+     "f": "u5_11.jpg",
+     "w": 760,
+     "h": 506
+    }
+   ],
+   "pick": false,
+   "ll": [
+    13.714331,
+    100.603355
+   ],
+   "around": [
+    [
+     "transit",
+     "On Nut BTS",
+     1266,
+     "walk"
+    ],
+    [
+     "supermarket",
+     "Tops",
+     2020,
+     "road"
+    ],
+    [
+     "school",
+     "Bangkok Prep",
+     323,
+     "road"
+    ],
+    [
+     "hospital",
+     "Kluai Nam Thai Hospital",
+     3212,
+     "road"
+    ],
+    [
+     "mall",
+     "Gateway Ekamai",
+     3109,
+     "road"
+    ],
+    [
+     "expressway",
+     "Phra Khanong",
+     4343,
+     "road"
+    ]
+   ]
+  }
+ ],
+ "wa": "66949937880",
+ "line": "https://line.me/R/ti/p/@194ecehr",
+ "slots": [
+  "2027-01-09T10:30",
+  "2027-01-09T14:30",
+  "2027-01-11T10:30",
+  "2027-01-11T14:30"
+ ],
+ "brief": [
+  [
+   "budget",
+   "130,000 to 160,000 baht a month"
+  ],
+  [
+   "area",
+   "Near the BTS and supermarkets"
+  ]
+ ],
+ "client_type": "expat_working",
+ "video_option": false,
+ "map": true,
+ "anchors": []
+}
